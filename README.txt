@@ -109,6 +109,13 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.9.7
+------------
+- Tab editor on phones: a number pad (0-12, +12 for 13-24) writes frets at
+  the cursor. "Number pad / Fretboard" switches between the two on any
+  device (phones start with the pad, tablets and computers the fretboard).
+
+
 NEW IN 0.9.6
 ------------
 - Fixed: clicking in the tab grid cut the note back to one cell. A new note

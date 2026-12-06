@@ -109,6 +109,16 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.9.14
+-------------
+- The Show and Editor part menus always end with "+ Add instrument…", which
+  opens Parts & mix right there.
+- A new song with only drums showed "Full band" on the sheet while the menu
+  said Drums: both say Drums now.
+- The playhead and bar highlight keep running even if something else on the
+  page hits an error while playing.
+
+
 NEW IN 0.9.13
 -------------
 - Typing a bar number in the editor's bar counter edits in place: "Bar" and

@@ -29,7 +29,7 @@ Your songs are kept in this browser as you work (the File menu lists them). Use 
 to get a .json file you can back up, send to bandmates, or open on another
 computer. To try the demo song again later, Open the file in "Example songs".
 
-Notation Station also lives online at https://jordonhynes.github.io/NotationStation/ :
+Notation Station also lives online at https://notationstation.ca/ :
 the same app, always the newest version. On a phone or tablet, open it and use
 "Add to Home Screen" (iPhone/iPad: Share → Add to Home Screen; Android: menu →
 Install app) to get it as an app that works offline.
@@ -85,6 +85,15 @@ THE BASICS
   on its top edge to make it taller or shorter. ▾ tucks it away; "▴ Editor"
   brings it back. On a phone the player sits along the bottom of the screen;
   swipe it sideways for Click, Loop, Mute and the rest.
+
+
+NEW IN 0.7.15
+-------------
+- Notation Station lives at https://notationstation.ca/ now. The old
+  addresses forward there, shared song links included.
+- "N bars / line" fills the sheet at a readable size whether the editor is
+  below or beside it: busy lines tighten a little instead of the whole page
+  shrinking, and zooming in never pushes the bars off the sides.
 
 
 NEW IN 0.7.14

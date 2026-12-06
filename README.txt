@@ -87,6 +87,18 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.8.0
+------------
+- Real drums. Playback uses a sampled acoustic kit (Virtuosity Drums by
+  Versilian Studios) with soft, normal and loud recordings of every drum, so
+  ghost notes sound like ghost notes and accents crack, and repeated hits
+  alternate between takes instead of sounding identical. The open hi-hat is
+  cut off by the next closed or foot hat, like a real one.
+- The kit loads the first time you press Play (a moment; until then the old
+  synth drums fill in).
+- Export PDF is an ordinary button, no longer red.
+
+
 NEW IN 0.7.16
 -------------
 - Phones: File, Share and app settings open full-width under the app bar

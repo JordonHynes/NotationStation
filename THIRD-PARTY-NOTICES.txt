@@ -15,6 +15,10 @@ Bravura music font (included with VexFlow) — SIL Open Font License 1.1.
   Copyright Steinberg Media Technologies GmbH. https://github.com/steinbergmedia/bravura
   License: https://openfontlicense.org
 
+Virtuosity Drums by Versilian Studios (the sampled drum kit) — CC0 1.0 (public domain
+  dedication; no permission needed). Selected hits from the mid and kick microphones,
+  mixed to mono and shortened. https://github.com/sfzinstruments/virtuosity_drums
+
 Loaded from the internet when needed
 ------------------------------------
 IBM Plex Sans Condensed and IBM Plex Mono (Google Fonts) — SIL Open Font License 1.1.

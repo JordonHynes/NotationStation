@@ -87,6 +87,18 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.8.9
+------------
+- File > Open a shared link: paste a song link from your band chat and it
+  opens to play, with Save a copy to keep it (old ChartSmith links work too).
+- Punchier kick: more close mic and less room, a harder beater attack, a
+  tighter tail, the boxy 300-500 Hz cut, and a beater click that comes
+  through on phone and laptop speakers.
+- Editor bar trimmed: slimmer hide button, smaller bar arrows, the counter
+  shows just the bar (Bar 5), smaller arrows on Bar tools and Bar settings.
+- The collapsed editor bar reads EDITOR in the editor's own lettering.
+
+
 NEW IN 0.8.8
 ------------
 - The Full / Notes / Tab button is the same height as the rest of the bar.

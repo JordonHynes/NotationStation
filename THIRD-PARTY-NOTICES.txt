@@ -34,11 +34,14 @@ Upright Piano, Knight, from the Versilian Community Sample Library (VCSL), by
   layer, every fourth semitone, mono, shortened.
   https://github.com/sgossner/VCSL
 
+Built in (PDF export)
+---------------------
+jsPDF 2.5.1 — MIT License. https://github.com/parallax/jsPDF
+svg2pdf.js 2.2.3 — MIT License. https://github.com/yWorks/svg2pdf.js
+
 Loaded from the internet when needed
 ------------------------------------
 IBM Plex Sans Condensed and IBM Plex Mono (Google Fonts) — SIL Open Font License 1.1.
-jsPDF 2.5.1 (PDF export) — MIT License. https://github.com/parallax/jsPDF
-svg2pdf.js 2.2.3 (PDF export) — MIT License. https://github.com/yWorks/svg2pdf.js
 
 
 VexFlow license

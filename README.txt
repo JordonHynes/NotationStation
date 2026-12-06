@@ -87,6 +87,28 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.8.16
+-------------
+- Full screen with the editor docked beside the sheet: the editor's top bar is
+  no longer hidden under the full-screen bar.
+- Dark sheet drawn in dark colours directly: no more soft or doubled-looking
+  text on scaled screens.
+- Chords: a % bar written out shows the chords of the bar it repeats, and a
+  bar with no chords typed gets them named from what the guitars and keys
+  play (Em, G, A7, C/E...). Sheet settings > Chords: Typed + from notes,
+  Typed only, or Hidden.
+- Sheet settings > Highlight the bar: tint the bar being played (on by
+  default), or just the blue line.
+- Note types have proper icons (accent wedge, ghost note in brackets, flam
+  grace note) in the editor grid, the picker and the help.
+- Slides glide from the note before without a new pluck (bass and guitar).
+- Phones: Undo and Redo on the top bar; PDF of the sheet in the File menu;
+  songs with a fixed bars-per-line layout fit the screen.
+- PDF export works offline: the PDF tools are built into the app.
+- File > Open the sample song. The sample now has keys (electric piano),
+  accents, a ghost note, a bass slide and chords on every bar.
+
+
 NEW IN 0.8.15
 -------------
 - The app asks the browser to keep its storage, so songs saved in the

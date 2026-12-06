@@ -87,6 +87,13 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.7.16
+-------------
+- Phones: File, Share and app settings open full-width under the app bar
+  instead of hanging off the right edge (which shifted the whole page).
+- Phones: the editor's "BAR 1 / 12" stays on one line.
+
+
 NEW IN 0.7.15
 -------------
 - Notation Station lives at https://notationstation.ca/ now. The old

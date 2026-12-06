@@ -37,10 +37,13 @@ jobs:
             if [ $KIND = iphone ]; then UDID=$(pick "iPhone [0-9]+ \\("); [ -z "$UDID" ] && UDID=$(pick "iPhone"); else UDID=$(pick "iPad"); fi
             [ -z "$UDID" ] && { echo "{\"kind\":\"$KIND\",\"failed\":\"no simulator available\"}" > out/$KIND.json; continue; }
             xcrun simctl boot "$UDID" || true; xcrun simctl bootstatus "$UDID" -b || true
-            SIM_UDID=$UDID timeout 600 python3 .github/apple/check.py $KIND out || true
-            # whatever WebDriver could do, also a plain screenshot of the site in Mobile Safari
-            xcrun simctl openurl "$UDID" "https://notationstation.ca/?sim=$GITHUB_RUN_ID" || true; sleep 25
+            SIM_UDID=$UDID timeout 300 python3 .github/apple/check.py $KIND out || true
+            [ -f out/$KIND.json ] || echo "{\"kind\":\"$KIND\",\"failed\":\"WebDriver could not drive Mobile Safari in the Simulator (timed out); see the plain screenshots\"}" > out/$KIND.json
+            # whatever WebDriver could do, also plain screenshots of the site in Mobile Safari (Safari's first start is slow)
+            xcrun simctl openurl "$UDID" "https://notationstation.ca/?sim=$GITHUB_RUN_ID" || true; sleep 45
             xcrun simctl io "$UDID" screenshot "out/${KIND}_safari_plain.png" || true
+            xcrun simctl openurl "$UDID" "https://notationstation.ca/?sim2=$GITHUB_RUN_ID" || true; sleep 20
+            xcrun simctl io "$UDID" screenshot "out/${KIND}_safari_plain2.png" || true
             xcrun simctl shutdown "$UDID" || true
           done
       - name: Mac launcher from the download

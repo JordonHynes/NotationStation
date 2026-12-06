@@ -109,6 +109,15 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.9.9
+------------
+- Sharper text on the sheet in every theme (letters had a thin outline that
+  made them look bold and smudged, worst in dark mode).
+- Chord names worked out from notes are calmer: at most one per beat, no
+  slash basses (F#m, not F#m/C#), and names never run into each other.
+- Follow at top keeps each line's chord names and section label in view.
+
+
 NEW IN 0.9.8
 ------------
 - While playing, the fretboard follows the music note by note (it used to

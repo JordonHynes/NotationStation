@@ -109,6 +109,14 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.9.11
+-------------
+- 32nd-note triplets (12 to a beat, like the tom runs in Tom Sawyer bar 60):
+  a new "32nd triplets" grid in the editor, counted 1 e & a, so every note
+  sits on a grid line; the sheet writes them in groups of three with a "3"
+  over each, the way printed charts and Guitar Pro do.
+
+
 NEW IN 0.9.10
 -------------
 - Security: section names and song titles from someone else's file or link

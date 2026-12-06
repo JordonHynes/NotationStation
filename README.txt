@@ -109,6 +109,17 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.9.10
+-------------
+- Security: section names and song titles from someone else's file or link
+  are always shown as plain text (in full screen they could become part of
+  the page).
+- iPhone / iPad: sound plays even with the silent switch on.
+- Phones: the player bar sits clear of the iPhone's home bar (swiping there
+  switched apps) and no longer scrolls sideways. It shows Play, the bar,
+  tempo and the view; the ⋯ button opens the rest.
+
+
 NEW IN 0.9.9
 ------------
 - Sharper text on the sheet in every theme (letters had a thin outline that

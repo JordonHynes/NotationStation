@@ -109,6 +109,13 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.9.5
+------------
+- Tab editor: clicking a beat number (1 e & a) over the tab moves the cursor
+  there, so the grid and the fretboard show that beat's notes (and plays the
+  chord); it still sets where playback starts.
+
+
 NEW IN 0.9.4
 ------------
 - Tab editor: clicking a note plays it, and stepping with the arrows plays

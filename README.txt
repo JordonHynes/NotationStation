@@ -87,6 +87,15 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.8.5
+------------
+- With "Write out repeats" on, the editor's bar counter uses the sheet's
+  numbering (e.g. Bar 15 / 17), so it matches what you clicked.
+- Slash bars ("keep time") show their slashes on the tab staff when a part
+  is shown as tab only, instead of looking empty.
+- The example song is now called "Slow Burn (Sample Test)".
+
+
 NEW IN 0.8.4
 ------------
 - Triplet and sextuplet numbers sit clear below the beams instead of on

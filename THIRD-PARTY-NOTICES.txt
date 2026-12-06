@@ -24,6 +24,16 @@ Growlybass (bass) and Emilyguitar (guitar, recorded direct) by Karoryfer Samples
   https://github.com/sfzinstruments/karoryfer.growlybass
   https://github.com/sfzinstruments/karoryfer.emilyguitar
 
+jRhodes (electric piano, 1977 Rhodes Mark I) by Jeff Learman — CC0 1.0, the
+  General MIDI cut from the Discord SFZ GM Bank. Mono, shortened.
+  https://github.com/sfzinstruments/jlearman.jRhodes3c
+  https://github.com/sfzinstruments/Discord-SFZ-GM-Bank
+
+Upright Piano, Knight, from the Versilian Community Sample Library (VCSL), by
+  Versilian Studios LLC (sampled by Simon Dalzell) — CC0 1.0. One velocity
+  layer, every fourth semitone, mono, shortened.
+  https://github.com/sgossner/VCSL
+
 Loaded from the internet when needed
 ------------------------------------
 IBM Plex Sans Condensed and IBM Plex Mono (Google Fonts) — SIL Open Font License 1.1.

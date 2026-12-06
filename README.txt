@@ -87,6 +87,24 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.8.13 (0.8 Real sound, finished)
+-----------------------------------------
+- Keys sound real: Electric piano (a sampled 1977 Rhodes, the default),
+  Piano (a sampled upright) or Organ (drawbar organ with a rotating-speaker
+  wobble). Pick it in Parts & mix for a keys part.
+- Vocals: a sung "ooh" with a soft swell and vibrato in place of the beep
+  (no free vocal recordings were available, so this one is still synthesized).
+- Accents and ghost notes on guitar, bass, keys and vocals: the Normal /
+  Accent / Ghost picker works on every part (N, A, G or T). Accents play
+  louder with > over the note; ghosts play soft, in brackets on the notes
+  and the tab. With Accent or Ghost picked, click a note to mark it.
+  Guitar Pro accents and ghost notes and MIDI velocities come in; MIDI
+  export, share links and copy / paste keep them.
+- Shift+T steps through the technique on guitar and bass.
+- Chord symbols show over every guitar, bass and keys part (tab-only parts
+  too), over the vocals when they're the only pitched part, never over drums.
+
+
 NEW IN 0.8.12
 -------------
 - Bar type "Same as previous (%)" is now "Same As Previous Bar".

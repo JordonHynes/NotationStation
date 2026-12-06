@@ -109,6 +109,14 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.9.3
+------------
+- The buttons over the fretboard say what they do (Note to string above /
+  below, Dead note, Delete); the "− len / + len" buttons are gone: the
+  note-length buttons on the toolbar set new notes and the note you're on
+  (− = . still work on the keyboard).
+
+
 NEW IN 0.9.2
 ------------
 - The tab editor has the tuning menu (next to Tab | Roll), the same setting

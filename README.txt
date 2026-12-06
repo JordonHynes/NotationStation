@@ -87,6 +87,15 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.8.15
+-------------
+- The app asks the browser to keep its storage, so songs saved in the
+  browser aren't cleared when space runs low. (On iPhone and iPad, add it to
+  the Home Screen as well; Safari clears websites not visited for a week.)
+- Mac launcher: on a Mac with only Safari it now opens the app.
+- A new empty song no longer shows a note left over from the last song.
+
+
 NEW IN 0.8.14
 -------------
 - Safari fix (Mac, iPhone, iPad): playback could run with no playhead and no

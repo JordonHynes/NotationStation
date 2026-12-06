@@ -109,6 +109,12 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.9.13
+-------------
+- Typing a bar number in the editor's bar counter edits in place: "Bar" and
+  the number stay on one line.
+
+
 NEW IN 0.9.12
 -------------
 - New songs and Guitar Pro / MIDI imports start with "Fit to screen" layout

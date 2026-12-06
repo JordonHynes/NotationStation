@@ -87,6 +87,20 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.8.2
+------------
+- Mute and Solo switch each other off, like a mixing desk: Solo while a
+  part is muted unmutes it, and Mute while soloing ends the solo. Same for
+  each part's M and S in Parts & mix.
+- Parts & mix: volume goes up to 200% to push a quiet part over the band,
+  and Reset mix puts every part back to normal (nothing muted or soloed).
+  The Parts & mix list now opens above the editor instead of under it.
+- Switching to another song while one is playing stops it and the Play
+  button goes back to Play.
+- "Follow at top" is on by default.
+- The old ChartSmith address now forwards to https://notationstation.ca/
+
+
 NEW IN 0.8.1
 ------------
 - Real bass and guitar. Bass parts play a sampled Squier Jazz bass; guitar

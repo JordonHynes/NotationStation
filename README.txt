@@ -1,0 +1,335 @@
+Notation Station — sheet music and tab for your band
+=======================================
+
+Write drum, guitar, bass, vocal and keys parts on a step grid or piano roll,
+and Notation Station turns them into proper sheet music and tab you can play along
+with, loop, slow down and print.
+
+
+GETTING STARTED
+---------------
+1. Open Notation Station in its own window (no address bar or tabs):
+     Windows:  double-click "Open Notation Station (Windows).cmd"
+     Mac:      double-click "Open Notation Station (Mac).command"
+               (the first time, macOS may say it's from an unidentified
+               developer: right-click it, choose Open, then Open again)
+     Linux:    run "Open Notation Station (Linux).sh"
+   These use Chrome or Edge (or Brave, Vivaldi, Chromium) in app-window mode.
+   With none of those installed, Notation Station opens as a normal browser tab.
+   You can also just double-click Notation Station.html to open it in a tab.
+   Tip: while it's open, pin it to the taskbar / keep it in the Dock.
+2. A demo song loads the first time. Press New for an empty song, then add the
+   instruments you need (More › Parts & mix, or the buttons on the empty sheet).
+3. Click a cell in the step grid to add a note. Press Space to play.
+
+You can also drop a song, Guitar Pro, MusicXML or MIDI file onto the window
+to open it.
+
+Your songs are kept in this browser as you work (the File menu lists them). Use Save
+to get a .json file you can back up, send to bandmates, or open on another
+computer. To try the demo song again later, Open the file in "Example songs".
+
+Notation Station also lives online at https://jordonhynes.github.io/NotationStation/ :
+the same app, always the newest version. On a phone or tablet, open it and use
+"Add to Home Screen" (iPhone/iPad: Share → Add to Home Screen; Android: menu →
+Install app) to get it as an app that works offline.
+
+An internet connection is needed the first time for the fonts, and whenever
+you export a PDF. Everything else works offline.
+
+
+THE BASICS
+----------
+- Sheet: click anywhere on it to move the blue start marker; Play starts there.
+  Stop pauses where you are. Drag across bars (or shift-click) to select them;
+  click empty paper or press Esc to clear.
+- Editor (under the sheet): pick the part to edit. Drums use the step grid,
+  other parts use the piano roll. Bar settings sets the meter, beat grouping,
+  grid (8ths, 16ths, 32nds, triplets), section labels, chords, lyrics,
+  repeats and endings. Meters can be x/4, x/8 or x/16 (13/16 and friends);
+  /8 and /16 bars take a beat grouping such as 2+2+3 or 4+4+5.
+- Triplets and other grids: the buttons above the counts set each beat's
+  grid. Click one to cycle 8ths, 16ths, triplets, 32nds and 16th triplets
+  (sextuplets), so one bar can hold 16ths in beats 1–2 and a triplet fill in
+  3–4. Bar settings → Grid sets the whole bar. Notes never move when you
+  change a grid; a beat whose notes need a finer grid switches by itself
+  (its button shows red).
+- Note types (drums): click the Normal button to cycle Normal / Accent /
+  Ghost / Flam, or press N A G F.
+- Piano roll: click to add a note, drag right to lengthen it (past the end of
+  the bar to hold it over). Pick a technique (palm mute, hammer, slide, bend,
+  dead note) and click a note to add or remove it.
+- Copy just some notes: shift-drag over cells (or shift-click row names),
+  Ctrl+C, move the blue marker, Ctrl+V. Bar tools copy whole bars; Paste ▾
+  (Ctrl+Shift+V) pastes only the instruments you pick.
+- The bar above the sheet: Play, bar, tempo (BPM), Loop, Click (count-in is in
+  its ▾), Show (the part on the sheet, or the full band), Mute, Solo, then on
+  the right: zoom − / +, volume − / +, full screen and the settings button.
+  With a guitar or bass showing, Both / Notes / Tab picks how it's written.
+- The settings button (sliders, right end of that bar) opens three groups:
+  Sheet (layout, repeats as %, write out repeats, drum key, follow at top),
+  Practice (loop count-in, same bars) and Band & mix (which
+  parts play, Parts & mix).
+- App settings (gear, top right): theme and text size.
+- File (top bar): New, Open, Save, the songs in this browser, setlists,
+  auto-save and backups, MIDI export.
+- Play along live: with one part showing (Show: Drums, Bass…), "Mute drums"
+  (or press M) mutes that part, so you can play it yourself while the
+  rest of the band plays and the sheet follows. Solo plays only that part.
+- Export PDF ▾: print what's on screen, or every instrument as its own chart
+  (one PDF each, or one PDF with each part on new pages).
+- Full screen (the corners button) shows only the chart, drawn with your
+  sheet settings; Edit at the top brings the editor up over it and the
+  sliders button opens the sheet settings. Esc closes the editor, then full screen.
+- On phones and tablets the editor slides up over the sheet: drag the handle
+  on its top edge to make it taller or shorter. ▾ tucks it away; "▴ Editor"
+  brings it back. On a phone the player sits along the bottom of the screen;
+  swipe it sideways for Click, Loop, Mute and the rest.
+
+
+NEW IN 0.7.14
+-------------
+- New web address: https://jordonhynes.github.io/NotationStation/
+  The old ChartSmith address forwards there, shared song links included,
+  and songs saved in your browser are still there.
+- "N bars / line" layouts are drawn at the normal note size and only shrink
+  when the window is too narrow, so wide screens don't stretch the bars.
+- The red square sits level with the name.
+
+
+NEW IN 0.7.13
+-------------
+- "2–6 bars / line" now holds however narrow the sheet gets (e.g. with the
+  editor docked to the side): the sheet scales down instead of wrapping early.
+- The header is back to the red square; the logo (thinner staff lines) is
+  used for the browser tab and the installed app's icon.
+
+
+NEW IN 0.7.12
+-------------
+- The logo's NS is in plain bold letters.
+- On phones and tablets, messages ("Muted guitar", "Pasted…") pop up at the
+  top of the screen instead of over the player bar, go away sooner, and a
+  tap clears them.
+
+
+NEW IN 0.7.11
+-------------
+- New name: Notation Station. New logo: a red NS on a staff (in plain bold letters). Your songs, setlists and share links
+  carry straight over, and the web address stays the same for now.
+- The download's files are now "Notation Station.html" and
+  "Open Notation Station (Windows/Mac/Linux)".
+
+
+NEW IN 0.7.10
+-------------
+- Keyboard shortcuts are grouped (Move, Drums, Edit, Play & view) with the
+  keys in one column and what they do in the next.
+- BPM shows a small ▾ so it's clear it opens the speed presets.
+- The player bar shows just the bar number (hover for "Bar 3").
+
+
+NEW IN 0.7.9
+------------
+- Fixed: new notes in the piano roll were always a 16th. They now get the
+  length you picked (the ghost showed it right; the click didn't).
+- The ▾ next to BPM is gone: click the word BPM for the speed presets.
+- Mute stays "Mute" when it's on and just turns red, like a mixing desk.
+
+
+NEW IN 0.7.8
+------------
+- The player bar's BPM number sits centred in its box. When you slow down
+  for practice, the % shows in small gold under the number (click it for
+  100%) instead of a red chip beside it.
+- The BPM ▾ is the same narrow width as Loop and Click's.
+- The part pickers (Show, the editor's instrument, scale and key) use the
+  same narrow ▾ as every other dropdown.
+
+
+NEW IN 0.7.7
+------------
+- The player bar's BPM has its − and + buttons on phones too.
+
+
+NEW IN 0.7.6
+------------
+- Two tempos, kept apart. The BPM in the player bar is playback speed: what
+  you hear on this device, for practice. It never changes the song, the PDF
+  or share links. Its ▾ has 50, 60, 75, 90 and 100%; the red % chip next to
+  it means you're slowed down (click it for 100%).
+- The song's own tempo (the ♩ = … on the chart) is in Bar settings for bar 1,
+  where later bars already set tempo changes. The ▾ menu has a shortcut to it.
+- Phones: the player bar's menus open as a panel above the bar, clear of the
+  editor.
+
+NEW IN 0.7.5
+------------
+- Guitar, bass, vocals and keys: note length is a row of note-value buttons
+  (whole to 32nd) with dotted and triplet. Hovering the grid shows a ghost of
+  the note a click will write, at that length.
+- Scale picker for the piano roll: song key, major, minor, harmonic and
+  melodic minor, the modes, pentatonics and blues, on any root. Rows outside
+  the scale are shaded; Fold hides them (notes already written stay).
+- Full screen keeps the editor where you docked it (below or beside),
+  tucked away behind the same open button as the normal view.
+- ? opens the editor's keyboard shortcuts straight away.
+- Editor buttons are all one height, with tighter gaps; docked beside, the
+  editor has one scrollbar and Bar settings sits under the grid.
+
+NEW IN 0.7.4
+------------
+- ChartSmith is now Notation Station. Your songs, setlists and share links carry
+  over; the web address stays the same for now.
+- The editor's layout button is one toggle: its picture shows where the
+  editor goes if you press it.
+- The editor bar no longer leaves Bar settings alone on a second line: the
+  bar arrows, ?, Bar tools and Bar settings wrap together.
+
+NEW IN 0.7.3
+------------
+- Bar tools now holds the note type and Used rows too, so the editor shows
+  only the grid until you open it.
+- Beside / Below is now a pair of small layout icons next to ▾.
+
+NEW IN 0.7.2
+------------
+- Full screen keeps your sheet settings (layout, zoom, repeats as %, written
+  out repeats). A+ / A− there zoom. The settings button (sliders) sits in
+  the full-screen bar and opens the same panel over the chart.
+- Bar tools is a button again, beside Bar settings: it opens the row of bar
+  tools under the note type and Used rows.
+- With the editor beside the sheet, ▸ tucks it into a slim tab on the right.
+- Solo stays "Solo" and turns yellow while on. App settings is a gear.
+
+NEW IN 0.7.1
+------------
+- Stage and Full sheet are now one thing: Full screen. It has an Edit button
+  that opens the editor over the chart; while it's open, tapping the chart
+  picks bars instead of turning pages.
+- Phones and tablets: the editor floats over the sheet and can be dragged
+  taller; the bar you're editing scrolls into view above it.
+- Volume has − / + beside zoom. The settings button is just an icon; theme
+  and text size moved to a gear in the top bar.
+- Bar tools are always showing, in one row. Slimmer ▾ arrows; the part
+  picker matches the buttons.
+- On tablets the top bar's buttons go on a second row under the title.
+- Practice speed no longer spills into Band & mix on smaller screens.
+
+NEW IN 0.7
+----------
+- A tidier layout: a slim top row (title, File, Undo/Redo, Share, Export)
+  and one player row above the sheet. Everything else is in More. The sheet
+  starts about 70 px higher and buttons are smaller with a mouse (touch
+  screens keep big ones).
+- File holds New, Open, Save, your songs, setlists, auto-save, backups and
+  MIDI export. Count-in is in Click ▾; volume is the speaker button.
+- Editor help and keyboard shortcuts are behind the ? in the editor bar.
+- Phones: the player sits along the bottom of the screen.
+
+NEW IN 0.6.1
+------------
+- Solo (beside Mute): hear only the part on screen; in the full band view, the
+  part in the editor. Click again for the whole band.
+- Editor "Beside" (editor bar): the editor goes to the right of the sheet at
+  full height, with more of the guitar neck in view. Drag the divider to
+  resize; "Below" puts it back.
+- Options → Follow at top: while playing, the line being played stays at the
+  top of the sheet with what's coming up below it.
+- The version number sits beside CHARTHAND in the menu bar.
+
+SHARING WITH THE BAND (new in 0.6)
+---------------------------------
+- Share (top bar) → Copy link. The whole song is packed inside the link;
+  nothing is uploaded anywhere. Paste it in the band chat. Whoever opens it
+  gets the chart with playback and stage mode, and "Save a copy to my songs"
+  if they want to edit it.
+- Full-band links are a few thousand characters: fine for WhatsApp, iMessage,
+  Messenger and email. Discord and texts cut long links, so untick parts for a
+  short link (drums alone fit anywhere) or use "Send as file".
+- Links made from the downloaded copy open the online version.
+
+FULL SCREEN (stage mode, new in 0.6)
+------------------------------------
+For a phone, tablet or laptop on a music stand: the corners button above the
+sheet.
+- The chart fills the screen. A+ / A− changes the size (bars per line).
+- Play: the sheet follows, each new line moving to the top.
+- Live: a count-in, then the sheet scrolls at the song's tempo with no sound,
+  for playing along at rehearsal or a gig.
+- Turn pages by tapping the right or left of the sheet, or with a Bluetooth
+  page-turner pedal (they send arrow / Page Down keys).
+- The top strip shows the section you're in and what's next. The screen
+  stays on. Esc or ✕ leaves full screen.
+- Edit opens the editor over the chart for a quick fix.
+- Shared links open in full screen on phones.
+
+SETLISTS (new in 0.6)
+---------------------
+File → Setlists…: put songs from this browser in running order. Each song
+shows its length (repeats included) and the set has a total. "Play on stage"
+runs the set: ⏮ ⏭ in the stage bar move between songs, and the end of each
+song shows what's next. "Send as file" shares the whole set, songs included;
+opening that file adds them all.
+
+EXPORT
+------
+- Save ▾ → MIDI file: every part, or drums only (for an e-kit module, a DAW
+  or a practice app). Repeats are written out; sections become markers.
+- Export PDF ▾ → Big print: 2–3 bars per line, for reading on a stand.
+- Options → Repeated bars as %: a bar that repeats the one before it is
+  drawn as a one-bar repeat. Only the sheet changes, not the song.
+
+
+IMPORTING GUITAR PRO, MUSICXML AND MIDI
+---------------------------------------
+Open… also takes Guitar Pro files (.gp, .gpx, .gp5, .gp4, .gp3), MusicXML and
+MIDI. Pick which tracks to keep and what each one is.
+
+Guitar Pro is the better choice when you have it (Songsterr can export it):
+it is the written score, so rhythms, ties, repeats, 1st/2nd endings, section
+names, tunings, lyrics, ghost notes, accents, flams, slides, bends, hammer-ons,
+palm mutes and dead notes all come across as written. A pick-up bar becomes a
+full bar with rests first. Harmonics are left out.
+
+MIDI is a recording, not a score: rhythms are snapped to the closest grid and
+there are no repeats, so check the chart afterwards. Songsterr MIDI files keep
+their pick-up bars and section names. Ghost
+notes come from soft hits, flams from doubled hits, and slides, bends and dead
+notes are guessed from the guitar and bass parts.
+
+LYRICS: one word or syllable per note; split words with a hyphen (an- gels).
+Use _ for a note that holds the last syllable.
+
+
+KEYBOARD
+--------
+Space            play / stop
+→ ←  PgDn PgUp    next / previous page (stage mode)
+M                mute / unmute the part on screen
+Shift ← →        previous / next bar
+← → ↑ ↓          move the grid cursor;  Enter toggles the cell
+K S H O P        kick, snare, hi-hat, open hat, hat foot
+R B C Y X        ride, bell, crash, china, cross-stick
+1 2 3            high tom, mid tom, floor tom
+N A G F          normal, accent, ghost, flam
+Delete           clear the selected notes (or the cursor column)
+Ctrl C / V / D   copy, paste, duplicate
+Ctrl Z / Ctrl Shift Z   undo / redo
+- / +            zoom the sheet
+
+
+TESTING — WHAT TO SEND BACK
+-------------------------------
+Thanks for trying it. The most useful reports are:
+- A bar that's written wrong: the song, the bar number, the part, and what
+  it should be (a phone photo of the real chart is perfect). Send the file
+  you imported too if you can.
+- Anything that was confusing the first time you tried it.
+- What you'd want before using it at a real rehearsal.
+Known limits: guitar notes can show on a different string than the original
+tab; harmonics are left out; the sound is a simple synth.
+
+
+Licenses for the libraries and fonts Notation Station uses are in
+THIRD-PARTY-NOTICES.txt.

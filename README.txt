@@ -87,6 +87,15 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.8.6
+------------
+- App settings (gear) > Reset all views to default: zoom, text size, the
+  part shown, sheet options, the editor's position and size, and the piano
+  roll's display go back to how they start. Your songs, theme, mix,
+  auto-save and backups stay as they are. (With auto-save off and unsaved
+  changes it asks you to save first.)
+
+
 NEW IN 0.8.5
 ------------
 - With "Write out repeats" on, the editor's bar counter uses the sheet's

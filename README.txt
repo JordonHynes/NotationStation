@@ -87,6 +87,19 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.8.10
+-------------
+- The playhead is on time at every note: it passes each note at the moment
+  it sounds (it used to glide at one speed across the bar and run up to
+  80 ms ahead of some hits). Checked against the drums: within 5 ms.
+- Bar 1's first beat no longer gets lost on the first play: playback waits
+  a moment for the speakers to wake before it starts.
+- The editor's header stays put: only the part below it scrolls, with room
+  kept for the scrollbar, so opening help or Bar settings never shifts it.
+- T steps through the note type (Normal, Accent, Ghost, Flam), or the
+  technique on guitar and bass. Shift+T goes back.
+
+
 NEW IN 0.8.9
 ------------
 - File > Open a shared link: paste a song link from your band chat and it

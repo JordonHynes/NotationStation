@@ -6,6 +6,28 @@ and Notation Station turns them into proper sheet music and tab you can play alo
 with, loop, slow down and print.
 
 
+INSTALL IT (works offline, free, no account)
+---------------------------------------------
+Installing puts Notation Station in its own window with an icon. The full
+guide, with every step, is in help.html (next to this file) and at
+https://notationstation.ca/help.html
+
+  Windows   Open notationstation.ca in Edge or Chrome.
+            Edge: ... menu > Apps > Install this site as an app.
+            Chrome: the install icon at the right of the address bar, or
+            the ⋮ menu > Cast, save and share > Install page as app.
+  Android   Open notationstation.ca in Chrome: ⋮ menu > Add to Home screen
+            > Install.
+  Mac       Open notationstation.ca in Safari: File > Add to Dock > Add.
+            (Or Chrome, as on Windows.)
+  iPhone /  Open notationstation.ca in Safari: Share button (square with an
+  iPad      arrow) > Add to Home Screen > Add. Do install it: Safari deletes
+            a website's saved songs after about a week without a visit; an
+            app on the Home Screen keeps them.
+
+No internet? Use this download (below).
+
+
 GETTING STARTED
 ---------------
 1. Open Notation Station in its own window (no address bar or tabs):
@@ -85,6 +107,22 @@ THE BASICS
   on its top edge to make it taller or shorter. ▾ tucks it away; "▴ Editor"
   brings it back. On a phone the player sits along the bottom of the screen;
   swipe it sideways for Click, Loop, Mute and the rest.
+
+
+NEW IN 0.9.0: THE TAB EDITOR
+----------------------------
+- Guitar and bass are written in tab: pick the part in the editor and
+  choose Tab (Roll is the piano roll). Click a string at a beat and type the
+  fret: 0-9, or two quick digits for 10-24 (1 then 2 = 12). The arrows move
+  along the bar and across the strings; x writes a dead note; Delete removes.
+  The length buttons set new notes and change the note you're on.
+  Techniques, Accent and Ghost work as in the roll. Phones and tablets get a
+  fret pad (+12 for the high frets).
+- Notes keep the string they were written on, so the sheet's tab shows
+  exactly what you typed. Guitar Pro files keep their own strings too.
+- ? on the top bar opens the help page: installing on Windows, Android, Mac
+  and iPhone / iPad, and a guide to everything in the app (help.html in the
+  download).
 
 
 NEW IN 0.8.17

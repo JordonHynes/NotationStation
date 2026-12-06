@@ -87,6 +87,11 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.8.8
+------------
+- The Full / Notes / Tab button is the same height as the rest of the bar.
+
+
 NEW IN 0.8.7
 ------------
 - One Full / Notes / Tab button beside Show replaces the three side-by-side

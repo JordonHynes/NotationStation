@@ -87,6 +87,14 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.8.4
+------------
+- Triplet and sextuplet numbers sit clear below the beams instead of on
+  top of them, and all beams in a bar line up at one height.
+- The playhead moves at a steady speed through each bar and glides
+  through barlines into the next downbeat instead of jumping.
+
+
 NEW IN 0.8.3
 ------------
 - Drum notation, the way tab sites and most charts write it: every hit on

@@ -122,15 +122,26 @@ td:first-child{white-space:nowrap;width:1%}
 </ul>
 
 <h2 id="tab">Guitar and bass: tab</h2>
-<p>Pick a guitar or bass part in the editor (the menu next to <b>EDITOR</b>), and choose <span class="btn">Tab</span> (or <span class="btn">Roll</span> for the piano roll).</p>
-<ol>
-  <li>Click a string at a beat. The cursor box shows where you are.</li>
-  <li>Type the fret: <kbd>0</kbd>–<kbd>9</kbd>, or two quick digits for 10–24 (<kbd>1</kbd> <kbd>2</kbd> = 12). On a phone or tablet, use the fret pad (<b>+12</b> adds 12 to the next number).</li>
-  <li>The arrows move along the bar and across the strings. <kbd>x</kbd> writes a dead note; <kbd>Delete</kbd> removes the note.</li>
-  <li>The note-length buttons set how long new notes are. With the cursor on a note, they change that note.</li>
-  <li>Techniques (<span class="btn">No technique</span> button, or <kbd>Shift</kbd>+<kbd>T</kbd>): palm mute, hammer-on / pull-off, slide, bend, dead note. With one picked, new notes get it, and clicking a note adds or removes it. Accent and Ghost work the same way.</li>
-</ol>
-<p>Notes stay on the string you wrote them on, and the sheet's tab shows exactly that. Guitar Pro files keep their own strings too. Notes from MIDI files or the piano roll get placed where the hand is.</p>
+<p>Pick a guitar or bass part in the editor (the menu next to <b>EDITOR</b>); it opens as tab. <span class="btn">Roll</span> switches to the piano roll.</p>
+<h3>With the mouse or a finger</h3>
+<ul>
+  <li><b>Click a string at a beat:</b> a note goes in with the last fret you used, selected. Type a number to change it.</li>
+  <li><b>Drag right</b> while holding to make it longer. Click an existing note to select it, and drag to lengthen it.</li>
+  <li><b>The fretboard</b> under the grid: click a fret on a string to write it at the cursor. The dots show the chord on the cursor's beat. <span class="btn">Hide fretboard</span> if you don't need it.</li>
+  <li>The buttons over the fretboard do what the keys do: step, change string, move to another string, length, dead note, delete.</li>
+</ul>
+<h3>With the keyboard (the Guitar Pro way)</h3>
+<table>
+  <tr><td><kbd>0</kbd>–<kbd>9</kbd></td><td>Write the fret at the cursor (two quick digits for 10–24: <kbd>1</kbd> <kbd>2</kbd> = 12)</td></tr>
+  <tr><td><kbd>→</kbd> <kbd>←</kbd></td><td>On to where the next note goes (the end of this note), or back to the last note</td></tr>
+  <tr><td><kbd>Ctrl</kbd>+<kbd>→</kbd> <kbd>←</kbd></td><td>One grid cell</td></tr>
+  <tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>Another string on the same beat: type more frets to build a chord</td></tr>
+  <tr><td><kbd>Alt</kbd>+<kbd>↑</kbd> <kbd>↓</kbd></td><td>Move the note to the next string, keeping its pitch (the fret changes)</td></tr>
+  <tr><td><kbd>−</kbd> <kbd>=</kbd> <kbd>.</kbd></td><td>Shorter, longer, dotted: for new notes and the note under the cursor</td></tr>
+  <tr><td><kbd>x</kbd> · <kbd>Delete</kbd></td><td>Dead note · remove the note</td></tr>
+</table>
+<p>Techniques (<span class="btn">No technique</span>, or <kbd>Shift</kbd>+<kbd>T</kbd>): palm mute, hammer-on / pull-off, slide, bend, dead note. With one picked, new notes get it, and clicking a note adds or removes it. Accent and Ghost work the same way.</p>
+<p>Notes stay on the string you wrote them on, and the sheet's tab shows exactly that. Guitar Pro files keep their own strings too. Notes from MIDI files or the piano roll are placed where the hand is.</p>
 <p><b>Tuning</b> and <b>Notes + tab / Tab only / Notes only</b> are set per part in Parts &amp; mix (sheet settings).</p>
 
 <h2 id="roll">Keys and vocals: piano roll</h2>
@@ -194,6 +205,7 @@ td:first-child{white-space:nowrap;width:1%}
   <tr><td><kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd></td><td>Move the editor cursor (in tab: along the bar and across strings)</td></tr>
   <tr><td><kbd>Shift</kbd>+<kbd>←</kbd> <kbd>→</kbd></td><td>Previous / next bar</td></tr>
   <tr><td><kbd>0</kbd>–<kbd>9</kbd> · <kbd>x</kbd></td><td>Tab: type a fret · dead note</td></tr>
+  <tr><td><kbd>Alt</kbd>+<kbd>↑</kbd> <kbd>↓</kbd> · <kbd>−</kbd> <kbd>=</kbd> <kbd>.</kbd></td><td>Tab: move a note to the next string · shorter, longer, dotted</td></tr>
   <tr><td><kbd>K</kbd> <kbd>S</kbd> <kbd>H</kbd> <kbd>O</kbd> <kbd>P</kbd> <kbd>R</kbd> <kbd>B</kbd> <kbd>C</kbd> <kbd>Y</kbd> <kbd>X</kbd> <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></td><td>Drums: kick, snare, hi-hat, open hat, hat foot, ride, bell, crash, china, cross-stick, toms</td></tr>
   <tr><td><kbd>N</kbd> <kbd>A</kbd> <kbd>G</kbd> <kbd>F</kbd> · <kbd>T</kbd></td><td>Normal, accent, ghost, flam · next note type</td></tr>
   <tr><td><kbd>Shift</kbd>+<kbd>T</kbd></td><td>Next technique (guitar, bass)</td></tr>
@@ -201,7 +213,7 @@ td:first-child{white-space:nowrap;width:1%}
   <tr><td><kbd>Ctrl</kbd>+<kbd>Z</kbd> · <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd></td><td>Undo · redo</td></tr>
   <tr><td><kbd>Ctrl</kbd>+<kbd>C</kbd> <kbd>V</kbd> <kbd>D</kbd></td><td>Copy, paste, duplicate bars</td></tr>
   <tr><td><kbd>M</kbd></td><td>Mute / unmute the part on screen</td></tr>
-  <tr><td><kbd>−</kbd> <kbd>+</kbd></td><td>Zoom the sheet</td></tr>
+  <tr><td><kbd>−</kbd> <kbd>+</kbd></td><td>Zoom the sheet (in the tab editor: note length)</td></tr>
   <tr><td><kbd>Esc</kbd></td><td>Close menus, leave full screen</td></tr>
 </table>
 <p style="color:var(--mute);margin-top:40px;font-size:14px">The <span class="btn">?</span> in the editor shows these shortcuts too, right where you're working.</p>

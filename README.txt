@@ -109,6 +109,18 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.9.1: TAB EDITING, THE GUITAR PRO WAY
+---------------------------------------------
+- Click a string at a beat and a note goes in straight away (your last fret),
+  selected: type a number to change it. Drag right to make it longer.
+- → steps on to where the next note goes (the end of this one); Ctrl+→ one
+  grid cell; ↑ ↓ another string on the same beat, to build chords.
+- Alt+↑ ↓ moves a note to the next string with the same pitch.
+- − = . : shorter, longer, dotted (new notes and the note under the cursor).
+- A fretboard under the grid: click a fret to write it at the cursor; the
+  chord on the cursor's beat shows as dots. (Hide it if you don't use it.)
+
+
 NEW IN 0.9.0: THE TAB EDITOR
 ----------------------------
 - Guitar and bass are written in tab: pick the part in the editor and

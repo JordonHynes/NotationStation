@@ -109,6 +109,14 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.9.12
+-------------
+- New songs and Guitar Pro / MIDI imports start with "Fit to screen" layout
+  (songs you already have keep theirs: change it in Sheet settings).
+- Editor: click the bar counter ("Bar 12"), type a bar number and press
+  Enter to jump there (Esc cancels).
+
+
 NEW IN 0.9.11
 -------------
 - 32nd-note triplets (12 to a beat, like the tom runs in Tom Sawyer bar 60):

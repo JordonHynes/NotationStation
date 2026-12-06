@@ -1,0 +1,67 @@
+# Checks Notation Station on Apple devices without owning one: real Safari on a Mac, and Mobile Safari on iPhone and
+# iPad simulators (GitHub's macOS machines), plus the Mac launcher from the download. Runs after every push to main
+# (once the site has updated) or by hand (Actions > Apple check > Run workflow). Results: the run page's summary,
+# the screenshots artifact, and the apple-check-results branch.
+name: Apple check
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+concurrency:
+  group: apple-check
+  cancel-in-progress: true
+jobs:
+  safari:
+    runs-on: macos-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait for the live site to show this version
+        run: |
+          V=$(python3 -c "import json;print(json.load(open('version.json'))['version'])")
+          for i in $(seq 1 40); do curl -fsS "https://notationstation.ca/version.json?t=$RANDOM" | grep -q "\"$V\"" && echo "live: $V" && break; sleep 15; done
+      - name: Tools
+        run: |
+          python3 -m pip install --quiet --break-system-packages selenium || python3 -m pip install --quiet selenium
+          sudo safaridriver --enable
+          mkdir -p out
+      - name: Safari on the Mac
+        run: python3 .github/apple/check.py mac out || true
+      - name: Mobile Safari on iPhone and iPad (Simulator)
+        run: |
+          xcrun simctl list devices available | tee out/simulators.txt
+          pick() { xcrun simctl list devices available | grep -E "^ +$1" | head -1 | grep -oE '[A-F0-9-]{36}'; }
+          for KIND in iphone ipad; do
+            if [ $KIND = iphone ]; then UDID=$(pick "iPhone [0-9]+ \\("); [ -z "$UDID" ] && UDID=$(pick "iPhone"); else UDID=$(pick "iPad"); fi
+            [ -z "$UDID" ] && { echo "{\"kind\":\"$KIND\",\"failed\":\"no simulator available\"}" > out/$KIND.json; continue; }
+            xcrun simctl boot "$UDID" || true; xcrun simctl bootstatus "$UDID" -b || true
+            SIM_UDID=$UDID timeout 600 python3 .github/apple/check.py $KIND out || true
+            # whatever WebDriver could do, also a plain screenshot of the site in Mobile Safari
+            xcrun simctl openurl "$UDID" "https://notationstation.ca/?sim=$GITHUB_RUN_ID" || true; sleep 25
+            xcrun simctl io "$UDID" screenshot "out/${KIND}_safari_plain.png" || true
+            xcrun simctl shutdown "$UDID" || true
+          done
+      - name: Mac launcher from the download
+        run: |
+          chmod +x "Open Notation Station (Mac).command"
+          ./"Open Notation Station (Mac).command" || true; sleep 10
+          (ps aux | grep -i -- '--app=file' | grep -v grep | head -2 | sed 's/^/app window: /') > out/launcher.txt || true
+          [ -s out/launcher.txt ] || echo "no app window found" > out/launcher.txt
+          screencapture -x out/mac_launcher.png || true
+      - name: Summary
+        if: always()
+        run: python3 .github/apple/summary.py out | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: apple-check-screenshots
+          path: out
+      - name: Save results to the apple-check-results branch
+        if: always()
+        run: |
+          cd out && git init -q && git checkout -q -b apple-check-results
+          git config user.name "apple-check"; git config user.email "actions@users.noreply.github.com"
+          git add -A && git commit -qm "Apple check for ${GITHUB_SHA::7} (run $GITHUB_RUN_ID)"
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" apple-check-results

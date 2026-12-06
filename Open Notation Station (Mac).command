@@ -9,4 +9,4 @@ for APP in "Google Chrome" "Microsoft Edge" "Brave Browser" "Vivaldi" "Chromium"
   fi
 done
 # No Chrome-type browser: open in the default browser (Safari can't open a page without its address bar)
-open "$DIR/Notation%20Station.html"
+open "$DIR/Notation Station.html"

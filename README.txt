@@ -87,6 +87,11 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.8.12
+-------------
+- Bar type "Same as previous (%)" is now "Same As Previous Bar".
+
+
 NEW IN 0.8.11
 -------------
 - The editor says when a bar also plays somewhere else: "Edits here change

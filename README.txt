@@ -109,6 +109,16 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.9.6
+------------
+- Fixed: clicking in the tab grid cut the note back to one cell. A new note
+  keeps the chosen length; clicking a note keeps its length.
+- Drag a tab note up or down onto another string: it keeps its pitch, the
+  fret changes.
+- The tools over the fretboard are compact icon groups (hover for what each
+  does).
+
+
 NEW IN 0.9.5
 ------------
 - Tab editor: clicking a beat number (1 e & a) over the tab moves the cursor

@@ -87,6 +87,13 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.8.11
+-------------
+- The editor says when a bar also plays somewhere else: "Edits here change
+  every pass of the repeat and bar 3 (%)", or with repeats written out,
+  "Edits here also show in bars 3, 6 and 7".
+
+
 NEW IN 0.8.10
 -------------
 - The playhead is on time at every note: it passes each note at the moment

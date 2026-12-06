@@ -87,6 +87,25 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.8.3
+------------
+- Drum notation, the way tab sites and most charts write it: every hit on
+  one rhythm, notes played together on one stem (hat, snare and kick
+  stacked), stems down, flat beams at one height, and plain 8ths beamed in
+  fours across each half bar. The old hands-up / feet-down style is still
+  there: Sheet settings > Drums > Hands & feet.
+- Every bar is numbered.
+- Brighter drums: the kit now blends close, overhead and room microphones
+  with a little top end.
+- Balanced mix: drums, bass, guitars, vocals and keys sit at even levels by
+  default (the drums were far too quiet), with a gentle master compressor
+  and a limiter instead of the heavy default one.
+- The sounds load while the page opens, so the first bar never plays the
+  old synth sounds (pressing Play very early waits a moment: "Loading
+  sounds…").
+- Bar settings: Song tempo is at the top, with − / + in 5 BPM steps.
+
+
 NEW IN 0.8.2
 ------------
 - Mute and Solo switch each other off, like a mixing desk: Solo while a

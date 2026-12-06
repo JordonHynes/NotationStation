@@ -16,8 +16,8 @@ Bravura music font (included with VexFlow) — SIL Open Font License 1.1.
   License: https://openfontlicense.org
 
 Virtuosity Drums by Versilian Studios (the sampled drum kit) — CC0 1.0 (public domain
-  dedication; no permission needed). Selected hits from the mid and kick microphones,
-  mixed to mono and shortened. https://github.com/sfzinstruments/virtuosity_drums
+  dedication; no permission needed). Selected hits from the close, overhead and room
+  microphones, mixed to mono, lightly equalised and shortened. https://github.com/sfzinstruments/virtuosity_drums
 
 Growlybass (bass) and Emilyguitar (guitar, recorded direct) by Karoryfer Samples —
   CC0 1.0. One take per sampled note, mono, shortened.

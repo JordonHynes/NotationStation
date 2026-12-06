@@ -19,6 +19,11 @@ Virtuosity Drums by Versilian Studios (the sampled drum kit) — CC0 1.0 (public
   dedication; no permission needed). Selected hits from the mid and kick microphones,
   mixed to mono and shortened. https://github.com/sfzinstruments/virtuosity_drums
 
+Growlybass (bass) and Emilyguitar (guitar, recorded direct) by Karoryfer Samples —
+  CC0 1.0. One take per sampled note, mono, shortened.
+  https://github.com/sfzinstruments/karoryfer.growlybass
+  https://github.com/sfzinstruments/karoryfer.emilyguitar
+
 Loaded from the internet when needed
 ------------------------------------
 IBM Plex Sans Condensed and IBM Plex Mono (Google Fonts) — SIL Open Font License 1.1.

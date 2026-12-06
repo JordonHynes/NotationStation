@@ -87,6 +87,16 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.8.1
+------------
+- Real bass and guitar. Bass parts play a sampled Squier Jazz bass; guitar
+  parts play a sampled Epiphone recorded direct, through a built-in amp:
+  driven tone clips the whole part together like a real amp (power chords
+  growl instead of buzzing note by note), clean tone gets a speaker
+  cabinet. Bends, slides, palm mutes and dead notes still work.
+  Vocals and keys keep the old synth sounds for now.
+
+
 NEW IN 0.8.0
 ------------
 - Real drums. Playback uses a sampled acoustic kit (Virtuosity Drums by

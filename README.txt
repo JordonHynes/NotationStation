@@ -87,6 +87,18 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.8.17
+-------------
+- New, Open... and Save are back on the app bar. Open ▾: songs in this
+  browser, the sample song, a shared link, setlists. Save ▾: auto-save,
+  backups, MIDI export. (Phones keep the single File menu.)
+- PDF breaks lines like the sheet on your screen (window size and zoom), so
+  what you see is what prints; Big print stays as its own option.
+- Full screen with the editor collapsed at the side: the EDITOR strip starts
+  below the full-screen bar.
+- The song title on the sheet and the PDF is 25% larger.
+
+
 NEW IN 0.8.16
 -------------
 - Full screen with the editor docked beside the sheet: the editor's top bar is

@@ -87,6 +87,14 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.8.7
+------------
+- One Full / Notes / Tab button beside Show replaces the three side-by-side
+  buttons. On a guitar or bass it changes that part; on the Full band chart
+  it changes every guitar and bass at once (it reads Mixed when they differ).
+- Bar tools and Bar settings arrows point up while shut, down while open.
+
+
 NEW IN 0.8.6
 ------------
 - App settings (gear) > Reset all views to default: zoom, text size, the

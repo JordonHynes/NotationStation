@@ -87,6 +87,14 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.8.14
+-------------
+- Safari fix (Mac, iPhone, iPad): playback could run with no playhead and no
+  notes lighting up, because WebKit reports its audio timing on another
+  clock. The app now checks it against the audio clock and falls back to
+  that. Found by testing on WebKit, the engine Safari uses.
+
+
 NEW IN 0.8.13 (0.8 Real sound, finished)
 -----------------------------------------
 - Keys sound real: Electric piano (a sampled 1977 Rhodes, the default),

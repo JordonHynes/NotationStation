@@ -109,6 +109,12 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.9.8
+------------
+- While playing, the fretboard follows the music note by note (it used to
+  change once a bar); when playback stops it shows the cursor's beat again.
+
+
 NEW IN 0.9.7
 ------------
 - Tab editor on phones: a number pad (0-12, +12 for 13-24) writes frets at

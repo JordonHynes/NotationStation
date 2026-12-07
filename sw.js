@@ -43,6 +43,17 @@ self.addEventListener('activate', (e) => e.waitUntil((async () => {
 })()));
 self.addEventListener('fetch', (e) => {
   const req = e.request;
+  // Android: a file shared to the installed app (share sheet) is kept for the page, which opens it
+  if (req.method === 'POST' && req.url.split('?')[0] === new URL('share-target', SCOPE).href) {
+    e.respondWith((async () => {
+      try {
+        const f = (await req.formData()).get('song');
+        if (f && typeof f !== 'string') await (await caches.open(CACHE)).put(new URL('received-file', SCOPE).href, new Response(f, { headers: { 'x-name': encodeURIComponent(f.name), 'content-type': f.type || 'application/octet-stream' } }));
+      } catch { /* nothing usable: the page says so */ }
+      return Response.redirect(new URL('./?received=1', SCOPE).href, 303);
+    })());
+    return;
+  }
   if (req.method !== 'GET' || new URL(req.url).origin !== location.origin || req.url.endsWith('version.json') || req.url.endsWith('assets.json')) return;
   if (!IS_BETA && req.url.startsWith(BETA_DIR)) return;   // the beta's pages and files are the beta's business
   if (req.url.startsWith(ASSETS)) {
@@ -54,4 +65,4 @@ self.addEventListener('fetch', (e) => {
       .catch(() => caches.open(CACHE).then((c) => c.match(req, { ignoreSearch: true }).then((r) => r || c.match(new URL('index.html', SCOPE).href))))
   );
 });
-// build mxdvxig8
+// build mxdwf0pc

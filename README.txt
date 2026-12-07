@@ -109,6 +109,13 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.9.17
+-------------
+- App settings (the gear) has "Try the beta": it opens the beta at
+  notationstation.ca/beta/ (in the same window if you installed the app).
+  The beta keeps its own songs and settings; it has a button back.
+
+
 NEW IN 0.9.16
 -------------
 - Groundwork for a separate beta at notationstation.ca/beta/: the offline

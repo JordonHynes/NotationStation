@@ -109,6 +109,12 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.9.16
+-------------
+- Groundwork for a separate beta at notationstation.ca/beta/: the offline
+  support keeps out of the beta's way. Nothing else changes.
+
+
 NEW IN 0.9.15
 -------------
 - Tab editor: a middle click removes the note you click. A right click no

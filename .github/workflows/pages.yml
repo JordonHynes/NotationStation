@@ -1,0 +1,50 @@
+# Publishes the website: the stable app from `main` at notationstation.ca/, and the beta from the `beta` branch at
+# notationstation.ca/beta/. Runs on every push to main, when the beta branch asks for it (beta-publish.yml), or by
+# hand (Actions > Publish site > Run workflow). Needs Settings > Pages > Source: GitHub Actions.
+name: Publish site
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Stable (main)
+        uses: actions/checkout@v4
+        with: { ref: main, path: stable }
+      - name: Is there a beta?
+        id: beta
+        run: |
+          if git -C stable ls-remote --exit-code --heads origin beta >/dev/null; then echo "has=1" >> "$GITHUB_OUTPUT"; fi
+      - name: Beta (beta branch)
+        if: steps.beta.outputs.has == '1'
+        uses: actions/checkout@v4
+        with: { ref: beta, path: beta }
+      - name: Put the site together
+        run: |
+          mkdir site
+          rsync -a --exclude .git --exclude .github stable/ site/
+          if [ -d beta ]; then
+            rm -rf site/beta && mkdir site/beta
+            rsync -a --exclude .git --exclude .github --exclude CNAME beta/ site/beta/
+          fi
+          echo "stable: $(cat site/version.json)"; [ -f site/beta/version.json ] && echo "beta: $(cat site/beta/version.json)" || true
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: site }
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -109,6 +109,18 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.9.19
+-------------
+- Open ▾ (or File) → "Download all songs (one file)": every song and setlist
+  in this browser in one file. Open that file on any device to bring them
+  back (newer copies win, nothing is duplicated). A reminder about once a
+  month, after your first two weeks.
+- iPhone / iPad in Safari: a one-time tip to add the app to the Home Screen,
+  so Safari doesn't clear your songs after a week away.
+- Send feedback opens an email to notationstationhelp@gmail.com with your
+  version and device filled in.
+
+
 NEW IN 0.9.18
 -------------
 - App settings (the gear): "Send feedback" copies a short report with your

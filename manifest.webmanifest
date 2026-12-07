@@ -1,0 +1,24 @@
+{
+  "name": "Notation Station Beta",
+  "short_name": "NS Beta",
+  "description": "Beta: Charts for your band: drums, guitar, bass, vocals and keys, played back and read on stage.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111112",
+  "theme_color": "#1b1b1d",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notation Station · Help</title>
+<link rel="icon" href="icon-192.png">
+<style>
+:root{color-scheme:dark;--bg:#111112;--panel:#1b1b1d;--panel2:#242427;--ink:#e8e8e4;--mute:#9a9aa0;--line:#47474d;--acc:#d0021b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{border-bottom:1px solid var(--line);background:var(--panel);padding:14px 20px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header i{width:14px;height:14px;background:var(--acc);display:inline-block}
+header b{font:600 15px ui-monospace,"IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase}
+header a.app{margin-left:auto;color:var(--ink);border:1px solid var(--line);background:var(--panel2);padding:6px 12px;text-decoration:none;font-size:14px}
+.wrap{display:grid;grid-template-columns:230px minmax(0,1fr);gap:28px;max-width:1120px;margin:0 auto;padding:20px}
+nav{position:sticky;top:16px;align-self:start;font-size:14px}
+nav a{display:block;color:var(--mute);text-decoration:none;padding:4px 0;border-left:2px solid transparent;padding-left:10px}
+nav a:hover{color:var(--ink);border-left-color:var(--acc)}
+main{max-width:760px}
+h1{font-size:28px;margin:0 0 6px}
+h2{font:600 13px ui-monospace,"IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);border-bottom:1px solid var(--line);padding-bottom:6px;margin:42px 0 14px}
+h3{font-size:17px;margin:22px 0 6px}
+p,li{color:#d6d6d2}
+a{color:#ff6b74}
+ol,ul{padding-left:22px}
+li{margin:4px 0}
+kbd{font:600 12px ui-monospace,"IBM Plex Mono",monospace;border:1px solid var(--line);background:var(--panel2);padding:1px 6px;color:var(--ink);white-space:nowrap}
+.btn{font:600 13px system-ui,sans-serif;border:1px solid var(--line);background:var(--panel2);padding:1px 7px;color:var(--ink);white-space:nowrap}
+.tip{border-left:3px solid var(--acc);background:var(--panel);padding:10px 14px;margin:14px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.card{border:1px solid var(--line);background:var(--panel);padding:12px 14px}
+.card h3{margin-top:0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+td{border-bottom:1px solid var(--line);padding:6px 8px;vertical-align:top}
+td:first-child{white-space:nowrap;width:1%}
+@media (max-width:780px){.wrap{grid-template-columns:1fr}nav{position:static;border:1px solid var(--line);padding:8px 10px;background:var(--panel)}}
+</style>
+</head>
+<body>
+<header><i></i><b>Notation Station</b><span style="color:var(--mute)">Help</span><a class="app" href="./">Open the app</a></header>
+<div class="wrap">
+<nav aria-label="On this page">
+  <a href="#install">Install it</a>
+  <a href="#start">First five minutes</a>
+  <a href="#screen">The screen</a>
+  <a href="#drums">Writing drums</a>
+  <a href="#tab">Guitar and bass: tab</a>
+  <a href="#roll">Keys and vocals: piano roll</a>
+  <a href="#bars">Bars, repeats and sections</a>
+  <a href="#play">Playback and practice</a>
+  <a href="#stage">Full screen on stage</a>
+  <a href="#share">Share, PDF and MIDI</a>
+  <a href="#save">Saving and backups</a>
+  <a href="#import">Guitar Pro and MIDI files</a>
+  <a href="#keys">Keyboard shortcuts</a>
+</nav>
+<main>
+<h1>Notation Station help</h1>
+<p>Write drum, guitar, bass, keys and vocal parts, and Notation Station turns them into proper sheet music and tab the whole band can play along with, loop, slow down, share and print.</p>
+
+<h2 id="install">Install it</h2>
+<p>Installing puts Notation Station in its own window with an icon, like any other app. It works offline, and your songs stay on your device. It's free and needs no account.</p>
+<div class="cards">
+<div class="card"><h3>Windows</h3><ol>
+  <li>Open <b>notationstation.ca</b> in <b>Edge</b> or <b>Chrome</b>.</li>
+  <li><b>Edge:</b> click the <b>…</b> menu, then <b>Apps</b>, then <b>Install this site as an app</b>.<br><b>Chrome:</b> click the install icon at the right end of the address bar (a screen with a down arrow). Or use the <b>⋮</b> menu: <b>Cast, save and share</b>, then <b>Install page as app</b>.</li>
+  <li>Click <b>Install</b>. It's now in the Start menu; right-click it in the taskbar and choose <b>Pin</b>.</li>
+</ol></div>
+<div class="card"><h3>Android</h3><ol>
+  <li>Open <b>notationstation.ca</b> in <b>Chrome</b>.</li>
+  <li>Tap the <b>⋮</b> menu, then <b>Add to Home screen</b>, then <b>Install</b>.</li>
+  <li>It's on your home screen and in the app drawer, and opens full screen.</li>
+</ol><p style="font-size:14px;margin:6px 0 0">Samsung Internet: menu, then <b>Add page to</b>, then <b>Home screen</b>.</p></div>
+<div class="card"><h3>Mac</h3><ol>
+  <li>Open <b>notationstation.ca</b> in <b>Safari</b>.</li>
+  <li>Choose <b>File</b>, then <b>Add to Dock</b>, then <b>Add</b>.</li>
+  <li>It's in the Dock and Launchpad, and opens in its own window.</li>
+</ol><p style="font-size:14px;margin:6px 0 0">Chrome on a Mac works like Chrome on Windows (the install icon in the address bar).</p></div>
+<div class="card"><h3>iPhone and iPad</h3><ol>
+  <li>Open <b>notationstation.ca</b> in <b>Safari</b>.</li>
+  <li>Tap the <b>Share</b> button (a square with an arrow), then <b>Add to Home Screen</b>, then <b>Add</b>.</li>
+  <li>Open it from the home screen icon from now on.</li>
+</ol></div>
+</div>
+<div class="tip"><b>iPhone and iPad:</b> install it. Safari deletes a website's saved data after about a week without a visit, but an app on the Home Screen keeps your songs. Use <span class="btn">Save</span> now and then to keep a file of anything important too.</div>
+<div class="tip"><b>Sound on iPhone:</b> it plays even with the silent switch on (iOS 17 and later). No sound at all? Turn the volume up with the side buttons while it plays. On phones, the <span class="btn">⋯</span> button at the end of the player bar opens loop, click, mute and solo, zoom, volume, full screen and settings.</div>
+<h3>Without the internet at all (the download)</h3>
+<p>Download the zip and unzip it anywhere. Then:</p>
+<ul>
+  <li><b>Windows:</b> double-click <b>Open Notation Station (Windows).cmd</b>.</li>
+  <li><b>Mac:</b> double-click <b>Open Notation Station (Mac).command</b>. The first time, macOS may say it's from an unidentified developer: right-click it, choose <b>Open</b>, then <b>Open</b> again.</li>
+  <li><b>Linux:</b> run <b>Open Notation Station (Linux).sh</b>.</li>
+  <li>Any computer: double-click <b>Notation Station.html</b> to open it in a browser tab.</li>
+</ul>
+
+<h2 id="start">First five minutes</h2>
+<ol>
+  <li>The sample song (<b>Slow Burn</b>) opens the first time. Press <kbd>Space</kbd> or <span class="btn">▶</span> to hear it.</li>
+  <li>Click a note on the sheet to start playback from there. The blue line shows where the music is.</li>
+  <li>Press <span class="btn">New</span> for an empty song, then add instruments with the buttons on the empty sheet (<b>+ Drums</b>, <b>+ Guitar</b>, …).</li>
+  <li>Write in the <b>editor</b> under the sheet: click cells in the drum grid, or type fret numbers in the tab editor.</li>
+  <li>Your song saves itself in this browser as you work. It's under <span class="btn">Open ▾</span>, in <b>Songs in this browser</b>.</li>
+</ol>
+
+<h2 id="screen">The screen</h2>
+<table>
+  <tr><td><b>Top bar</b></td><td>Song title and band; <span class="btn">New</span> <span class="btn">Open… ▾</span> <span class="btn">Save ▾</span>; Undo / Redo; <span class="btn">Share</span>; <span class="btn">Export PDF ▾</span>; <span class="btn">?</span> (this page) and the gear (app settings: theme, text size, reset views). On a phone, New / Open / Save are in the <span class="btn">File</span> menu.</td></tr>
+  <tr><td><b>Player bar</b></td><td>Play, the bar you're on, tempo (<b>BPM ▾</b> for practice speeds), <b>Loop</b>, <b>Click</b>, which part is shown, <b>Full / Notes / Tab</b> for guitar and bass, Mute / Solo, zoom, volume, full screen, and the sheet settings (the sliders icon).</td></tr>
+  <tr><td><b>Sheet</b></td><td>The music. Click a bar to edit it; click a note to play from there; drag across bars (or Shift-click) to select several.</td></tr>
+  <tr><td><b>Editor</b></td><td>Under the sheet, or beside it on wide screens (the dock button). It edits the bar you're on. <b>Bar tools</b> (add, duplicate, copy, paste, clear, delete, grooves) and <b>Bar settings</b> (tempo, bar type, time signature, section, chords, repeats) are its two panels.</td></tr>
+</table>
+<p><b>Sheet settings</b> (sliders icon): layout (fit, or 2–6 bars a line), drum style, repeats as %, write out repeats, drum key, follow at top, highlight the bar, chord names, and the band's parts and mix.</p>
+
+<h2 id="drums">Writing drums</h2>
+<ul>
+  <li>Each row is a drum; each cell is a beat division (16ths by default). Click a cell to add a hit, click again to remove it. Drag to paint several.</li>
+  <li>Note type: <span class="btn">Normal</span> cycles Normal, Accent (&gt;), Ghost (soft, in brackets) and Flam. Keys <kbd>N</kbd> <kbd>A</kbd> <kbd>G</kbd> <kbd>F</kbd> pick one; <kbd>T</kbd> steps through them.</li>
+  <li>Keyboard entry: the arrows move the cursor, and a drum's letter adds it there (<kbd>K</kbd> kick, <kbd>S</kbd> snare, <kbd>H</kbd> hi-hat, <kbd>O</kbd> open hat, <kbd>P</kbd> hat foot, <kbd>R</kbd> ride, <kbd>C</kbd> crash, <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> toms).</li>
+  <li>Triplets and other grids: click a beat's grid button above the counts to cycle 8ths, 16ths, triplets and 32nds for that beat.</li>
+  <li><b>Grooves</b> (Bar tools) drops ready-made beats into the selected bars, and saves your own.</li>
+</ul>
+
+<h2 id="tab">Guitar and bass: tab</h2>
+<p>Pick a guitar or bass part in the editor (the menu next to <b>EDITOR</b>); it opens as tab. <span class="btn">Roll</span> switches to the piano roll.</p>
+<h3>With the mouse or a finger</h3>
+<ul>
+  <li><b>Click a string at a beat:</b> a note goes in with the last fret you used, selected. Type a number to change it.</li>
+  <li><b>Click a beat number</b> (1 e &amp; a) over the tab to go to that beat: the fretboard shows its notes and the chord plays.</li>
+  <li><b>Drag right</b> while holding to make it longer. Click an existing note to select it, and drag to lengthen it; drag it <b>up or down</b> onto another string to move it there with the same pitch.</li>
+  <li><b>On a phone</b>, a number pad under the grid writes the fret at the cursor (+12 for frets 13–24). <span class="btn">Fretboard</span> / <span class="btn">Number pad</span> switches between the two on any device.</li>
+  <li><b>The fretboard</b> under the grid: click a fret on a string to write it at the cursor. The dots show the chord on the cursor's beat. <span class="btn">Hide fretboard</span> if you don't need it.</li>
+  <li>Notes play as you click them and as you step through beats with the arrows; <span class="btn">Sound on</span> over the fretboard turns that off.</li>
+  <li>The buttons over the fretboard do what the keys do: step on and back, change string, move the note to another string, dead note, delete. The note-length buttons on the toolbar set the length of new notes and of the note you're on.</li>
+</ul>
+<h3>With the keyboard (the Guitar Pro way)</h3>
+<table>
+  <tr><td><kbd>0</kbd>–<kbd>9</kbd></td><td>Write the fret at the cursor (two quick digits for 10–24: <kbd>1</kbd> <kbd>2</kbd> = 12)</td></tr>
+  <tr><td><kbd>→</kbd> <kbd>←</kbd></td><td>On to where the next note goes (the end of this note), or back to the last note</td></tr>
+  <tr><td><kbd>Ctrl</kbd>+<kbd>→</kbd> <kbd>←</kbd></td><td>One grid cell</td></tr>
+  <tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>Another string on the same beat: type more frets to build a chord</td></tr>
+  <tr><td><kbd>Alt</kbd>+<kbd>↑</kbd> <kbd>↓</kbd></td><td>Move the note to the next string, keeping its pitch (the fret changes)</td></tr>
+  <tr><td><kbd>−</kbd> <kbd>=</kbd> <kbd>.</kbd></td><td>Shorter, longer, dotted: for new notes and the note under the cursor</td></tr>
+  <tr><td><kbd>x</kbd> · <kbd>Delete</kbd></td><td>Dead note · remove the note</td></tr>
+  <tr><td>Middle click</td><td>Remove the note you click</td></tr>
+</table>
+<p>Techniques (<span class="btn">No technique</span>, or <kbd>Shift</kbd>+<kbd>T</kbd>): palm mute, hammer-on / pull-off, slide, bend, dead note. With one picked, new notes get it, and clicking a note adds or removes it. Accent and Ghost work the same way.</p>
+<p>Notes stay on the string you wrote them on, and the sheet's tab shows exactly that. Guitar Pro files keep their own strings too. Notes from MIDI files or the piano roll are placed where the hand is.</p>
+<p><b>Tuning:</b> the menu next to Tab | Roll (or Parts &amp; mix). Notes keep their pitch and the frets follow the new tuning. <b>Notes + tab / Tab only / Notes only</b> is on the player bar.</p>
+
+<h2 id="roll">Keys and vocals: piano roll</h2>
+<ul>
+  <li>Rows are pitches. Click to add a note; drag right to make it longer (past the end of the bar to hold it into the next).</li>
+  <li>Pick the length of new notes with the note buttons; dotted and triplet next to them.</li>
+  <li><b>Song key</b> shades the notes outside the key; <b>Fold</b> hides them.</li>
+  <li>Vocals: type the lyrics in Bar settings, one syllable per note (use <b>-</b> between syllables of a word, <b>_</b> to hold a syllable over another note).</li>
+  <li>Keys sound: electric piano, piano or organ, picked in Parts &amp; mix.</li>
+</ul>
+
+<h2 id="bars">Bars, repeats and sections</h2>
+<ul>
+  <li><b>Bar tools:</b> <span class="btn">+ Bar</span>, <span class="btn">Duplicate</span> (<kbd>Ctrl</kbd>+<kbd>D</kbd>), <span class="btn">Copy</span> / <span class="btn">Paste</span> (<kbd>Ctrl</kbd>+<kbd>C</kbd> / <kbd>V</kbd>; <span class="btn">Paste ▾</span> for paste special), <span class="btn">Clear</span>, <span class="btn">Delete</span>.</li>
+  <li><b>Bar settings:</b> tempo changes, time signature (7/8, 13/16 and the like, with beat grouping), section names (Intro, Verse…), chords, cues, repeat start / end with how many times, 1st / 2nd endings, and line breaks.</li>
+  <li><b>Bar type:</b> Notes, <b>Same As Previous Bar</b> (drawn as %), or <b>Slashes</b> (keep time). The editor tells you when a bar also plays somewhere else, so you know an edit shows up there too.</li>
+</ul>
+
+<h2 id="play">Playback and practice</h2>
+<ul>
+  <li><kbd>Space</kbd> plays and stops. Playback starts at the blue marker: click a note or a count (1 e &amp; a) to move it.</li>
+  <li><b>BPM ▾</b>: practice at 50–90% speed without changing the song.</li>
+  <li><b>Loop</b>: the selected bars or the section; <b>Click</b> and count-in in its menu.</li>
+  <li><b>Mute</b> the part you play to play along with the rest; <b>Solo</b> to hear one part; levels per part in Parts &amp; mix.</li>
+</ul>
+
+<h2 id="stage">Full screen on stage</h2>
+<ul>
+  <li>The full screen button gives you the chart big and clean, following the music line by line.</li>
+  <li>Page turns: tap the sheet, or use a Bluetooth page-turn pedal (it acts as arrow keys).</li>
+  <li><b>Live</b>: a count-in, then the sheet follows the tempo with no sound, for playing the gig.</li>
+  <li>A+ / A− change the size; the editor is one tap away if you need a quick fix.</li>
+</ul>
+
+<h2 id="share">Share, PDF and MIDI</h2>
+<ul>
+  <li><span class="btn">Share</span> → <b>Copy link</b>: the whole song travels inside the link, and nothing is uploaded. Bandmates open it to play and can <b>Save a copy</b>. To open a link inside the app, paste it in <span class="btn">Open ▾</span> → <b>Open a shared link</b>.</li>
+  <li>Long songs make long links; share fewer parts, or <b>Send as file</b>.</li>
+  <li><span class="btn">Export PDF</span> prints what's on screen with the same bars per line; <span class="btn">▾</span> for every part on its own, big print, and paper size. It works offline.</li>
+  <li><span class="btn">Save ▾</span> → <b>MIDI file</b> for a DAW, or drums only for an e-kit or practice app.</li>
+</ul>
+
+<h2 id="save">Saving and backups</h2>
+<ul>
+  <li>Songs save in this browser as you work. Open them again from <span class="btn">Open ▾</span>.</li>
+  <li><span class="btn">Save</span> makes a file (.json) to keep, send, or open on another device. Do it for anything you can't lose.</li>
+  <li><span class="btn">Save ▾</span>: turn auto-save off, and keep backups every few minutes (the last 10).</li>
+  <li><b>Setlists</b> (<span class="btn">Open ▾</span>): put songs in order with their lengths, play them on stage, and share the setlist as one file.</li>
+</ul>
+
+<h2 id="import">Guitar Pro and MIDI files</h2>
+<ul>
+  <li><span class="btn">Open…</span> or drop a file on the window: Guitar Pro (.gp, .gp5, .gpx…), MIDI (.mid), MusicXML, or a Notation Station .json.</li>
+  <li>You pick which tracks to bring in and what each one is.</li>
+  <li>Guitar Pro keeps repeats, endings, sections, tunings, techniques, accents and ghost notes, and strings. MIDI has no repeats; its loud and soft notes become accents and ghosts.</li>
+</ul>
+
+<h2 id="keys">Keyboard shortcuts</h2>
+<table>
+  <tr><td><kbd>Space</kbd></td><td>Play / stop</td></tr>
+  <tr><td><kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd></td><td>Move the editor cursor (in tab: along the bar and across strings)</td></tr>
+  <tr><td><kbd>Shift</kbd>+<kbd>←</kbd> <kbd>→</kbd></td><td>Previous / next bar</td></tr>
+  <tr><td><kbd>0</kbd>–<kbd>9</kbd> · <kbd>x</kbd></td><td>Tab: type a fret · dead note</td></tr>
+  <tr><td><kbd>Alt</kbd>+<kbd>↑</kbd> <kbd>↓</kbd> · <kbd>−</kbd> <kbd>=</kbd> <kbd>.</kbd></td><td>Tab: move a note to the next string · shorter, longer, dotted</td></tr>
+  <tr><td><kbd>K</kbd> <kbd>S</kbd> <kbd>H</kbd> <kbd>O</kbd> <kbd>P</kbd> <kbd>R</kbd> <kbd>B</kbd> <kbd>C</kbd> <kbd>Y</kbd> <kbd>X</kbd> <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></td><td>Drums: kick, snare, hi-hat, open hat, hat foot, ride, bell, crash, china, cross-stick, toms</td></tr>
+  <tr><td><kbd>N</kbd> <kbd>A</kbd> <kbd>G</kbd> <kbd>F</kbd> · <kbd>T</kbd></td><td>Normal, accent, ghost, flam · next note type</td></tr>
+  <tr><td><kbd>Shift</kbd>+<kbd>T</kbd></td><td>Next technique (guitar, bass)</td></tr>
+  <tr><td><kbd>Delete</kbd></td><td>Delete the note (tab) / clear the column (drums) / delete the selection</td></tr>
+  <tr><td><kbd>Ctrl</kbd>+<kbd>Z</kbd> · <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd></td><td>Undo · redo</td></tr>
+  <tr><td><kbd>Ctrl</kbd>+<kbd>C</kbd> <kbd>V</kbd> <kbd>D</kbd></td><td>Copy, paste, duplicate bars</td></tr>
+  <tr><td><kbd>M</kbd></td><td>Mute / unmute the part on screen</td></tr>
+  <tr><td><kbd>−</kbd> <kbd>+</kbd></td><td>Zoom the sheet (in the tab editor: note length)</td></tr>
+  <tr><td><kbd>Esc</kbd></td><td>Close menus, leave full screen</td></tr>
+</table>
+<p style="color:var(--mute);margin-top:40px;font-size:14px">The <span class="btn">?</span> in the editor shows these shortcuts too, right where you're working.</p>
+</main>
+</div>
+</body>
+</html>

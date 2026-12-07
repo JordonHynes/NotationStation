@@ -109,6 +109,12 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.9.15
+-------------
+- Tab editor: a middle click removes the note you click. A right click no
+  longer puts a note down.
+
+
 NEW IN 0.9.14
 -------------
 - The Show and Editor part menus always end with "+ Add instrument…", which

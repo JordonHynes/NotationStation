@@ -109,6 +109,68 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.10.0 beta 7
+--------------------
+- Show → "Choose parts…": any mix of the band on the sheet (bass + guitar,
+  bass + drums …). Only the sheet: everything still plays.
+- Duplicate ▾: "This part only" (now the default) copies the part you're
+  editing into the next bar(s) and leaves the other parts there alone;
+  "All parts" adds a copy of the whole bar(s) as before.
+- Drag across bars on the sheet to select them: past the top or bottom edge
+  the sheet scrolls and keeps selecting.
+
+
+NEW IN 0.10.0 beta 6  (notation pass, part 1)
+--------------------
+- Guitar and bass: notes left ringing are written one note at a time, the way
+  a printed part (or Guitar Pro) writes an arpeggio, with "let ring" and a
+  dashed line over the tab for as long as they keep sounding. No more stacks
+  of tied chords. Playback is unchanged.
+- Rhythms are written the standard way: a dotted quarter on the beat (4. 8),
+  quarter-half-quarter, 8th-quarter-8th, quarter-note triplets as one triplet
+  over two beats, a whole rest for an empty bar; beat 3 of a 4/4 bar stays
+  visible (tied) everywhere else.
+- 60 new notation tests, each written the way a printed part reads.
+
+
+NEW IN 0.10.0 beta 5  (0.10 Feel, part 1: shuffle and swing)
+--------------------
+- Bar settings → Song feel: Shuffle (swing 8ths), Swing 16ths, each full,
+  medium or light. Write straight; the sheet prints the feel next to the
+  tempo ("♩ = 120 Shuffle") and playback swings the off-beats. Written
+  triplets play as written; 6/8-type meters aren't swung.
+- The playhead stays with the written notes while it swings.
+- Share links carry the feel (older versions play it straight); the full
+  MIDI export is swung too (drums-only export stays on the grid).
+- Everything in stable 0.9.19.
+
+
+NEW IN 0.10.0 beta 4
+--------------------
+- Everything in stable 0.9.18 (Send feedback, start marker lined up).
+
+
+NEW IN 0.10.0 beta 3
+--------------------
+- App settings (the gear): "Back to the stable app" (the stable app has
+  "Try the beta"). In an installed app it stays in the same window.
+
+
+NEW IN 0.10.0 beta 2
+--------------------
+- The beta lives at notationstation.ca/beta/ with its own songs, settings,
+  grooves and backups: it can't touch the stable app's. The first time it
+  opens, it copies your stable songs and setlists in (read only).
+
+
+NEW IN 0.10.0 beta 1
+--------------------
+- Beta builds say "BETA" next to the name.
+- Tab editor: the chord at the cursor shows beside the fretboard (worked out
+  from the part's notes, slash chords included: E5/B). While playing it
+  follows the music, holding the last chord through single notes.
+
+
 NEW IN 0.9.19
 -------------
 - Open ▾ (or File) → "Download all songs (one file)": every song and setlist

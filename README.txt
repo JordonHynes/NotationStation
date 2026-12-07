@@ -109,6 +109,13 @@ THE BASICS
   swipe it sideways for Click, Loop, Mute and the rest.
 
 
+NEW IN 0.9.18
+-------------
+- App settings (the gear): "Send feedback" copies a short report with your
+  version and device filled in, to paste into a message.
+- The start marker's triangle sits exactly on its dashed line, at any zoom.
+
+
 NEW IN 0.9.17
 -------------
 - App settings (the gear) has "Try the beta": it opens the beta at

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notation Station · Charts for the whole band, free in your browser</title>
+<meta name="description" content="Write drums, guitar, bass, keys and vocals on one sheet, hear it played back, and send it to your band as a PDF and a song file. Free, in your browser, nothing to install.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Notation Station">
+<meta property="og:title" content="Notation Station: charts for the whole band">
+<meta property="og:description" content="Write the whole band on one sheet, hear it played back, send it to your band. Free in your browser.">
+<meta property="og:image" content="https://notationstation.ca/about-sheet.jpg">
+<meta property="og:url" content="https://notationstation.ca/about">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon-192.png">
+<style>
+:root{color-scheme:dark;--bg:#111112;--panel:#1b1b1d;--panel2:#242427;--ink:#e8e8e4;--mute:#9a9aa0;--line:#47474d;--acc:#d0021b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:#ff6b74}
+header{border-bottom:1px solid var(--line);background:var(--panel);padding:12px 20px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:2}
+header i{width:14px;height:14px;background:var(--acc);display:inline-block}
+.brand{font:600 15px ui-monospace,"IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:10px}
+header nav{margin-left:auto;display:flex;gap:8px;align-items:center}
+header nav a{color:var(--mute);text-decoration:none;font-size:14px;padding:6px 8px}
+header nav a:hover{color:var(--ink)}
+.btn{display:inline-block;border:1px solid var(--line);background:var(--panel2);color:var(--ink);padding:10px 18px;text-decoration:none;font-weight:600;font-size:15px}
+.btn:hover{border-color:var(--ink)}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn.pri:hover{filter:brightness(1.1)}
+header .btn{padding:6px 14px;font-size:14px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.hero{padding:56px 0 28px;display:grid;gap:18px}
+.hero h1{font-size:clamp(34px,5vw,54px);line-height:1.08;margin:0;letter-spacing:-.01em}
+.hero p{font-size:clamp(17px,2vw,20px);color:#d6d6d2;max-width:720px;margin:0}
+.cta{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.cta small{color:var(--mute);font-size:14px}
+.shot{border:1px solid var(--line);display:block;width:100%;height:auto;background:var(--panel)}
+.heroshot{margin:8px 0 56px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+h2{font:600 13px ui-monospace,"IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);border-bottom:1px solid var(--line);padding-bottom:8px;margin:0 0 18px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:40px;align-items:center;margin:0 0 72px}
+.row.flip{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+.row.flip .txt{order:2}
+.row.phone{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+.row.phone .shot{max-width:320px;justify-self:center}
+.txt h3{font-size:26px;line-height:1.2;margin:0 0 10px}
+.txt p,.txt li{color:#d6d6d2}
+.txt ul{padding-left:20px;margin:10px 0 0}
+.txt li{margin:5px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:0 0 72px}
+.card{border:1px solid var(--line);background:var(--panel);padding:16px 18px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:#d6d6d2;font-size:15px}
+.end{border:1px solid var(--line);border-left:4px solid var(--acc);background:var(--panel);padding:28px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:0 0 60px}
+.end h3{margin:0;font-size:24px}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px;padding:22px 0 40px}
+footer .wrap{display:flex;gap:18px;flex-wrap:wrap}
+footer a{color:var(--mute)}
+@media (max-width:820px){.row,.row.flip,.row.phone{grid-template-columns:1fr;gap:18px}.row.flip .txt{order:0}header nav a.hide{display:none}.hero{padding-top:36px}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="./"><i></i>Notation Station</a>
+  <nav><a class="hide" href="#features">What it does</a><a class="hide" href="help.html">Help</a><a class="btn pri" href="./">Open the app</a></nav>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Charts for the whole band.</h1>
+    <p>Write drums, guitar, bass, keys and vocals on one sheet, hear it played back, and send it to your band as a PDF and a song file. Free, in your browser, nothing to install.</p>
+    <div class="cta"><a class="btn pri" href="./">Open the app</a><a class="btn" href="help.html">Read the help</a><small>Works on computers, tablets and phones. No account.</small></div>
+  </section>
+  <img class="shot heroshot" src="about-sheet.jpg" width="2160" height="1350" alt="A full-band chart in Notation Station: drums, vocals with lyrics, guitar with tab and chords, bass with tab, and keys, bar by bar.">
+
+  <section id="features">
+    <h2>What it does</h2>
+    <div class="row">
+      <div class="txt">
+        <h3>Write it the way you play it.</h3>
+        <p>Click in grooves on a drum grid, or type them from the keyboard. Guitar and bass go in as tab or notes, on a fretboard or a number pad. Chords, lyrics, sections and repeats sit where you'd expect them.</p>
+        <ul><li>Drum grooves, fills, flams, ghosts and accents</li><li>Tab and notation together, bends, slides and palm mutes</li><li>Transpose, capo, swing and shuffle</li></ul>
+      </div>
+      <img class="shot" src="about-editor.jpg" width="2160" height="1350" loading="lazy" alt="The editor: a drum beat grid under the sheet, with bar tools and bar settings.">
+    </div>
+    <div class="row flip">
+      <div class="txt">
+        <h3>Hear the band before rehearsal.</h3>
+        <p>Every part plays back with sampled drums and instruments. Loop a few bars, slow them down, or click along.</p>
+        <ul><li>A mixer with level, pan, EQ and effects for each part</li><li>"Balance the band" for a starting mix in one tap</li><li>Send any part to a synth or your DAW over MIDI</li></ul>
+      </div>
+      <img class="shot" src="about-mixer.jpg" loading="lazy" alt="The mixer: a strip per part with pan, EQ, level and effects, and the band's glue, loudness and room.">
+    </div>
+    <div class="row phone">
+      <div class="txt">
+        <h3>Take it to the stage.</h3>
+        <p>Full screen shows one part, or the whole band, big enough to read from a music stand. Tap the edge to turn the page, line songs up in a setlist, and keep playing with no signal: once it has loaded, it works offline. Add it to your home screen and it opens like any other app.</p>
+      </div>
+      <img class="shot" src="about-phone.jpg" width="780" height="1688" loading="lazy" alt="Notation Station on a phone, in full screen: the whole band's parts for one bar, with play and page buttons.">
+    </div>
+  </section>
+
+  <section>
+    <h2>And the rest</h2>
+    <div class="cards">
+      <div class="card"><h3>Send it to your band</h3><p>One tap sends a PDF anyone can read and the song file, through WhatsApp, Messages, Discord or email. The file opens straight in the app, ready to play.</p></div>
+      <div class="card"><h3>Bring what you have</h3><p>Open Guitar Pro, MusicXML and MIDI files. Export PDF, MusicXML, Guitar Pro and MIDI for the rest of your tools.</p></div>
+      <div class="card"><h3>Your songs stay yours</h3><p>Songs are kept on your device. No account, no ads, no tracking. Download a backup of everything any time.</p></div>
+      <div class="card"><h3>Made in Canada, for bands</h3><p>Built so the whole band can read from one chart. Feedback shapes what comes next: <a href="mailto:notationstationhelp@gmail.com">notationstationhelp@gmail.com</a>.</p></div>
+    </div>
+  </section>
+
+  <section class="end">
+    <h3>Start a chart for your band.</h3>
+    <div class="cta"><a class="btn pri" href="./">Open the app</a><small>It opens with a sample song to play with.</small></div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>Notation Station</span><a href="./">The app</a><a href="help.html">Help</a><a href="help.html#privacy">Privacy</a><a href="mailto:notationstationhelp@gmail.com">Feedback</a></div></footer>
+
+<script>
+/* Counted privately, the same way the app counts: a visit to this page, and the link's ?ref= tag if it had one (the
+   tag only). No ID, no cookies. Nothing is sent if counts are switched off in the app's settings on this device. */
+(function () {
+  try {
+    if (!/^https:$/.test(location.protocol)) return;
+    var beta = /\/beta\//.test(location.pathname), key = beta ? 'drumchart.prefs.beta' : 'drumchart.prefs';
+    var p = JSON.parse(localStorage.getItem(key) || '{}'); if (p && p.counts === false) return;
+    var q = new URLSearchParams(location.search), tag = (q.get('ref') || '').trim().toLowerCase();
+    if (q.has('ref')) { q.delete('ref'); var rest = q.toString(); history.replaceState(null, '', location.pathname + (rest ? '?' + rest : '') + location.hash); }
+    var send = function (e) { fetch('https://notationstation-api.jordonh.workers.dev/v1/count', { method: 'POST', body: JSON.stringify({ e: e, v: 'about', ch: beta ? 'beta' : 'stable' }), keepalive: true, credentials: 'omit' }).catch(function () {}); };
+    send('front');
+    if (/^[a-z0-9-]{1,24}$/.test(tag)) send('ref:' + tag);
+  } catch (e) { /* nothing to count */ }
+})();
+</script>
+</body>
+</html>

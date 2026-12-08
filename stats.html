@@ -39,12 +39,13 @@ code{font:12px ui-monospace,monospace;white-space:pre-wrap;word-break:break-word
   <div class="tiles" id="tiles"></div>
   <h2>Devices per week</h2><table id="weeks"></table>
   <h2>Per day</h2><table id="days"></table>
+  <h2>Ref tags (28 days): who came through which link</h2><table id="refs"></table>
   <h2>Errors</h2><table id="errors"></table>
 </div>
 </main>
 <script>
 const API = 'https://notationstation-api.jordonh.workers.dev';
-const EV = [['week', 'Devices (first use that week)'], ['send', 'Songs sent'], ['received', 'Opened from a file'], ['pdf', 'PDFs'], ['import', 'Imports'], ['new', 'New songs']];
+const EV = [['week', 'Devices (first use that week)'], ['send', 'Songs sent'], ['received', 'Opened from a file'], ['pdf', 'PDFs'], ['import', 'Imports'], ['new', 'New songs'], ['make', 'Make your own (from a received song)'], ['front', 'Front page visits']];
 const $ = (s) => document.querySelector(s);
 const key = $('#key');
 try { key.value = localStorage.getItem('ns.statsKey') || ''; } catch {}
@@ -76,6 +77,9 @@ async function load() {
   // per day, both channels together
   const days = new Map();
   for (const c of data.counts) { const d = days.get(c.day) || {}; d[c.event] = (d[c.event] || 0) + c.n; days.set(c.day, d); }
+  const refs = new Map();
+  for (const c of data.counts) if (c.event.startsWith('ref:')) refs.set(c.event.slice(4), (refs.get(c.event.slice(4)) || 0) + c.n);
+  table($('#refs'), ['Tag', 'Arrivals'], [...refs.entries()].sort((a, b) => b[1] - a[1]).map(([t, n]) => [t, num(n)]));
   table($('#days'), ['Day', ...EV.map((e) => e[1])], [...days.keys()].sort().reverse().map((d) => [d, ...EV.map(([e]) => num(days.get(d)[e]))]));
   // devices per week: a device sends "week" once in each week it's used
   const weeks = new Map();

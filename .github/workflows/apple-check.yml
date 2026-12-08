@@ -1,17 +1,21 @@
 # Checks Notation Station on a Mac without owning one: real Safari on GitHub's macOS machines, plus the Mac launcher
 # from the download. (iPhone / iPad are tested by hand on a real phone.) Runs after every push to main
-# (once the site has updated) or by hand (Actions > Apple check > Run workflow). Results: the run page's summary,
+# (once the site has updated), nightly, or by hand (Actions > Apple check > Run workflow). Results: the run page's summary,
 # the screenshots artifact, and the apple-check-results branch.
 name: Apple check (Mac Safari)
 on:
   workflow_dispatch:
   push:
     branches: [main]
+  schedule:
+    - cron: '17 7 * * *'   # nightly, 2:17 am Toronto: a full run even on days with many releases
 permissions:
   contents: write
+# A run in progress always finishes (it used to be cancelled by the next push, and in 60 runs none finished);
+# pushes while it runs wait as one pending run, which then checks the newest version.
 concurrency:
   group: apple-check
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
   safari:
     runs-on: macos-latest

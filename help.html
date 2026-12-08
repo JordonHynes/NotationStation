@@ -54,6 +54,9 @@ td:first-child{white-space:nowrap;width:1%}
   <a href="#share">Share, PDF and export</a>
   <a href="#save">Saving and backups</a>
   <a href="#import">Guitar Pro and MIDI files</a>
+  <a href="#privacy">Privacy</a>
+  <a href="#licences">Licences</a>
+  <a href="#format">The .nsong format</a>
   <a href="#keys">Keyboard shortcuts</a>
 </nav>
 <main>
@@ -187,8 +190,9 @@ td:first-child{white-space:nowrap;width:1%}
 
 <h2 id="share">Share, PDF and export</h2>
 <ul>
-  <li><span class="btn">Share</span> → <b>Copy link</b>: the whole song travels inside the link, and nothing is uploaded. Bandmates open it to play and can <b>Save a copy</b>. To open a link inside the app, paste it in <span class="btn">Open ▾</span> → <b>Open a shared link</b>.</li>
-  <li>Long songs make long links; share fewer parts, or <b>Send as file</b>.</li>
+  <li><span class="btn">Share</span> → <b>Send to your band</b>: the song file (<code>.nsong</code>) and a PDF go through your share menu, to WhatsApp, Messages, Discord or email. Anyone can read the PDF on any phone; the song file opens in Notation Station to play along and edit. Nothing is uploaded. On a computer with no share menu, the files are saved and a message is copied to paste beside them. <b>Song file</b> or <b>PDF</b> sends just one.</li>
+  <li>Opening a song file someone sent: <span class="btn">Open ▾</span> → <b>Open…</b> on any device. With the app installed: on a computer (Chrome or Edge), double-click the <code>.nsong</code>; on Android, share the file to Notation Station from the chat. It opens to play and read, and <b>Save a copy</b> keeps it with your songs.</li>
+  <li>Song links from older versions still open: tap them, or paste one in <span class="btn">Open ▾</span> → <b>Open a song link</b>. New songs are sent as files, which have no size limit.</li>
   <li><span class="btn">Export PDF</span> prints what's on screen with the same bars per line; <span class="btn">▾</span> for every part on its own, big print, and paper size. It works offline.</li>
   <li><span class="btn">Save ▾</span> → <b>Guitar Pro (.gp)</b> for Guitar Pro 7/8 or Songsterr: tab, notation, drums, techniques (bends, hammer-ons, slides, palm mutes, harmonics), chords, sections and repeats.</li>
   <li><span class="btn">Save ▾</span> → <b>MusicXML</b> for MuseScore, Sibelius, Dorico or Finale: every part with its tab, drums, chords, lyrics, sections and repeats. Palm mutes go as “P.M.” text (MusicXML has no standard mark for them).</li>
@@ -197,6 +201,7 @@ td:first-child{white-space:nowrap;width:1%}
 
 <h2 id="save">Saving and backups</h2>
 <ul>
+  <li><span class="btn">Save</span> writes the song as a <code>.nsong</code> file, Notation Station's own open format (plain JSON inside: see <a href="#format">The .nsong format</a>). Older <code>.json</code> song files open the same way.</li>
   <li>Songs save in this browser as you work. Open them again from <span class="btn">Open ▾</span>.</li>
   <li><span class="btn">Save</span> makes a file (.json) to keep, send, or open on another device. Do it for anything you can't lose.</li>
   <li><span class="btn">Save ▾</span>: turn auto-save off, and keep backups every few minutes (the last 10).</li>
@@ -209,6 +214,37 @@ td:first-child{white-space:nowrap;width:1%}
   <li>You pick which tracks to bring in and what each one is.</li>
   <li>Guitar Pro keeps repeats, endings, sections, tunings, techniques, accents and ghost notes, and strings. MIDI has no repeats; its loud and soft notes become accents and ghosts.</li>
 </ul>
+
+<h2 id="privacy">Privacy</h2>
+<p>Notation Station has no accounts and keeps your songs on your device. Here is everything that leaves it.</p>
+<ul>
+  <li><b>Your songs</b> stay in this browser (and in the files you save). Nothing about them is uploaded. When you send a song, the files go straight from your device through your share menu to whoever you pick.</li>
+  <li><b>Weekly totals</b> (on unless you switch them off in App settings › Count this device in weekly totals): once a week, "a device used Notation Station", and a count each time a song is sent, a song is opened from a file, a PDF is made, a file is imported or a new song is started. Each comes with the app version and whether it's the beta. There is no ID: the same device can't be told apart from any other, and nothing about you or your songs is included.</li>
+  <li><b>Error reports</b> (only if you say yes, asked the first time something goes wrong; App settings › Send error reports): the error message, where in the app's code it happened, the app version, and the browser's name (for example "Safari · phone or tablet"). Web addresses in the error are cut down to a file name, so a song can't come along in one.</li>
+  <li><b>Where they go:</b> Notation Station's own small service, run on Cloudflare. It doesn't keep your IP address. Totals and errors are kept per day; nothing is kept per device or per person.</li>
+  <li><b>Fonts</b> and everything else the app loads come from notationstation.ca itself: no font service, no outside scripts.</li>
+  <li>The downloaded copy (the .html file) sends nothing at all.</li>
+  <li>No cookies, no advertising, no tracking across sites, and nothing is sold. Questions: <a href="mailto:notationstationhelp@gmail.com">notationstationhelp@gmail.com</a>.</li>
+</ul>
+
+<h2 id="licences">Licences and thanks</h2>
+<ul>
+  <li><b>VexFlow</b> 4 draws the notation (MIT licence), with the <b>Bravura</b> music font (SIL Open Font Licence 1.1).</li>
+  <li><b>alphaTab</b> reads and writes Guitar Pro and MusicXML files (Mozilla Public Licence 2.0).</li>
+  <li><b>jsPDF</b> and <b>svg2pdf.js</b> make the PDFs (MIT licence).</li>
+  <li>Sounds, all public domain (CC0 1.0): <b>Virtuosity Drums</b> by Versilian Studios; <b>Growlybass</b> and <b>Emilyguitar</b> by Karoryfer Samples; <b>jRhodes</b> by Jeff Learman; the upright piano from the <b>Versilian Community Sample Library</b>.</li>
+  <li><b>IBM Plex Sans Condensed</b> and <b>IBM Plex Mono</b> fonts (SIL Open Font Licence 1.1).</li>
+</ul>
+
+<h2 id="format">The .nsong format</h2>
+<p>A <code>.nsong</code> file is one song as plain UTF-8 JSON (MIME type <code>application/vnd.notationstation.song+json</code>), open for any program to read and write. Times are in ticks, 960 to a quarter note, counted from the start of each bar.</p>
+<ul>
+  <li><b>The song:</b> <code>v</code> (format version, 3), <code>title</code>, <code>artist</code>, <code>tempo</code>, <code>key</code>, <code>drums</code> (true if it has drums), <code>feel</code> (swing and humanize), <code>parts</code> and <code>bars</code>.</li>
+  <li><b>A part:</b> <code>id</code>, <code>type</code> (guitar, bass, vocals, keys), <code>name</code>, <code>tuning</code> (a preset name, or <code>custom</code> with <code>strings</code>: open strings as MIDI pitches, highest first), <code>capo</code>, <code>notation</code>, <code>tone</code>.</li>
+  <li><b>A bar:</b> <code>ts</code> (time signature, e.g. <code>[7,8]</code>), <code>label</code> (section), <code>cue</code>, <code>tempo</code> (a change, or null), <code>rs</code> / <code>re</code> (repeat start / end and how many times), <code>volta</code>, <code>sim</code> (%), <code>slash</code>, <code>ch</code> (chords spread over the beats, <code>.</code> for no change: <code>Em . G A</code>), <code>hits</code> (drums: <code>"tick:piece"</code> → <code>n</code>, <code>a</code>ccent, <code>g</code>host or <code>f</code>lam), <code>n</code> (part id → notes) and <code>ly</code> (part id → lyrics).</li>
+  <li><b>A note:</b> <code>t</code> start and <code>d</code> length in ticks, <code>m</code> MIDI pitch as it sounds, and optionally <code>str</code> (the string, 0 = highest), <code>tech</code> (<code>pm</code>, <code>h</code>, <code>sl</code>, <code>b</code>, <code>x</code>, <code>nh</code>) and <code>dyn</code> (<code>a</code> or <code>g</code>).</li>
+</ul>
+<p>Every older version of the format keeps opening: missing fields are filled in when a file is read.</p>
 
 <h2 id="keys">Keyboard shortcuts</h2>
 <table>

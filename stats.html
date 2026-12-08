@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Notation Station · numbers</title>
+<style>
+:root{--bg:#111112;--panel:#1b1b1d;--line:#333;--ink:#eee;--mute:#999;--acc:#d6453d}
+@media (prefers-color-scheme:light){:root{--bg:#f6f5f2;--panel:#fff;--line:#d8d6d0;--ink:#1a1a1a;--mute:#666}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1000px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:20px;margin:0 0 4px}
+h2{font:600 13px ui-monospace,monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);border-bottom:1px solid var(--line);padding-bottom:6px;margin:32px 0 10px}
+p.note{color:var(--mute);margin:0 0 16px}
+form{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+input,button{font:inherit;padding:8px 10px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
+button{cursor:pointer}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 12px ui-monospace,monospace;color:var(--mute);text-transform:uppercase}
+td.n{text-align:right}
+.tiles{display:flex;gap:12px;flex-wrap:wrap}
+.tile{border:1px solid var(--line);background:var(--panel);padding:12px 16px;min-width:150px}
+.tile b{display:block;font-size:26px}
+.tile span{color:var(--mute);font-size:13px}
+.err{color:var(--acc)}
+code{font:12px ui-monospace,monospace;white-space:pre-wrap;word-break:break-word}
+</style>
+</head>
+<body>
+<main>
+<h1>Notation Station · numbers</h1>
+<p class="note">The last 28 days from the report service: anonymous totals and error reports. Nothing here identifies anyone.</p>
+<form id="f"><input id="key" type="password" placeholder="Password (STATS_KEY)" autocomplete="current-password" aria-label="Password"><button>Show</button></form>
+<p id="msg" class="note"></p>
+<div id="out" hidden>
+  <div class="tiles" id="tiles"></div>
+  <h2>Devices per week</h2><table id="weeks"></table>
+  <h2>Per day</h2><table id="days"></table>
+  <h2>Errors</h2><table id="errors"></table>
+</div>
+</main>
+<script>
+const API = 'https://notationstation-api.jordonh.workers.dev';
+const EV = [['week', 'Devices (first use that week)'], ['send', 'Songs sent'], ['received', 'Opened from a file'], ['pdf', 'PDFs'], ['import', 'Imports'], ['new', 'New songs']];
+const $ = (s) => document.querySelector(s);
+const key = $('#key');
+try { key.value = localStorage.getItem('ns.statsKey') || ''; } catch {}
+/* every value goes in as text, never as markup: error messages come from the outside world */
+function table(el, head, rows) {
+  el.textContent = '';
+  const tr = (cells, tag) => { const r = document.createElement('tr'); cells.forEach((c) => { const d = document.createElement(tag); if (c && typeof c === 'object') { d.textContent = c.t; if (c.cls) d.className = c.cls; } else d.textContent = c ?? ''; r.appendChild(d); }); return r; };
+  el.appendChild(tr(head, 'th'));
+  if (!rows.length) { el.appendChild(tr(['Nothing yet'], 'td')); return; }
+  rows.forEach((r) => el.appendChild(tr(r, 'td')));
+}
+const num = (n) => ({ t: String(n || 0), cls: 'n' });
+function isoWeek(day) {
+  const t = new Date(day + 'T00:00:00Z'), d = t.getUTCDay() || 7; t.setUTCDate(t.getUTCDate() + 4 - d);
+  const y = t.getUTCFullYear(), w = Math.ceil(((t - Date.UTC(y, 0, 1)) / 864e5 + 1) / 7);
+  return `${y} week ${w}`;
+}
+async function load() {
+  const k = key.value.trim(); if (!k) { $('#msg').textContent = 'Enter the password.'; return; }
+  $('#msg').textContent = 'Loading…';
+  let r;
+  try { r = await fetch(API + '/v1/summary', { headers: { authorization: 'Bearer ' + k } }); }
+  catch { $('#msg').textContent = 'Could not reach the report service.'; return; }
+  if (r.status === 401) { $('#msg').textContent = 'Wrong password.'; return; }
+  if (!r.ok) { $('#msg').textContent = 'The report service answered ' + r.status + '.'; return; }
+  try { localStorage.setItem('ns.statsKey', k); } catch {}
+  const data = await r.json();
+  $('#msg').textContent = 'Since ' + data.since + ' (UTC days).';
+  // per day, both channels together
+  const days = new Map();
+  for (const c of data.counts) { const d = days.get(c.day) || {}; d[c.event] = (d[c.event] || 0) + c.n; days.set(c.day, d); }
+  table($('#days'), ['Day', ...EV.map((e) => e[1])], [...days.keys()].sort().reverse().map((d) => [d, ...EV.map(([e]) => num(days.get(d)[e]))]));
+  // devices per week: a device sends "week" once in each week it's used
+  const weeks = new Map();
+  for (const c of data.counts) if (c.event === 'week') { const w = isoWeek(c.day), v = weeks.get(w) || { stable: 0, beta: 0 }; v[c.channel] = (v[c.channel] || 0) + c.n; weeks.set(w, v); }
+  const wk = [...weeks.keys()].sort().reverse();
+  table($('#weeks'), ['Week', 'Stable', 'Beta', 'All'], wk.map((w) => [w, num(weeks.get(w).stable), num(weeks.get(w).beta), num(weeks.get(w).stable + weeks.get(w).beta)]));
+  // tiles
+  const tot = (e) => data.counts.filter((c) => c.event === e).reduce((a, c) => a + c.n, 0);
+  const tiles = $('#tiles'); tiles.textContent = '';
+  [[wk.length ? weeks.get(wk[0]).stable + weeks.get(wk[0]).beta : 0, 'devices this week'], [tot('send'), 'songs sent (28 days)'], [tot('received'), 'opened from a file'], [tot('pdf'), 'PDFs'], [data.errors.reduce((a, e) => a + e.n, 0), 'errors reported']].forEach(([n, l]) => {
+    const t = document.createElement('div'); t.className = 'tile'; const b = document.createElement('b'); b.textContent = String(n); const s = document.createElement('span'); s.textContent = l; t.append(b, s); tiles.appendChild(t);
+  });
+  table($('#errors'), ['Times', 'Error', 'Version', 'Browser', 'Seen'], data.errors.map((e) => [num(e.n), { t: e.message, cls: 'err' }, e.version + (e.channel === 'beta' ? ' (beta)' : ''), e.browser, e.first === e.last ? e.first : e.first + ' to ' + e.last]));
+  $('#out').hidden = false;
+}
+$('#f').addEventListener('submit', (e) => { e.preventDefault(); load(); });
+if (key.value) load();
+</script>
+</body>
+</html>

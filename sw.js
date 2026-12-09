@@ -65,4 +65,4 @@ self.addEventListener('fetch', (e) => {
       .catch(() => caches.open(CACHE).then((c) => c.match(req, { ignoreSearch: true }).then((r) => r || c.match(new URL('index.html', SCOPE).href))))
   );
 });
-// build mxg9yg87
+// build mxgap6u2

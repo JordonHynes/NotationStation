@@ -5,15 +5,16 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob:; worker-src 'self' blob:; connect-src 'self' https://notationstation-api.jordonh.workers.dev; frame-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Notation Station · Help</title>
-<link rel="icon" href="icon-192.png">
+<link rel="icon" href="ns-logo.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
 :root{color-scheme:dark;--bg:#111112;--panel:#1b1b1d;--panel2:#242427;--ink:#e8e8e4;--mute:#9a9aa0;--line:#47474d;--acc:#d0021b}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:16px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 header{border-bottom:1px solid var(--line);background:var(--panel);padding:14px 20px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-header i{width:14px;height:14px;background:var(--acc);display:inline-block}
-header b{font:600 15px ui-monospace,"IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase}
+@font-face{font-family:Montserrat;font-style:normal;font-weight:600;font-display:swap;src:url(montserrat-600.woff2) format("woff2")}
+header i{width:28px;height:28px;background:url(ns-logo.svg) center/contain no-repeat;display:inline-block;flex:none}
+header b{font:600 15px Montserrat,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase}
 header a.app{margin-left:auto;color:var(--ink);border:1px solid var(--line);background:var(--panel2);padding:6px 12px;text-decoration:none;font-size:14px}
 .wrap{display:grid;grid-template-columns:230px minmax(0,1fr);gap:28px;max-width:1120px;margin:0 auto;padding:20px}
 nav{position:sticky;top:16px;align-self:start;font-size:14px}
@@ -265,7 +266,7 @@ td:first-child{white-space:nowrap;width:1%}
   <li><b>alphaTab</b> reads and writes Guitar Pro and MusicXML files (Mozilla Public Licence 2.0).</li>
   <li><b>jsPDF</b> and <b>svg2pdf.js</b> make the PDFs (MIT licence).</li>
   <li>Sounds, all public domain (CC0 1.0): <b>Virtuosity Drums</b> by Versilian Studios; <b>Growlybass</b> and <b>Emilyguitar</b> by Karoryfer Samples; <b>jRhodes</b> by Jeff Learman; the upright piano from the <b>Versilian Community Sample Library</b>.</li>
-  <li><b>IBM Plex Sans Condensed</b> and <b>IBM Plex Mono</b> fonts (SIL Open Font Licence 1.1).</li>
+  <li><b>IBM Plex Sans Condensed</b>, <b>IBM Plex Mono</b> and <b>Montserrat</b> fonts (SIL Open Font Licence 1.1).</li>
 </ul>
 
 <h2 id="format">The .nsong format</h2>

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob:; worker-src 'self' blob:; connect-src 'self' https://notationstation-api.jordonh.workers.dev; frame-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patch notes · Notation Station</title>
+<meta name="description" content="What changed in each version of Notation Station.">
+<meta name="theme-color" content="#0f0f11">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="site.css">
+<style>
+.list{max-width:860px;margin:0 auto}
+.other{text-align:center;color:var(--mute);font-size:15px;margin:-8px 0 40px}
+.rel{border:1px solid var(--line);background:var(--panel);border-radius:var(--r);padding:22px 26px;margin:0 0 16px}
+.rel.latest{border-color:var(--line2);background:radial-gradient(500px 200px at 0% 0%,rgba(208,2,27,.14),transparent 70%),var(--panel)}
+.rel h2{margin:0 0 10px;font:600 20px ui-monospace,"IBM Plex Mono",monospace;display:flex;align-items:center;gap:6px}
+.rel h2 a{color:var(--ink);text-decoration:none}
+.rel p{color:var(--soft);margin:0 0 10px}
+.rel ul{list-style:none;margin:0;padding:0}
+.rel li{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:baseline;padding:8px 0;border-top:1px solid var(--line);color:var(--soft)}
+.rel li:first-child{border-top:0}
+.tag{font:600 11px ui-monospace,"IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:2px 9px;white-space:nowrap;border:1px solid var(--acc2);color:var(--acc2)}
+li.fix .tag{border-color:var(--gold);color:var(--gold)}
+li.inside .tag{border-color:var(--line2);color:var(--mute)}
+code{font:14px ui-monospace,"IBM Plex Mono",monospace;background:var(--panel2);padding:1px 5px;border-radius:4px}
+@media (max-width:600px){.rel{padding:18px}.rel li{grid-template-columns:1fr;gap:4px}.tag{justify-self:start}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="./"><i></i>Notation Station</a>
+  <nav><a class="hide" href="about.html">About</a><a class="hide" href="roadmap.html">Roadmap</a><a class="hide" href="notes.html" aria-current="page">Patch notes</a><a class="hide" href="help.html">Help</a><a class="btn pri" href="./">Open the app</a></nav>
+</div></header>
+<main>
+<section class="pagehead wrap">
+  <p class="kicker">Patch notes</p>
+  <h1>What's changed.</h1>
+  <p>Every version, newest first.</p>
+</section>
+<div class="wrap list">
+  <p class="other">New things reach the beta first: its notes are at <a href="/beta/notes.html">notationstation.ca/beta/notes</a>.</p>
+  <article class="rel latest" id="v0.9.73">
+    <h2><a href="#v0.9.73">0.9.73</a><span class="badge">Latest</span></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Patch notes and a Roadmap, in App settings (and Commands): what changed in each version, and what's coming next. Both are pages on the website too.</span></li><li class="new"><span class="tag">New</span><span>The About page, reworked: plainer words, the dark, white-sheet and light looks side by side, the files it opens and saves grouped clearly, and the plan for version 1.0, which comes as an app you install.</span></li><li class="new"><span class="tag">New</span><span>On a phone held sideways, the editor's tool rows scroll sideways (as they do upright), so the grid gets the room.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.72">
+    <h2><a href="#v0.9.72">0.9.72</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>A new front page at notationstation.ca/about: fresh pictures of the app on a computer and a phone, a section for each part of the band, what's free, what's coming next, and answers to common questions.</span></li><li class="fix"><span class="tag">Fixed</span><span>With repeats written out, Bar settings named the song's bar (&quot;bar 2&quot;) rather than the bar you clicked on the sheet (&quot;bar 6&quot;).</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.71">
+    <h2><a href="#v0.9.71">0.9.71</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Speed check: phones and tablets are named correctly, and it always times the full band at 100% so results compare between devices.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.70">
+    <h2><a href="#v0.9.70">0.9.70</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Keys on two staves: right hand on a treble staff, left hand on a bass staff, joined by a brace. New keys parts start that way; choose One staff or Two staves in Parts &amp; mix.</span></li><li class="fix"><span class="tag">Fixed</span><span>An accent over a high chord landed on the chord name above it.</span></li><li class="fix"><span class="tag">Fixed</span><span>Opening a MusicXML, Guitar Pro or MIDI file that Notation Station exported left out a second guitar and a second keys part.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.69">
+    <h2><a href="#v0.9.69">0.9.69</a></h2>
+    
+    <ul><li class="fix"><span class="tag">Fixed</span><span>A song's mix was saved with stray decimals (a pan of -0.35 came out as -0.35000000000000003). Nothing sounded different.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.68">
+    <h2><a href="#v0.9.68">0.9.68</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Faster edits on long songs: on a 320-bar song at phone speed, a click in the drum grid reaches the screen in 80–120 ms (was 170–210 ms).</span></li><li class="new"><span class="tag">New</span><span>New: Speed check (App settings, or Commands) times a long song on this device and saves nothing. Copy or email the numbers.</span></li><li class="new"><span class="tag">New</span><span>The sounds start loading once the chart is drawn, never ahead of it.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.67">
+    <h2><a href="#v0.9.67">0.9.67</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Only the instruments a song has are loaded: a drums-only song now holds 11 MB of sound instead of 44, so phones are less likely to reload the page in the background.</span></li><li class="new"><span class="tag">New</span><span>On the web site the sounds are now ordinary .mp3 files, kept offline one by one.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.66">
+    <h2><a href="#v0.9.66">0.9.66</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Safari: counts now reach the server from Safari, and the downloaded copy no longer reports a missing-file error when opened in Safari.</span></li><li class="new"><span class="tag">New</span><span>Security: the web site now has a Content Security Policy: only the site's own scripts can run.</span></li><li class="new"><span class="tag">New</span><span>Security: bands you keep are cleaned like songs when they come from a file.</span></li><li class="fix"><span class="tag">Fixed</span><span>After restoring Download all songs, the Grooves list still showed your old grooves until you saved one.</span></li><li class="fix"><span class="tag">Fixed</span><span>Escape didn't close Setlists until you clicked inside it.</span></li><li class="fix"><span class="tag">Fixed</span><span>Chord, key and tuning names no longer go through translation.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.65">
+    <h2><a href="#v0.9.65">0.9.65</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>One window edits a song at a time. If the same song is open in another window (the installed app and a browser tab, say), it shows read-only with &quot;Open here instead&quot;, and follows the other window's saves. Before, both saved their own copy and the last save won.</span></li><li class="new"><span class="tag">New</span><span>Your saved grooves, kits and kept bands now live in the song library, in Download all songs, and no longer share the browser's small settings space.</span></li><li class="new"><span class="tag">New</span><span>Timed backups moved into the library too; you're told if one can't be saved.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.64">
+    <h2><a href="#v0.9.64">0.9.64</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Faster editing on long songs: an edit redraws only the lines of the sheet it changes. On a 320-bar, five-part song a click went from 65–150 ms to about 30 ms on a computer, and from about 450 ms to under 200 ms at phone speed; undo from 160 ms to about 60 ms.</span></li><li class="new"><span class="tag">New</span><span>Undo keeps at most about 30 MB of history (still up to 200 steps), so a long song can't use enough memory for a phone to reload the page.</span></li><li class="inside"><span class="tag">Behind the scenes</span><span>Browser tests also run in Safari's engine; Groove Shaper work (still hidden here).</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.63">
+    <h2><a href="#v0.9.63">0.9.63</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Security: the PDF libraries are up to date (jsPDF 4.2.1, svg2pdf.js 2.9.0), clearing every advisory against them. PDFs look the same.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.62">
+    <h2><a href="#v0.9.62">0.9.62</a></h2>
+    
+    <ul><li class="fix"><span class="tag">Fixed</span><span>A menu opened near the right edge of the window could run off the screen. Every menu now moves back inside it.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.61">
+    <h2><a href="#v0.9.61">0.9.61</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Make your own (on a song someone sent you) asks which band to start with too, the band of the song you were sent among them.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.60">
+    <h2><a href="#v0.9.60">0.9.60</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>New asks which band a song starts with: the band of the song you have open, a band you've kept, or a ready-made one (drums only, drums and bass, rock trio, two guitars, full band, stoner trio in drop C, empty). Keep the band of “…” saves the open song's instruments, tunings, sounds and mix for next time.</span></li><li class="inside"><span class="tag">Behind the scenes</span><span>More Groove Shaper work (still hidden here).</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.59">
+    <h2><a href="#v0.9.59">0.9.59</a></h2>
+    
+    <ul><li class="fix"><span class="tag">Fixed</span><span>A song changed within a second before switching to another song could lose that change if it had never been saved before (the sample song, freshly changed).</span></li><li class="fix"><span class="tag">Fixed</span><span>In other languages, the play box and the selection on the sheet lost their look.</span></li><li class="inside"><span class="tag">Behind the scenes</span><span>Groove Shaper step 4 (still hidden here).</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.58">
+    <h2><a href="#v0.9.58">0.9.58</a></h2>
+    
+    <ul><li class="inside"><span class="tag">Behind the scenes</span><span>A Groove Shaper fix (still hidden here). Nothing changes for you.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.57">
+    <h2><a href="#v0.9.57">0.9.57</a></h2>
+    
+    <ul><li class="fix"><span class="tag">Fixed</span><span>A guitar or bass note held into the next bar showed there on the wrong string (an open B on the G string's 4th fret, an open G on the A string). It now stays on its own string.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.56">
+    <h2><a href="#v0.9.56">0.9.56</a></h2>
+    
+    <ul><li class="inside"><span class="tag">Behind the scenes</span><span>Groove Shaper tidying (still hidden here). Nothing changes for you.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.55">
+    <h2><a href="#v0.9.55">0.9.55</a></h2>
+    
+    <ul><li class="inside"><span class="tag">Behind the scenes</span><span>A Groove Shaper fix (still hidden here). Nothing changes for you.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.54">
+    <h2><a href="#v0.9.54">0.9.54</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Kits of your own: hide the drum rows you don't play, then Kit › Save what's shown as a kit… keeps them by name in the Kit menu (Delete takes one away).</span></li><li class="new"><span class="tag">New</span><span>Drag to paint now works on phones and tablets (it only drew one cell before).</span></li><li class="inside"><span class="tag">Behind the scenes</span><span>More Groove Shaper work (still hidden here). Nothing else changes for you.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.53">
+    <h2><a href="#v0.9.53">0.9.53</a></h2>
+    
+    <ul><li class="inside"><span class="tag">Behind the scenes</span><span>More work on the Groove Shaper (still hidden here until it's been tried on beta). Nothing changes for you.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.16">
+    <h2><a href="#v0.9.16">0.9.16</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Groundwork for a separate beta at notationstation.ca/beta/: the offline support keeps out of the beta's way. Nothing else changes.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.15">
+    <h2><a href="#v0.9.15">0.9.15</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Tab editor: a middle click removes the note you click. A right click no longer puts a note down.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.14">
+    <h2><a href="#v0.9.14">0.9.14</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>The Show and Editor part menus always end with &quot;+ Add instrument…&quot;, which opens Parts &amp; mix right there.</span></li><li class="new"><span class="tag">New</span><span>A new song with only drums showed &quot;Full band&quot; on the sheet while the menu said Drums: both say Drums now.</span></li><li class="new"><span class="tag">New</span><span>The playhead and bar highlight keep running even if something else on the page hits an error while playing.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.13">
+    <h2><a href="#v0.9.13">0.9.13</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Typing a bar number in the editor's bar counter edits in place: &quot;Bar&quot; and the number stay on one line.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.12">
+    <h2><a href="#v0.9.12">0.9.12</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>New songs and Guitar Pro / MIDI imports start with &quot;Fit to screen&quot; layout (songs you already have keep theirs: change it in Sheet settings).</span></li><li class="new"><span class="tag">New</span><span>Editor: click the bar counter (&quot;Bar 12&quot;), type a bar number and press Enter to jump there (Esc cancels).</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.11">
+    <h2><a href="#v0.9.11">0.9.11</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>32nd-note triplets (12 to a beat, like the tom runs in Tom Sawyer bar 60): a new &quot;32nd triplets&quot; grid in the editor, counted 1 e &amp; a, so every note sits on a grid line; the sheet writes them in groups of three with a &quot;3&quot; over each, the way printed charts and Guitar Pro do.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.10">
+    <h2><a href="#v0.9.10">0.9.10</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Security: section names and song titles from someone else's file or link are always shown as plain text (in full screen they could become part of the page).</span></li><li class="new"><span class="tag">New</span><span>IPhone / iPad: sound plays even with the silent switch on.</span></li><li class="new"><span class="tag">New</span><span>Phones: the player bar sits clear of the iPhone's home bar (swiping there switched apps) and no longer scrolls sideways. It shows Play, the bar, tempo and the view; the ⋯ button opens the rest.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.9">
+    <h2><a href="#v0.9.9">0.9.9</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Sharper text on the sheet in every theme (letters had a thin outline that made them look bold and smudged, worst in dark mode).</span></li><li class="new"><span class="tag">New</span><span>Chord names worked out from notes are calmer: at most one per beat, no slash basses (F#m, not F#m/C#), and names never run into each other.</span></li><li class="new"><span class="tag">New</span><span>Follow at top keeps each line's chord names and section label in view.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.8">
+    <h2><a href="#v0.9.8">0.9.8</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>While playing, the fretboard follows the music note by note (it used to change once a bar); when playback stops it shows the cursor's beat again.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.7">
+    <h2><a href="#v0.9.7">0.9.7</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Tab editor on phones: a number pad (0-12, +12 for 13-24) writes frets at the cursor. &quot;Number pad / Fretboard&quot; switches between the two on any device (phones start with the pad, tablets and computers the fretboard).</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.6">
+    <h2><a href="#v0.9.6">0.9.6</a></h2>
+    
+    <ul><li class="fix"><span class="tag">Fixed</span><span>Clicking in the tab grid cut the note back to one cell. A new note keeps the chosen length; clicking a note keeps its length.</span></li><li class="new"><span class="tag">New</span><span>Drag a tab note up or down onto another string: it keeps its pitch, the fret changes.</span></li><li class="new"><span class="tag">New</span><span>The tools over the fretboard are compact icon groups (hover for what each does).</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.5">
+    <h2><a href="#v0.9.5">0.9.5</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Tab editor: clicking a beat number (1 e &amp; a) over the tab moves the cursor there, so the grid and the fretboard show that beat's notes (and plays the chord); it still sets where playback starts.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.4">
+    <h2><a href="#v0.9.4">0.9.4</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Tab editor: clicking a note plays it, and stepping with the arrows plays the chord on each beat. &quot;Sound on / off&quot; (over the fretboard) for quiet editing.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.3">
+    <h2><a href="#v0.9.3">0.9.3</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>The buttons over the fretboard say what they do (Note to string above / below, Dead note, Delete); the &quot;− len / + len&quot; buttons are gone: the note-length buttons on the toolbar set new notes and the note you're on (− = . still work on the keyboard).</span></li></ul>
+  </article>
+  <article class="rel" id="v0.9.2">
+    <h2><a href="#v0.9.2">0.9.2</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>The tab editor has the tuning menu (next to Tab | Roll), the same setting as in Parts &amp; mix. Notes keep their pitch; the frets follow the new tuning.</span></li></ul>
+  </article>
+</div>
+</main>
+<footer><div class="wrap"><span class="brand"><i></i>Notation Station</span><a href="./">The app</a><a href="about.html">About</a><a href="roadmap.html">Roadmap</a><a href="help.html">Help</a><a href="mailto:notationstationhelp@gmail.com">Feedback</a></div></footer>
+</body>
+</html>

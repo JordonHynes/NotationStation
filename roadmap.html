@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob:; worker-src 'self' blob:; connect-src 'self' https://notationstation-api.jordonh.workers.dev; frame-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roadmap · Notation Station</title>
+<meta name="description" content="What we're working on for Notation Station, what comes with version 1.0, and what comes after.">
+<meta property="og:title" content="Notation Station roadmap">
+<meta property="og:image" content="https://notationstation.ca/about-card.jpg">
+<meta name="theme-color" content="#0f0f11">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="site.css">
+<style>
+.road{max-width:900px;margin:0 auto;position:relative;padding-left:44px}
+.road::before{content:"";position:absolute;left:14px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--acc),var(--gold) 55%,var(--line2))}
+.stop{position:relative;margin:0 0 56px}
+.stop::before{content:"";position:absolute;left:-38px;top:6px;width:18px;height:18px;border-radius:50%;background:var(--bg);border:3px solid var(--acc)}
+.stop.later::before{border-color:var(--line2)}
+.stop.big::before{border-color:var(--gold);background:var(--gold);box-shadow:0 0 0 6px rgba(229,181,58,.15)}
+.stop h2{font-size:28px;letter-spacing:-.015em;margin:0 0 4px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.stop h2 small{font:600 12px ui-monospace,"IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.stop>p{color:var(--soft);margin:0 0 18px}
+.items{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.item{border:1px solid var(--line);background:var(--panel);border-radius:var(--r);padding:18px 20px}
+.stop.big .item{border-color:var(--line2)}
+.item b{display:block;font-size:17px;margin-bottom:4px}
+.item span{color:var(--mute);font-size:15px}
+@media (max-width:700px){.items{grid-template-columns:1fr}.road{padding-left:34px}.road::before{left:9px}.stop::before{left:-33px}}
+.ask{max-width:900px;margin:0 auto;text-align:center;border:1px solid var(--line2);border-radius:22px;padding:36px 24px;background:var(--panel)}
+.ask h2{margin:0 0 8px;font-size:28px}
+.ask p{color:var(--soft);margin:0 0 20px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="./"><i></i>Notation Station</a>
+  <nav><a class="hide" href="about.html">About</a><a class="hide" href="roadmap.html" aria-current="page">Roadmap</a><a class="hide" href="notes.html">Patch notes</a><a class="hide" href="help.html">Help</a><a class="btn pri" href="./">Open the app</a></nav>
+</div></header>
+
+<main>
+<section class="pagehead wrap">
+  <p class="kicker">Roadmap</p>
+  <h1>Where it's going.</h1>
+  <p>What we're working on now, what comes with version 1.0, and what comes after. Plans change as we hear from bands, so think of the order as a guide.</p>
+</section>
+
+<div class="wrap">
+<div class="road">
+  <section class="stop">
+    <h2>In the beta now <small>Try it at notationstation.ca/beta</small></h2>
+    <p>New things go to the beta first, so bands can try them before everyone gets them.</p>
+    <div class="items">
+      <div class="item"><b>Groove Shaper</b><span>Try out ideas, loop them while you play, and put them in order. Now on phones held sideways too.</span></div>
+      <div class="item"><b>Linked ideas</b><span>Write a riff once and use it in every song; change it in one place and it changes everywhere.</span></div>
+    </div>
+  </section>
+
+  <section class="stop">
+    <h2>Next <small>Before 1.0</small></h2>
+    <p>Filling in what you'd expect from a notation app, and making it faster to write.</p>
+    <div class="items">
+      <div class="item"><b>Chart marks</b><span>Dynamics, crescendos, D.S. and coda, fermatas and slurs.</span></div>
+      <div class="item"><b>Faster note entry</b><span>Write straight onto the score, from your computer keyboard or a MIDI keyboard or e-kit.</span></div>
+      <div class="item"><b>Audio export</b><span>Save the band as an MP3 or WAV, and practise with a speed trainer that speeds up each time round.</span></div>
+      <div class="item"><b>Every feature on every screen</b><span>Phones get the same tools as computers, and the app fits around rounded corners and camera cut-outs.</span></div>
+    </div>
+  </section>
+
+  <section class="stop big">
+    <h2>Version 1.0 <small>The app</small></h2>
+    <p>Notation Station as an app you install, alongside the browser version.</p>
+    <div class="items">
+      <div class="item"><b>An app to install</b><span>Opens like any other app, with your songs in a folder you choose and updates that arrive on their own.</span></div>
+      <div class="item"><b>Everything from the browser version</b><span>The same app, the same songs, the same files. Nothing you've made gets left behind.</span></div>
+    </div>
+  </section>
+
+  <section class="stop later">
+    <h2>After 1.0</h2>
+    <p>Bigger pieces, in roughly this order.</p>
+    <div class="items">
+      <div class="item"><b>Practice trainer</b><span>Play along on a MIDI keyboard, an e-kit, or your own instrument through a mic or audio interface, and see how your timing and notes went. Scales, rudiments and classical studies.</span></div>
+      <div class="item"><b>Working together</b><span>Keep your songs in sync between devices and share a space with your band, with comments on bars. When bands ask for it.</span></div>
+      <div class="item"><b>Shape each drum</b><span>EQ the kick, snare, toms and cymbals one at a time, so the kit sits the way you want in the mix.</span></div>
+      <div class="item"><b>Play along with the record</b><span>Line the chart up with a recording, then slow it down and loop it without changing the pitch.</span></div>
+    </div>
+  </section>
+</div>
+
+<section class="ask">
+  <h2>What would you move up?</h2>
+  <p>Tell us what your band needs most. It really does change the order.</p>
+  <a class="btn pri" href="mailto:notationstationhelp@gmail.com?subject=Roadmap">Write to us</a>
+</section>
+</div>
+</main>
+
+<footer><div class="wrap"><span class="brand"><i></i>Notation Station</span><a href="./">The app</a><a href="about.html">About</a><a href="notes.html">Patch notes</a><a href="help.html">Help</a><a href="mailto:notationstationhelp@gmail.com">Feedback</a></div></footer>
+</body>
+</html>

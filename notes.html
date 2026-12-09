@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob:; worker-src 'self' blob:; connect-src 'self' https://notationstation-api.jordonh.workers.dev; frame-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patch notes · Notation Station Beta</title>
+<meta name="description" content="What changed in each version of Notation Station.">
+<meta name="theme-color" content="#0f0f11">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="site.css">
+<style>
+.list{max-width:860px;margin:0 auto}
+.other{text-align:center;color:var(--mute);font-size:15px;margin:-8px 0 40px}
+.rel{border:1px solid var(--line);background:var(--panel);border-radius:var(--r);padding:22px 26px;margin:0 0 16px}
+.rel.latest{border-color:var(--line2);background:radial-gradient(500px 200px at 0% 0%,rgba(208,2,27,.14),transparent 70%),var(--panel)}
+.rel h2{margin:0 0 10px;font:600 20px ui-monospace,"IBM Plex Mono",monospace;display:flex;align-items:center;gap:6px}
+.rel h2 a{color:var(--ink);text-decoration:none}
+.rel p{color:var(--soft);margin:0 0 10px}
+.rel ul{list-style:none;margin:0;padding:0}
+.rel li{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:baseline;padding:8px 0;border-top:1px solid var(--line);color:var(--soft)}
+.rel li:first-child{border-top:0}
+.tag{font:600 11px ui-monospace,"IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:2px 9px;white-space:nowrap;border:1px solid var(--acc2);color:var(--acc2)}
+li.fix .tag{border-color:var(--gold);color:var(--gold)}
+li.inside .tag{border-color:var(--line2);color:var(--mute)}
+code{font:14px ui-monospace,"IBM Plex Mono",monospace;background:var(--panel2);padding:1px 5px;border-radius:4px}
+@media (max-width:600px){.rel{padding:18px}.rel li{grid-template-columns:1fr;gap:4px}.tag{justify-self:start}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="./"><i></i>Notation Station</a>
+  <nav><a class="hide" href="about.html">About</a><a class="hide" href="roadmap.html">Roadmap</a><a class="hide" href="notes.html" aria-current="page">Patch notes</a><a class="hide" href="help.html">Help</a><a class="btn pri" href="./">Open the app</a></nav>
+</div></header>
+<main>
+<section class="pagehead wrap">
+  <p class="kicker">Patch notes · Beta</p>
+  <h1>What's changed.</h1>
+  <p>Every version, newest first.</p>
+</section>
+<div class="wrap list">
+  <p class="other">These are the beta's notes. The main app's are at <a href="/notes.html">notationstation.ca/notes</a>.</p>
+  <article class="rel latest" id="v0.16.0-beta.35">
+    <h2><a href="#v0.16.0-beta.35">0.16.0-beta.35</a><span class="badge">Latest</span></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>The Groove Shaper on a phone held sideways: the ideas panel sits down the right instead of covering the editor, the bars along the top fit on one line each, and the editor's tools scroll sideways so the grid gets the room. The editor's tool rows scroll sideways on a sideways phone in the song too.</span></li><li class="new"><span class="tag">New</span><span>Patch notes and a Roadmap, in App settings (and Commands): what changed in each version, and what's coming next. Both are pages on the website too.</span></li><li class="new"><span class="tag">New</span><span>The About page, reworked: plainer words, the dark, white-sheet and light looks side by side, the files it opens and saves grouped clearly, and the plan for version 1.0, which comes as an app you install.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.34">
+    <h2><a href="#v0.16.0-beta.34">0.16.0-beta.34</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>A new front page at notationstation.ca/about: fresh pictures of the app on a computer and a phone, a section for each part of the band, what's free, what's coming next, and answers to common questions. The pictures are sharper on high-resolution screens and lighter to load.</span></li><li class="fix"><span class="tag">Fixed</span><span>With repeats written out, Bar settings named the song's bar (&quot;bar 2&quot;) rather than the bar you clicked on the sheet (&quot;bar 6&quot;).</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.33">
+    <h2><a href="#v0.16.0-beta.33">0.16.0-beta.33</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Speed check: phones and tablets are named correctly (an Android device came out as &quot;Linux&quot;), and it always times the full band at 100%, whatever view you have open, so results compare between devices. The feedback form names devices the same way.</span></li><li class="inside"><span class="tag">Behind the scenes</span><span>The newest TypeScript (7.0) and test runner (Vitest 5), VexFlow 4.2.5, and newer GitHub build tools. Nothing you'll see.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.32">
+    <h2><a href="#v0.16.0-beta.32">0.16.0-beta.32</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Keys on two staves: the right hand on a treble staff and the left hand on a bass staff below it (split at middle C), joined by a brace. Before, low notes hung under a stack of ledger lines. It's the new default for keys parts; choose One staff or Two staves in Parts &amp; mix. Songs you already have keep one staff until you change it.</span></li><li class="fix"><span class="tag">Fixed</span><span>An accent over a high chord landed on the chord name above it (&quot;Em&quot; read as &quot;Ëm&quot;). The staff now makes room for it.</span></li><li class="fix"><span class="tag">Fixed</span><span>Opening a MusicXML, Guitar Pro or MIDI file that Notation Station exported left out a second guitar and a second keys part. Files made here now come back with every part. (Other people's files still start with the busiest track of each kind; tick any others you want.)</span></li><li class="new"><span class="tag">New</span><span>Releases are now published by GitHub once every check passes.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.31">
+    <h2><a href="#v0.16.0-beta.31">0.16.0-beta.31</a></h2>
+    
+    <ul><li class="fix"><span class="tag">Fixed</span><span>A song's mix was saved with stray decimals (a pan of -0.35 came out as -0.35000000000000003). Nothing sounded different; the files are tidier.</span></li><li class="inside"><span class="tag">Behind the scenes</span><span>Tests: a long prog-rock test song, &quot;Clockwork Meridian&quot; (in the examples folder), now runs on every change. It covers seven time signatures, tempo changes, repeats and endings, % and slash bars, a capo, harmonics, bends, slides, hammer-ons, triplets, sextuplets, 32nds, the 7-piece kit, lyrics with a melisma, two guitars and two keyboard parts. Every view must draw every line, the app must keep every note, and the 13/8 section must play.</span></li><li class="inside"><span class="tag">Behind the scenes</span><span>GitHub is set up to publish a release from a version tag, with every check run first.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.30">
+    <h2><a href="#v0.16.0-beta.30">0.16.0-beta.30</a></h2>
+    <p>Towards 1.0: faster on long songs, and ready for real phones.</p>
+    <ul><li class="new"><span class="tag">New</span><span>Faster edits on long songs. On a 320-bar, five-part song at phone speed, a click in the drum grid now reaches the screen in 80–120 ms, down from 170–210 ms this morning (and about 450 ms last week). The drum grid no longer looks up every tick of every cell, and the sheet and grid no longer make the browser lay out the whole page in the middle of a redraw.</span></li><li class="new"><span class="tag">New</span><span>New: Speed check (App settings, or Commands). It opens a tab that times a long song on this device: opening it, a dozen edits and undos, and when the sounds are ready. Nothing is saved: no song, no backup, no setting. Copy or email the numbers so phones and tablets can be compared.</span></li><li class="new"><span class="tag">New</span><span>The sounds now start loading once the chart is drawn, never ahead of it, so a slow phone or network shows you the chart first.</span></li><li class="inside"><span class="tag">Behind the scenes</span><span>Everything the app asks of the device (saving and sharing files, opened files, the clipboard, settings, MIDI, keeping the screen on, updates) now goes through one place, ready for the iPhone, Android and desktop apps. Releases can now go out from a version tag, with every check run first.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.29">
+    <h2><a href="#v0.16.0-beta.29">0.16.0-beta.29</a></h2>
+    <p>Towards 1.0: lighter on phones.</p>
+    <ul><li class="new"><span class="tag">New</span><span>Only the instruments a song has are loaded. Each sampled instrument (bass, guitar, Rhodes, piano) is loaded the first time a song has a part that plays it. Loaded sound takes about ten times the room of the file, so a drums-only song now holds 11 MB of sound instead of 44, and a drums, bass and guitar song about 28 MB. Phones are less likely to reload the page in the background.</span></li><li class="new"><span class="tag">New</span><span>On the web site the sounds are now ordinary .mp3 files, kept offline one by one. The downloaded copy still carries them inside its one file.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.28">
+    <h2><a href="#v0.16.0-beta.28">0.16.0-beta.28</a></h2>
+    <p>Towards 1.0: Safari and security.</p>
+    <ul><li class="new"><span class="tag">New</span><span>Safari: counts now reach the server from Safari (it was dropping them), and the downloaded copy no longer reports a missing-file error when opened in Safari. Every browser test now passes in Safari's engine, desktop and iPhone, and must pass before a release.</span></li><li class="new"><span class="tag">New</span><span>Security: the web site now has a Content Security Policy. Only the site's own scripts can run, so text that ever slipped into a page as markup still couldn't run anything. A new test restores a backup with harmful text in every kit, band, groove, pad, idea and setlist name and checks that none of it becomes markup.</span></li><li class="new"><span class="tag">New</span><span>Security: bands you keep are cleaned like songs when they come from a file (their mix and sound settings included).</span></li><li class="new"><span class="tag">New</span><span>Security: package updates are checked on every push (npm audit), and update requests come in automatically every week.</span></li><li class="fix"><span class="tag">Fixed</span><span>After restoring Download all songs, the Grooves list still showed your old grooves until you saved one.</span></li><li class="fix"><span class="tag">Fixed</span><span>Escape didn't close Setlists until you clicked inside it.</span></li><li class="fix"><span class="tag">Fixed</span><span>Chord, key and tuning names were going through translation, which could have written wrong names into songs in another language.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.27">
+    <h2><a href="#v0.16.0-beta.27">0.16.0-beta.27</a></h2>
+    <p>Towards 1.0: your work is safer.</p>
+    <ul><li class="new"><span class="tag">New</span><span>One window edits a song at a time. If the same song is open in another window (the installed app and a browser tab, say), it shows read-only with &quot;Open here instead&quot;, and follows the other window's saves. Before, both saved their own copy and the last save won.</span></li><li class="new"><span class="tag">New</span><span>Your saved grooves, your kits and the bands you keep now live in the song library, not in browser settings: they're in Download all songs (and come back when you restore it), and they no longer share settings' small space.</span></li><li class="new"><span class="tag">New</span><span>Timed backups moved into the library too. Before, ten backups of a long song could fill the browser's settings space, and backups and settings then stopped saving without a word; now you're told if a backup can't be saved.</span></li><li class="new"><span class="tag">New</span><span>Download all songs works when you have kits or bands but no songs yet.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.26">
+    <h2><a href="#v0.16.0-beta.26">0.16.0-beta.26</a></h2>
+    <p>Towards 1.0: speed and safety.</p>
+    <ul><li class="new"><span class="tag">New</span><span>Faster editing on long songs: an edit redraws only the lines of the sheet it changes (the others are kept as drawn). On a 320-bar, five-part song a click went from 65–150 ms to about 30 ms on a computer, and from about 450 ms to under 200 ms at phone speed; undo from 160 ms to about 60 ms.</span></li><li class="new"><span class="tag">New</span><span>Undo keeps at most about 30 MB of history (still up to 200 steps), so a long song can't use enough memory for a phone to reload the page.</span></li><li class="new"><span class="tag">New</span><span>Linked copies from pads that aren't in this library (a song someone sent you, a pad you deleted) show as plain bars, without chips.</span></li><li class="inside"><span class="tag">Behind the scenes</span><span>Tests: the browser tests now also run in Safari's engine (WebKit) on every push.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.25">
+    <h2><a href="#v0.16.0-beta.25">0.16.0-beta.25</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Security: the PDF libraries are up to date (jsPDF 4.2.1, svg2pdf.js 2.9.0), clearing every advisory against them. PDFs look the same.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.24">
+    <h2><a href="#v0.16.0-beta.24">0.16.0-beta.24</a></h2>
+    
+    <ul><li class="fix"><span class="tag">Fixed</span><span>A menu opened near the right edge (Ideas ▾ with the editor docked to the side) ran off the screen. Every menu now moves back inside the window.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.23">
+    <h2><a href="#v0.16.0-beta.23">0.16.0-beta.23</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Make your own (on a song someone sent you) asks which band to start with too, the band of the song you were sent among them, and starts the song once you've picked.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.22">
+    <h2><a href="#v0.16.0-beta.22">0.16.0-beta.22</a></h2>
+    <p>Groove Shaper step 5: starting points, and Replace parts.</p>
+    <ul><li class="new"><span class="tag">New</span><span>New asks which band a song starts with: the band of the song you have open, a band you've kept, or a ready-made one (drums only, drums and bass, rock trio, two guitars, full band, stoner trio in drop C, empty). Keep the band of “…” saves the open song's instruments, tunings, sounds and mix. New pads use the same list.</span></li><li class="new"><span class="tag">New</span><span>Ideas ▾ moved into Bar tools, next to Shape these bars (and in an empty song's editor: Or start from an idea).</span></li><li class="new"><span class="tag">New</span><span>Replace parts…: some of an idea's parts (say, its drums) over the bars from the selected one, every other instrument kept. It warns first about a different time signature, running past the end and parts the song gets. Linked for those parts only: a push changes them and nothing else.</span></li><li class="new"><span class="tag">New</span><span>Hear the arrangement shows the sheet even when you'd hidden it, with Back to editing above it (it was a blank screen).</span></li><li class="fix"><span class="tag">Fixed</span><span>An instrument added to a song or pad from an idea could get an id too long to load again.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.21">
+    <h2><a href="#v0.16.0-beta.21">0.16.0-beta.21</a></h2>
+    <p>Groove Shaper step 4: between songs and pads.</p>
+    <ul><li class="new"><span class="tag">New</span><span>Shape these bars (Bar tools): the selected bars (up to 4) become an idea in the Shaper; the song's bars become a linked copy of it. The pad takes any instruments the song has that it doesn't.</span></li><li class="new"><span class="tag">New</span><span>Put back in “your song” (ideas panel): your changes go back over those bars, one undo in the song.</span></li><li class="new"><span class="tag">New</span><span>Ideas ▾ (next to Song | Shaper): put a pad's idea into the song after the selected bar, linked (its instruments come with it), or open it in the Shaper.</span></li><li class="new"><span class="tag">New</span><span>Linked copies show on the sheet with a chain chip (a dot when the idea has changed since); a linked bar's note above the editor has Open in the Shaper and Unlink. Changing a copy's notes in the song unlinks it.</span></li><li class="new"><span class="tag">New</span><span>Push… (ideas panel): every song with an older copy of the idea, ticked; push brings it in (section names, repeats and tempo changes stay). Undo push for the songs in your library; Undo in the open song.</span></li><li class="fix"><span class="tag">Fixed</span><span>A song changed within a second before switching to another song (or into the Shaper) could lose that change if it had never been saved before (the sample song, freshly changed).</span></li><li class="fix"><span class="tag">Fixed</span><span>In other languages, the play box and the selection on the sheet lost their look.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.20">
+    <h2><a href="#v0.16.0-beta.20">0.16.0-beta.20</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Shaper: bars after the first no longer squeeze drum letters and colour stripes in between them.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.19">
+    <h2><a href="#v0.16.0-beta.19">0.16.0-beta.19</a></h2>
+    
+    <ul><li class="fix"><span class="tag">Fixed</span><span>A guitar or bass note held into the next bar showed there on the wrong string (an open B on the G string's 4th fret, an open G on the A string). It now stays on its own string, in the song editor and the Shaper.</span></li><li class="new"><span class="tag">New</span><span>Shaper: with drum names hidden, each letter sits centred in its box; − to hide a row shows when you point at it.</span></li><li class="new"><span class="tag">New</span><span>Shaper: hiding the sheet hides its zoom buttons too.</span></li><li class="new"><span class="tag">New</span><span>Help: how to get an idea into a song for now (Copy in the Shaper, Paste in the song).</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.18">
+    <h2><a href="#v0.16.0-beta.18">0.16.0-beta.18</a></h2>
+    <p>Groove Shaper tidying.</p>
+    <ul><li class="new"><span class="tag">New</span><span>The drum names switch moved from the bar above the editor to a small Letters only / Show names button under the grid, beside the hidden rows.</span></li><li class="new"><span class="tag">New</span><span>No sideways scrollbar under the sheet strip (it always fits the width).</span></li><li class="new"><span class="tag">New</span><span>The editor's fold and dock buttons are gone in the Shaper, where they did nothing.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.17">
+    <h2><a href="#v0.16.0-beta.17">0.16.0-beta.17</a></h2>
+    
+    <ul><li class="fix"><span class="tag">Fixed</span><span>Switching Song → Shaper a second time opened the pad but stayed in Song mode (no ideas panel, the Song button lit). Your songs were never touched.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.16">
+    <h2><a href="#v0.16.0-beta.16">0.16.0-beta.16</a></h2>
+    <p>Groove Shaper, a third pass, and kits of your own.</p>
+    <ul><li class="new"><span class="tag">New</span><span>Kits of your own: hide the drum rows you don't play, then Kit › Save what's shown as a kit… keeps them by name in the Kit menu (and Delete takes one away).</span></li><li class="new"><span class="tag">New</span><span>Drag to paint works on phones and tablets (it only drew one cell before), and in the Shaper a drag paints straight across bars.</span></li><li class="new"><span class="tag">New</span><span>Song | Shaper moved to the right, between Redo and Share.</span></li><li class="new"><span class="tag">New</span><span>Shaper: an idea's bars sit on one row (4 bars at most for now); zoom scales from a fitted row and scrolls sideways past 100%.</span></li><li class="new"><span class="tag">New</span><span>Shaper: a time signature button for the whole idea; Names switches drum names off so only the letters show; less space above the staff in the sheet strip.</span></li><li class="new"><span class="tag">New</span><span>Shaper: a new pad starts with your song's instruments, and more can be added from the part menu.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.15">
+    <h2><a href="#v0.16.0-beta.15">0.16.0-beta.15</a></h2>
+    <p>Groove Shaper, a second layout pass.</p>
+    <ul><li class="fix"><span class="tag">Fixed</span><span>Picking a bar to the left of the one you were on stopped the other bars from drawing (bars 3 and 4 blank, the bar number stuck, a part change not reaching every bar, zoom breaking the grid).</span></li><li class="new"><span class="tag">New</span><span>+ and − after the last bar make the idea longer or shorter, right in the editor.</span></li><li class="new"><span class="tag">New</span><span>Bars size to the space: up to 4 to a row, never stretched wide when there are only one or two. Zoom is a percentage, like the sheet's.</span></li><li class="new"><span class="tag">New</span><span>The sheet strip is just the notes: no title, part name or tempo. One instrument at a time: the sheet shows the part you're editing (no Full band).</span></li><li class="new"><span class="tag">New</span><span>The bar between the sheet strip and the editor drags (double-click resets it); hiding the sheet gives the editor all the room.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.14">
+    <h2><a href="#v0.16.0-beta.14">0.16.0-beta.14</a></h2>
+    <p>Groove Shaper: a layout built around the editor.</p>
+    <ul><li class="new"><span class="tag">New</span><span>The editor is the main area, showing every bar of the idea at once (drum grid, tab or piano roll), wrapping to the width; click or paint in any bar. − ⇔ + makes the bars narrower or wider. The playhead runs across them.</span></li><li class="new"><span class="tag">New</span><span>The sheet is a strip above it; Sheet in the play bar hides it.</span></li><li class="new"><span class="tag">New</span><span>Ideas and the arrangement are in a small panel you can move by its title, opened and closed with Ideas at the top.</span></li><li class="new"><span class="tag">New</span><span>Shaping always puts the editor under the sheet strip; your song keeps its own docking (beside or below) and gets it back.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.13">
+    <h2><a href="#v0.16.0-beta.13">0.16.0-beta.13</a></h2>
+    <p>Groove Shaper, step 3: the first screen to try (beta only; tablets and computers).</p>
+    <ul><li class="new"><span class="tag">New</span><span>Song | Shaper at the top. Your song is saved and put away exactly as it was (undo, selection, where you were) and comes back the same; nothing you do in the Shaper touches it.</span></li><li class="new"><span class="tag">New</span><span>A pad's ideas on a shelf: pick one and it's on the sheet with the editors under it, going round while you play. Name it, make it longer or shorter, duplicate or delete it, add a new one.</span></li><li class="new"><span class="tag">New</span><span>The arrangement: ideas in order, each ×1 to ×8; drag to reorder (or Alt + ← →). Hear the arrangement plays the whole thing from the sheet, with its sections named after the ideas.</span></li><li class="new"><span class="tag">New</span><span>Pads ▾: open, new (drums and bass), delete, save as a .nspad file, open a .nspad file. Save (and the Save command) saves the pad while you're shaping.</span></li><li class="new"><span class="tag">New</span><span>Its own soft colour, in dark and light. Help › Groove Shaper.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.12">
+    <h2><a href="#v0.16.0-beta.12">0.16.0-beta.12</a></h2>
+    <p>Groove Shaper, step 2: pads, behind the scenes. Nothing new to see yet (the Shaper's screen is step 3).</p>
+    <ul><li class="new"><span class="tag">New</span><span>Pads: a band with ideas (passages as many bars long as you set, starting at 2) and an arrangement (ideas in order, each ×n). Saved in your library next to songs, included in Download all songs, shared as .nspad files.</span></li><li class="new"><span class="tag">New</span><span>Push to linked: an idea put into a song remembers where it came from. Editing the idea changes no song until you push; a push keeps the song's own section names and repeats; changing the notes of a copied bar in the song unlinks that bar, so a push never writes over your own changes.</span></li><li class="new"><span class="tag">New</span><span>The library keeps one connection open instead of one per read, and says so if an older version in another tab is holding up an update.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.11">
+    <h2><a href="#v0.16.0-beta.11">0.16.0-beta.11</a></h2>
+    <p>Groove Shaper, step 1: ready for other languages. Nothing you see changes.</p>
+    <ul><li class="new"><span class="tag">New</span><span>Every word the app shows (about 1,260 strings: menus, labels, tooltips, messages, the mixer, the editors, the chart's own words) is in one catalogue, ready for translation. Canadian French and Spanish come first, later.</span></li><li class="new"><span class="tag">New</span><span>Messages are whole sentences with named fill-ins, plurals follow each language's rules, numbers are written the language's way, and note and key names can follow the language (Do Ré Mi, H for B in German).</span></li><li class="new"><span class="tag">New</span><span>A test language (add ?lang=pseudo to the address) shows every word accented and a third longer, to catch anything missed and any layout that breaks with longer words. A test goes through every menu and editor in it.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.10">
+    <h2><a href="#v0.16.0-beta.10">0.16.0-beta.10</a></h2>
+    <p>The share loop (0.15, built after 0.16).</p>
+    <ul><li class="new"><span class="tag">New</span><span>A song someone sent you says &quot;Made with Notation Station · Make your own&quot; (in the bar above the song, and in full screen): one tap starts a song of your own. The song you were sent stays in its file.</span></li><li class="new"><span class="tag">New</span><span>A front page at notationstation.ca/about: what the app does, with pictures, and the way in. The app itself stays at notationstation.ca. Links to either page now show a picture and a description when posted in a chat or on social media.</span></li><li class="new"><span class="tag">New</span><span>Ref tags: a link with ?ref=something (notationstation.ca/?ref=reddit) is counted once as that tag only, then taken out of the address. The PDF's &quot;Made with Notation Station&quot; line links to the front page (counted as ?ref=pdf). Totals only, never a person; switched off with the other totals in App settings.</span></li><li class="new"><span class="tag">New</span><span>Stats page: the tags, Make your own and front page visits.</span></li><li class="new"><span class="tag">New</span><span>Drums › Hat pulse: regular strokes and ghosts (8ths: regular, ghost; 16ths: regular, ghost, regular, ghost; triplets: regular, ghost, ghost) instead of accents. Accent the beat is still there.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.9">
+    <h2><a href="#v0.16.0-beta.9">0.16.0-beta.9</a></h2>
+    <p>Sound, part 4: MIDI out (Chrome, Edge, Firefox).</p>
+    <ul><li class="new"><span class="tag">New</span><span>Mixer › MIDI out on every strip: send a part, or the drums, to a synth, a keyboard or a DAW, on the channel you pick. The drums go out as General MIDI notes on channel 10.</span></li><li class="new"><span class="tag">New</span><span>Notes are time-stamped from the same schedule as the sound, so they keep time with it and the playhead. Bends go out as pitch bend; mute and solo apply; level and pan go out as CC 7 / CC 10 (can be switched off).</span></li><li class="new"><span class="tag">New</span><span>Play the sound here too, or MIDI only. Stop ends every note that went out. Painting notes in the editor plays them out too.</span></li><li class="new"><span class="tag">New</span><span>Where each part goes is this device's: a song you share keeps its own sound. An unplugged output falls back to the sound here.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.8">
+    <h2><a href="#v0.16.0-beta.8">0.16.0-beta.8</a></h2>
+    <p>Sound, part 3: the band.</p>
+    <ul><li class="new"><span class="tag">New</span><span>Mixer › the Band strip: Glue (how much the band is compressed together; its starting point is the sound you had), Loudness (the whole band up to 8 dB louder, kept from clipping) and Room (a shared room every part plays in). Saved with the song.</span></li><li class="new"><span class="tag">New</span><span>Balance the band: one tap to a starting mix: a level for each kind of part, guitars and keys a little left and right, a touch of EQ where parts usually fight (bass lows, vocal presence). Effects stay; undo puts it back.</span></li><li class="new"><span class="tag">New</span><span>The mixer opens wide enough for every strip; Reset clears the band settings too.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.7">
+    <h2><a href="#v0.16.0-beta.7">0.16.0-beta.7</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Paste special: clearer choices, and replacing is the default. &quot;Replace notes&quot; clears the picked instruments in the target bars, then pastes; &quot;Add on top&quot; keeps what's there; &quot;Replace whole bars&quot; swaps the bars. (Switched to Replace notes for everyone once.)</span></li><li class="new"><span class="tag">New</span><span>The ▾ on Loop, Click and the other split buttons is centred again.</span></li><li class="new"><span class="tag">New</span><span>Tablets and phones: a menu open in the floating editor (Paste special, Duplicate, Transpose) is no longer drawn under the editor's drag bar.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.6">
+    <h2><a href="#v0.16.0-beta.6">0.16.0-beta.6</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Chords ▾: closing Bar tools with the Chords panel open no longer leaves the panel behind (and opening Bar tools brings it back). Its arrow points the same way as Bar tools' and Bar settings': ▾ when open.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.5">
+    <h2><a href="#v0.16.0-beta.5">0.16.0-beta.5</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>The ▾ on split buttons (Loop, Click, Open, Save, Export PDF, Duplicate, Paste) is the same triangle as the menus' (Full band, tuning, capo).</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.4">
+    <h2><a href="#v0.16.0-beta.4">0.16.0-beta.4</a></h2>
+    <p>Sound, part 2: effects.</p>
+    <ul><li class="new"><span class="tag">New</span><span>Mixer › Effects on any part: presets made for each instrument (guitar: Crunch, Clean chorus, Lead, Ambient, Surf; bass: Tight, Grit, Chorus bass; keys: Room, Vintage, Wide; vocals: Plate, Slapback, Big hall; drums: Tight, Room, Big room), then up to four effects in order from drive, compressor, chorus, tremolo, delay and reverb, each with two settings, an On / Off switch and ×.</span></li><li class="new"><span class="tag">New</span><span>The delay keeps time with the song (1/8, dotted 1/8, 1/4, dotted 1/4) and the practice speed. The reverb is a generated room: no downloads.</span></li><li class="new"><span class="tag">New</span><span>Every preset is levelled to sound about as loud as the part without it, so switching one on never jumps out of the mix.</span></li><li class="new"><span class="tag">New</span><span>Effects are saved with the song, like the rest of the mix.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.3">
+    <h2><a href="#v0.16.0-beta.3">0.16.0-beta.3</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Mixer on the player bar: the faders button beside the volume opens it in one click (on a phone, under ⋯).</span></li><li class="new"><span class="tag">New</span><span>Buttons that cycle through options (Full / Notes / Tab, the note type, the technique, the theme) show a dot for each option along their foot, the current one filled. The lights on on/off buttons are gone.</span></li><li class="new"><span class="tag">New</span><span>One arrow everywhere: the menus in the bars (tuning, capo, hat pulse, kit) and the ▾ on Bar tools, Bar settings, Chords and the rest are the same small triangle.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.2">
+    <h2><a href="#v0.16.0-beta.2">0.16.0-beta.2</a></h2>
+    <p>Sound, part 1: the mixer.</p>
+    <ul><li class="new"><span class="tag">New</span><span>Mixer (Parts &amp; mix › Mixer…, or Ctrl+K › Mixer): a strip per part with its level, pan and a three-band EQ (high, mid, low), heard as you move them, even while playing. Saved with the song: whoever opens your .nsong hears the same balance. Undo takes a change back.</span></li><li class="new"><span class="tag">New</span><span>Mute, solo and the new Focus (that part up, the rest of the band quieter) stay on this device, as practice settings.</span></li><li class="new"><span class="tag">New</span><span>Part volumes in Parts &amp; mix are now the song's too. (Volumes set on this device before are not carried over: every part starts at its default level.)</span></li><li class="new"><span class="tag">New</span><span>Buttons that switch something on and off show a small light in their top corner: a ring when off, filled when on. Live in full screen is one of them now.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.16.0-beta.1">
+    <h2><a href="#v0.16.0-beta.1">0.16.0-beta.1</a></h2>
+    <p>The start of 0.16 (Sound), with fixes from phone testing.</p>
+    <ul><li class="new"><span class="tag">New</span><span>Full screen: zoom − / + with the size as a percentage (as on the sheet), volume − / + and Mute (with one part shown it mutes that part; with the full band, all sound). A tap on the music moves the start marker there; the left and right edges of the sheet turn pages.</span></li><li class="new"><span class="tag">New</span><span>Touch screens: hold a bar on the sheet to select it, then drag, or tap another bar, to select up to it.</span></li><li class="new"><span class="tag">New</span><span>Phones and tablets: undo and redo arrows beside the part menu in the editor.</span></li><li class="new"><span class="tag">New</span><span>The download's Example songs folder has the sample song, Late Bus Home.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.14.0-beta.6">
+    <h2><a href="#v0.14.0-beta.6">0.14.0-beta.6</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Drum editor: Hat open sits above Hi-hat, and Ride bell above Ride (the higher sound on the higher row). The notation key follows the same order.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.14.0-beta.5">
+    <h2><a href="#v0.14.0-beta.5">0.14.0-beta.5</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>A real sample song for newcomers: &quot;Late Bus Home&quot;, an original with every part (drums, guitar, bass, vocals, keys): intro arpeggios, a palm-muted verse with lyrics, a 7/8 pre-chorus, a strummed chorus, a bridge of slash bars and band hits, and a repeated outro. (The old sample, a chart of every feature, stays for the tests.)</span></li><li class="new"><span class="tag">New</span><span>The fonts come with the app: nothing loads from Google Fonts any more, and they work offline from the first visit.</span></li><li class="new"><span class="tag">New</span><span>A check that no text in a song (titles, part names, sections, cues, chords, lyrics) can ever inject markup, run on every change.</span></li><li class="new"><span class="tag">New</span><span>Numbers page for Jordon: notationstation.ca/stats.html (password needed): devices per week, songs sent, PDFs, errors.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.14.0-beta.4">
+    <h2><a href="#v0.14.0-beta.4">0.14.0-beta.4</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Know when something breaks: the first time something goes wrong, the app asks whether to send error reports (the error, the app version and the browser's name; never anything from your songs). App settings › Send error reports switches them on or off.</span></li><li class="new"><span class="tag">New</span><span>Weekly totals: anonymous counts (a device used it this week, songs sent, songs opened from a file, PDFs, imports, new songs), with no ID. App settings › Count this device in weekly totals turns them off. Both go to Notation Station's own small service, which keeps no IP addresses. The downloaded copy sends nothing.</span></li><li class="new"><span class="tag">New</span><span>Help: new Privacy section (everything that leaves your device) and Licences and thanks.</span></li><li class="new"><span class="tag">New</span><span>Full-band PDFs: lines sit together from the top of the page instead of being spread apart; only a nearly full page spreads them, and only a little.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.14.0-beta.3">
+    <h2><a href="#v0.14.0-beta.3">0.14.0-beta.3</a></h2>
+    <p>PDFs made for paper.</p>
+    <ul><li class="new"><span class="tag">New</span><span>The PDF is laid out for the page, not copied from the screen: a staff size a reader expects (7 mm for a part on its own, down to about 5 mm for a full band), so a full-band page holds 2 to 3 lines instead of 1.</span></li><li class="new"><span class="tag">New</span><span>After the first line, a part that only rests on a line is left out of it, as printed scores do (PDF ▾ › &quot;Leave out resting parts after line 1&quot;, on by default).</span></li><li class="new"><span class="tag">New</span><span>Less fixed space between staves on paper; a full page spreads its lines down to the foot.</span></li><li class="new"><span class="tag">New</span><span>Part names in the full-band margin are no longer cut off (&quot;Rhythm Guitar&quot; read &quot;hythm G.&quot;).</span></li><li class="new"><span class="tag">New</span><span>Tom Sawyer, full band: 24 pages before, 18 now.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.14.0-beta.2">
+    <h2><a href="#v0.14.0-beta.2">0.14.0-beta.2</a></h2>
+    <p>Songs travel as files now, not links.</p>
+    <ul><li class="new"><span class="tag">New</span><span>Save writes a .nsong file: Notation Station's own open format, plain JSON inside (described in the help). Older .json song files open the same way.</span></li><li class="new"><span class="tag">New</span><span>Share → Send to your band: the song file and a PDF through your share menu (WhatsApp, Messages, Discord, email). Anyone can read the PDF; the song file opens in Notation Station. Song file or PDF sends just one. Where there's no share menu (most computers), the files are saved and a message is copied to paste beside them.</span></li><li class="new"><span class="tag">New</span><span>PDFs carry a small line at the foot: &quot;Made with Notation Station · free in your browser · notationstation.ca&quot;.</span></li><li class="new"><span class="tag">New</span><span>With the app installed: double-click a .nsong on a computer (Chrome, Edge), or share one to Notation Station from a chat on Android. A song from someone else opens read-only, with Save a copy.</span></li><li class="new"><span class="tag">New</span><span>No new song links. Links already sent still open (tap them, or File › Open a song link).</span></li></ul>
+  </article>
+  <article class="rel" id="v0.14.0-beta.1">
+    <h2><a href="#v0.14.0-beta.1">0.14.0-beta.1</a></h2>
+    <p>Ready for strangers, part 1.</p>
+    <ul><li class="new"><span class="tag">New</span><span>Opens much faster on the web: the page and the app come first (about 290 KB to download, was 2.7 MB) and the chart shows straight away; the instrument sounds, Guitar Pro import, the exports and PDF load as their own files afterwards. The downloaded single-file version is unchanged.</span></li><li class="new"><span class="tag">New</span><span>Offline: after the first visit everything is kept, Guitar Pro import, PDF and the sounds included, even if you never used them online; files from older versions are cleared out.</span></li><li class="new"><span class="tag">New</span><span>Songs in this browser (File menu) says whether the browser has agreed to keep your songs, and what to do if it hasn't.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.13.0-beta.11">
+    <h2><a href="#v0.13.0-beta.11">0.13.0-beta.11</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Commands (Ctrl+K, ⌘K on a Mac; also App settings › Commands…): type any command by name, such as &quot;dup&quot;, &quot;export midi&quot;, &quot;transpose&quot;, &quot;edit bass&quot;, and press Enter.</span></li><li class="new"><span class="tag">New</span><span>Or type a value that does something straight away: a chord (Cm7: written at the cursor on guitar, bass or keys, or named over the bar), a meter (7/8), a tempo (120), a repeat (x4 repeats the selected bars), a bar to go to (bar 32), key of G, section Chorus.</span></li><li class="new"><span class="tag">New</span><span>The commands you used last come first when nothing is typed.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.13.0-beta.10">
+    <h2><a href="#v0.13.0-beta.10">0.13.0-beta.10</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Chords ▾ moved into Bar tools, right after the scale menu (Song key), so the editor header keeps its room.</span></li><li class="new"><span class="tag">New</span><span>A note held over from the bar before can be made longer or shorter in this bar: grab its tail (tab or piano roll) and drag. It stays one note, written in the bar it starts in; it rings up to the next note on its string and the end of the bar.</span></li><li class="new"><span class="tag">New</span><span>Help: a trademark notice for the apps Notation Station reads and writes; the chord shapes section matches how the chord tools work now.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.13.0-beta.9">
+    <h2><a href="#v0.13.0-beta.9">0.13.0-beta.9</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Chords: the Chords ▾ toggle sits in the editor's header beside Bar tools and opens its panel above the grid, at any window width (it stays open, like Bar tools).</span></li><li class="new"><span class="tag">New</span><span>Clicking a chord over the bar writes it at the cursor (no more numbers to work out). Its other shapes show beside it, labelled by where they sit (Open, 5fr, 7fr…; for keys Root, 1st inv…); picking one straight after replaces the chord just written.</span></li><li class="new"><span class="tag">New</span><span>Clear (Bar tools) on guitar, bass or keys also clears the bar's chord names.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.13.0-beta.8">
+    <h2><a href="#v0.13.0-beta.8">0.13.0-beta.8</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>About › Open the sample song now opens it (it only closed the window).</span></li></ul>
+  </article>
+  <article class="rel" id="v0.13.0-beta.7">
+    <h2><a href="#v0.13.0-beta.7">0.13.0-beta.7</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Welcome: wording updated.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.13.0-beta.6">
+    <h2><a href="#v0.13.0-beta.6">0.13.0-beta.6</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Chord strip: one row only. The bar's chords, then Recent (the last few chords used before this bar, one click writes and names one), and a chord's shapes open inline at the same size. Chords ▾ is now a menu that floats over the editor, so it never pushes the grid down; it closes once a chord is in.</span></li><li class="new"><span class="tag">New</span><span>Keyboard diagrams show just the keys the chord spans.</span></li><li class="new"><span class="tag">New</span><span>Tab: Shift-click a note to select its whole chord, Ctrl/Cmd-click to add or remove one note. Drag a selected note's end, pick a length, or press Delete, and all of them follow. Escape clears it.</span></li><li class="new"><span class="tag">New</span><span>Tab: after picking a length, clicking a note gives it that length (no need to pick the length again); typing a fret or Escape stops it.</span></li><li class="new"><span class="tag">New</span><span>Tab: drag a note's end past the last column to hold it into the next bar (up to the next note on that string), as in the piano roll.</span></li><li class="new"><span class="tag">New</span><span>Light mode: the fretboard is a lighter, pastel wood.</span></li><li class="new"><span class="tag">New</span><span>App settings: About sits at the bottom.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.13.0-beta.5">
+    <h2><a href="#v0.13.0-beta.5">0.13.0-beta.5</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Chords ▾ moved to the editor's toolbar, next to the scale menu: the chord strip above the grid only shows when the bar has chords (or a suggestion), so it no longer takes space for a button.</span></li><li class="new"><span class="tag">New</span><span>Keys get the chord tools too: in the piano roll, the bar's chords show as small keyboards; click one for its voicings (root position, the two inversions, left-hand root) placed near where the hands just were; click to write it at the start line, Shift-click to repeat it to the next chord. Chords ▾ lists the chords of the song's key; one click writes and names one.</span></li><li class="new"><span class="tag">New</span><span>About (the welcome: what the app is for, and a thank you) sits at the bottom of App settings (the gear).</span></li></ul>
+  </article>
+  <article class="rel" id="v0.13.0-beta.4">
+    <h2><a href="#v0.13.0-beta.4">0.13.0-beta.4</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Welcome: someone new (opening the sample song, or a song a bandmate sent) sees what Notation Station does, why it's being built, and a thank you, once. App settings › About Notation Station shows it again. Anyone who already has songs doesn't see it unasked.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.13.0-beta.3">
+    <h2><a href="#v0.13.0-beta.3">0.13.0-beta.3</a></h2>
+    <p>Tab editor:</p>
+    <ul><li class="new"><span class="tag">New</span><span>Scales on the fretboard: the scale menu now shows in tab mode too (the song's key by default, or any scale and root, the same setting as the piano roll). Its notes are marked on the fretboard, the root brighter. &quot;No scale&quot; turns it off.</span></li><li class="new"><span class="tag">New</span><span>Chords ▾ (start of the chord strip): the chords of the song's key, and the chords with open shapes in this part's tuning, with their diagrams. Open tunings get their own (DADGAD: Dsus4, Dsus2, Dm…). Click one to write it at the cursor and name it over the bar in one step; Shift-click strums it to the next chord.</span></li><li class="new"><span class="tag">New</span><span>Middle-click on the fretboard removes the note on that string at the cursor, as it already did on the tab grid.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.13.0-beta.2">
+    <h2><a href="#v0.13.0-beta.2">0.13.0-beta.2</a></h2>
+    <p>Chord shapes:</p>
+    <ul><li class="new"><span class="tag">New</span><span>In the tab editor, the chords typed over the bar show as small diagrams above the strings. Click one for up to five shapes (open position first, then barre and higher shapes), worked out for the part's own tuning, string count and capo: drop D, 7 strings and capos all get the right shapes. Bass gets root, fifth and octave shapes.</span></li><li class="new"><span class="tag">New</span><span>Click a shape, or press 1–5, to write it at the cursor in the note length picked; Shift-click strums it up to the next chord. Undo takes it back.</span></li><li class="new"><span class="tag">New</span><span>When the notes at the cursor make a chord the chord line doesn't name (or a different one), a button offers to add it or change it. Notes that fit the named chord (an E5 under Em) don't ask.</span></li><li class="new"><span class="tag">New</span><span>Settings › Sheet › Chord diagrams (off by default): a diagram of every chord in the song under the title, in the shape the guitar actually plays it, on the sheet and in PDFs.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.13.0-beta.1">
+    <h2><a href="#v0.13.0-beta.1">0.13.0-beta.1</a></h2>
+    <p>3 to 12 strings:</p>
+    <ul><li class="new"><span class="tag">New</span><span>Tuning menus are grouped by string count, with more presets: Open G, Open E, DADGAD, 7-string drop A, 8-string F# and drop E, 4-string tenor (CGDA), 3-string open G; for bass BEAD, 5-string high C, 6-string B to C and 7-string F# to C.</span></li><li class="new"><span class="tag">New</span><span>Custom tuning… (tab editor and Parts &amp; mix): 3 to 12 strings, each set to any note. + adds a string a fourth below the lowest, − takes the lowest away. Strings that match a preset become that preset.</span></li><li class="new"><span class="tag">New</span><span>The tab, the tab editor, the drawn fretboard, share links, MusicXML and Guitar Pro export all follow any string count.</span></li><li class="new"><span class="tag">New</span><span>Guitar Pro and MusicXML files in an unusual tuning keep their exact strings (they used to snap to the closest preset). MIDI files with very low notes now pick a 7 or 8-string guitar, or a 7-string bass.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.12.0-beta.2">
+    <h2><a href="#v0.12.0-beta.2">0.12.0-beta.2</a></h2>
+    <p>MIDI files:</p>
+    <ul><li class="new"><span class="tag">New</span><span>Passages the file plays more than once come in as repeats (|: … :|, ×3, 1st and 2nd endings), so the chart is shorter and reads like a chart; it plays exactly as the file does. Only passages that are truly the same on every part fold (a different vocal line or drum fill keeps the bars written out). A checkbox in the import window turns it off.</span></li><li class="new"><span class="tag">New</span><span>Section names from the file's markers now include all-caps ones (CHORUS, VERSE 2); the exporters' own bar and track tokens are still left out.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.12.0-beta.1">
+    <h2><a href="#v0.12.0-beta.1">0.12.0-beta.1</a></h2>
+    <p>Export to other music programs (Save ▾):</p>
+    <ul><li class="new"><span class="tag">New</span><span>MusicXML, for MuseScore, Sibelius, Dorico and Finale: every part, guitar and bass with notation and tab (strings and frets as on your sheet, tuning and capo), drums as a percussion part with each piece named, chords, lyrics, sections, tempo changes, meters (7/8 as 2+2+3), repeats and 1st/2nd endings, cues, slash bars, ties, tuplets, accents, ghost notes, flams, bends, hammer-ons, pull-offs, slides, harmonics and dead notes.</span></li><li class="new"><span class="tag">New</span><span>Guitar Pro (.gp), for Guitar Pro 7/8 and Songsterr: the same, with palm mutes too, and guitar and bass as one staff showing notation, tab or both, as in your song.</span></li><li class="new"><span class="tag">New</span><span>Both are checked by sending the sample song out and opening it again: every note, string, technique and drum hit comes back.</span></li><li class="new"><span class="tag">New</span><span>Guitar Pro and MusicXML files you open now bring their chord names, text cues and slash bars.</span></li><li class="new"><span class="tag">New</span><span>Tab: a hammer-on, pull-off or slide stays on the string of the note before it (a hammer-on from fret 3 to an open string next door can't be played).</span></li></ul>
+  </article>
+  <article class="rel" id="v0.11.0-beta.1">
+    <h2><a href="#v0.11.0-beta.1">0.11.0-beta.1</a></h2>
+    <p>Transpose and capo:</p>
+    <ul><li class="new"><span class="tag">New</span><span>Transpose (Bar tools): the whole song or the selected bars, every part or one, up or down by semitones or octaves, or straight to a key. When the whole song moves, the key signature and the chord names move with it (spelled for the new key: F#m, not Gbm). Drums never move. Guitar and bass notes stay on their strings when the new fret is still playable. Undo takes it back.</span></li><li class="new"><span class="tag">New</span><span>Capo (tab editor, next to the tuning, and Parts &amp; mix): the tab counts frets from the capo; the notes and the sound stay as written; &quot;Capo 2&quot; shows by the part's name. The staff can show how it sounds (the usual) or the shapes played. Notes below the capo stay out of the tab (they can't be played) but still show and sound. Guitar Pro files bring their capo.</span></li><li class="new"><span class="tag">New</span><span>Tab: a chord with a note no string can play no longer piles every note onto the lowest string.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.10.0-beta.16">
+    <h2><a href="#v0.10.0-beta.16">0.10.0-beta.16</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Sample song: a twin riff (bass and guitar in 3rds: gallops, a 16th run, a climbing sextuplet, a bend) over the drum fill, and a trashcan ending (the band holds a big E chord while the drums go round the kit, slowing to 80) with one last hit.</span></li><li class="new"><span class="tag">New</span><span>P.M. is written over the tab (with H and P) when the tab shows, so it never sits on the chord names.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.10.0-beta.15">
+    <h2><a href="#v0.10.0-beta.15">0.10.0-beta.15</a></h2>
+    <p>Feel, the rest of it:</p><p>Repeats:</p>
+    <ul><li class="new"><span class="tag">New</span><span>Humanize (Bar settings, under Song feel): Off, Light or Natural. Small differences in timing and loudness, like players instead of a machine. The same notes play the same way every time, so a loop you're learning doesn't shift; a repeat varies a little. The click never moves.</span></li><li class="new"><span class="tag">New</span><span>Ahead of or behind the beat, per part (Parts &amp; mix): a bass that lays back 15 or 30 ms, drums that push. Saved with the song and in share links.</span></li><li class="new"><span class="tag">New</span><span>Hat pulse (Bar tools, drums): accent the hi-hats and ride of the selected bars by where each hit falls: the beat, 8ths (accent, ghost), 16ths (accent, ghost, normal, ghost), triplets (accent, ghost, ghost), or even. Snare, kick and flams stay as they are; Undo takes it back.</span></li><li class="new"><span class="tag">New</span><span>End repeat › &quot;No – write the repeats out&quot;: takes the repeat away but keeps every pass (1st and 2nd endings too) as its own bars, so you can change one pass without the other. The song plays and reads the same.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.10.0-beta.14">
+    <h2><a href="#v0.10.0-beta.14">0.10.0-beta.14</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Play starts exactly at the blue start line. With repeats written out, a bar clicked on its second pass started back on its first pass (a few bars earlier); pausing had the same problem. The start line now remembers which pass it's on, in loops too.</span></li><li class="new"><span class="tag">New</span><span>Repeats are written out by default (for everyone, once: turn it off in Sheet settings).</span></li><li class="new"><span class="tag">New</span><span>Sample song: guitar, bass and keys get harder parts (a Groove bar: gallop, chromatic run, 32nd hammer-on/pull-off lick, bass octaves and ghost notes, syncopated keys stabs; a Lead bar: a high line with 16th triplets, a bend and a slide, keys arpeggios from below to above the staff; a 12/8 Shuffle bar: boogie guitar, walking bass, dotted-quarter chords). No more forced line breaks in it (bars 21 and 22 were split onto two lines).</span></li></ul>
+  </article>
+  <article class="rel" id="v0.10.0-beta.13">
+    <h2><a href="#v0.10.0-beta.13">0.10.0-beta.13</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Full-band sheet: a bar with a tuplet in any part (triplets, the keys' quarter-note triplets, a sextuplet) lost most of its notes off the right edge since the even-spacing change in beta 11. Fixed, with a test that every note stays inside its own bar.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.10.0-beta.12">
+    <h2><a href="#v0.10.0-beta.12">0.10.0-beta.12</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>The sample song (File › Open the sample song, and what a new install opens) now has a bar for each thing the app draws and plays: techniques (palm mute, hammer-on, pull-off, slide, bend, dead notes, harmonics), let ring over the barline, syncopation, dotted rests, tuplets, 5/8 and 6/8, the bigger kit with a linear fill and quadruplets, ride bell, x-stick, hat foot, flams, ghosts, a slash bar, lyrics with a held syllable and a crash that rings to the end.</span></li><li class="new"><span class="tag">New</span><span>Section boxes, tempo marks, cues and 1st/2nd endings no longer land on the chord names when the first staff has high notes.</span></li><li class="new"><span class="tag">New</span><span>Count-in: the blue start line stays on the sheet while the count-in plays, flashing with each click and showing the count (1 2 3 4); the playhead takes over when the music starts.</span></li><li class="new"><span class="tag">New</span><span>Share links keep notes with no string of their own that way (they came back pinned to the usual string).</span></li></ul>
+  </article>
+  <article class="rel" id="v0.10.0-beta.11">
+    <h2><a href="#v0.10.0-beta.11">0.10.0-beta.11</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Full-band sheet: notes are spaced by time, not by how many parts play at once. A guitar note falling between two drum 16ths no longer pushes the drum group apart (Lateralus bar 16 at 100%); every part's beamed groups stay even at every zoom.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.10.0-beta.10">
+    <h2><a href="#v0.10.0-beta.10">0.10.0-beta.10</a></h2>
+    <p>Notation checked bar by bar against the printed parts of five Songsterr songs (Lateralus, Creep, Lay It On The Line, Tom Sawyer, Learn to Fly): 2,285 of 2,770 bars now come out exactly as printed (Lateralus and Lay It On The Line over 90%), and the rest are mostly places where the file itself is untidy (notes tied across a 6/8 beat, a whole note written as three tied pieces).</p>
+    <ul><li class="new"><span class="tag">New</span><span>Odd meters (5/8, 7/8, 8/8, 9/8, 13/16, 15/16) are grouped the way the music is written: Lateralus' 5/8 is 3+2 (8. 8. 8 8). Imports pick the grouping per bar; one you set yourself is kept.</span></li><li class="new"><span class="tag">New</span><span>Dotted rests where printed parts use them: 8 8 r8. 16, and 8. r8. 8. 8. in 6/8. Rests after a 16th show the half-beat (16 r16 r8).</span></li><li class="new"><span class="tag">New</span><span>Held notes are split where each value can start: a note on the 2nd dotted 16th of a 6/8 beat is 16. ~ 8., never a quarter off the grid. A note from beat 2 to the end of a 4/4 bar is a dotted half.</span></li><li class="new"><span class="tag">New</span><span>Tuplets: 16ths then a triplet in one beat, a 16th-note triplet on half a beat then an 8th, and 4-in-the-time-of-3 quadruplets in 6/8 (Lateralus' fill, bar 208: all 16 hits, no longer merged onto 12).</span></li><li class="new"><span class="tag">New</span><span>Drums: a crash alone at the end of a bar rings as one note (a whole note on 1).</span></li><li class="new"><span class="tag">New</span><span>Guitar Pro import: natural harmonics come in (diamond heads, &lt;12&gt; in the tab, sounding as harmonics), not left out (72 notes in Lateralus). Other harmonics come in as fretted notes. Notes after a grace note keep their written place (they were a 32nd late). Broken &quot;4 in the time of 4&quot; tuplets from Songsterr are squeezed back into the bar instead of losing their last notes.</span></li><li class="new"><span class="tag">New</span><span>Hammer-ons and pull-offs: H/P is written once, over the tab, when both staff and tab are shown.</span></li><li class="new"><span class="tag">New</span><span>A syncopated quarter can be followed by 16ths (8 4 16 16), as printed; across the middle of a 4/4 bar it stays tied so beat 3 shows.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.10.0-beta.9">
+    <h2><a href="#v0.10.0-beta.9">0.10.0-beta.9</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Drum editor: kit size (4-piece, 5-piece, 7-piece) next to Used rows. Drums the song already uses always stay on the grid.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.10.0-beta.8">
+    <h2><a href="#v0.10.0-beta.8">0.10.0-beta.8</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Drums: every tom pitch from Guitar Pro / Songsterr / MIDI gets its own row. New Low tom (key 4) and Low floor tom (key 5) rows appear when a song uses them (or from &quot;Bigger kit&quot; under the grid). Before, two toms hit together could land on one row and one was dropped (Lateralus, Tom Sawyer). If an import still has to put two drums on one row, it now says so.</span></li><li class="new"><span class="tag">New</span><span>Drums: the hands write each note to the next hit, as printed parts do (16 16 16 8., snare on 1 and a = 8. 16). The kick keeps its hidden rests.</span></li><li class="new"><span class="tag">New</span><span>Drums: accents sit in a row above the staff. A dotted two-tom chord shows one dot.</span></li><li class="new"><span class="tag">New</span><span>Tab editor: a long note near the end of a bar holds into the next bar (a whole note on beat 4 lasts to beat 4 of the next bar) instead of stopping at the barline.</span></li><li class="new"><span class="tag">New</span><span>Duplicate menu in plain words, with the instrument and bars: &quot;Only Drums → bar 2&quot; / &quot;Whole bar, every instrument → new bar 2&quot;.</span></li><li class="new"><span class="tag">New</span><span>Phone: the player bar is one row; ⋯ opens the rest above it.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.10.0-beta.2">
+    <h2><a href="#v0.10.0-beta.2">0.10.0-beta.2</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>The beta lives at notationstation.ca/beta/ with its own songs, settings, grooves and backups: it can't touch the stable app's. The first time it opens, it copies your stable songs and setlists in (read only).</span></li></ul>
+  </article>
+  <article class="rel" id="v0.10.0-beta.1">
+    <h2><a href="#v0.10.0-beta.1">0.10.0-beta.1</a></h2>
+    
+    <ul><li class="new"><span class="tag">New</span><span>Beta builds say &quot;BETA&quot; next to the name.</span></li><li class="new"><span class="tag">New</span><span>Tab editor: the chord at the cursor shows beside the fretboard (worked out from the part's notes, slash chords included: E5/B). While playing it follows the music, holding the last chord through single notes.</span></li></ul>
+  </article>
+</div>
+</main>
+<footer><div class="wrap"><span class="brand"><i></i>Notation Station</span><a href="./">The app</a><a href="about.html">About</a><a href="roadmap.html">Roadmap</a><a href="help.html">Help</a><a href="mailto:notationstationhelp@gmail.com">Feedback</a></div></footer>
+</body>
+</html>

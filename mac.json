@@ -1,0 +1,21 @@
+{
+ "kind": "mac",
+ "url": "https://notationstation.ca/",
+ "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+ "version": "v0.9.85",
+ "viewport": [
+  1440,
+  848
+ ],
+ "noteheads": 1319,
+ "webAudio": true,
+ "indexedDB": true,
+ "serviceWorker": true,
+ "homeScreen": {
+  "capable": true,
+  "manifest": true,
+  "appleIcon": true
+ },
+ "failed": "Traceback (most recent call last):\n  File \"/Users/runner/work/NotationStation/NotationStation/.github/apple/check.py\", line 41, in <module>\n    d.find_element(By.ID, 'play').click(); time.sleep(4)\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/opt/homebrew/lib/python3.15/site-packages/selenium/webdriver/remote/webelement.py\", line 117, in click\n    self._execute(Command.CLICK_ELEMENT)\n    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/homebrew/lib/python3.15/site-packages/selenium/webdriver/remote/webelement.py\", line 532, in _execute\n    return self._parent.execute(command, params)\n           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/opt/homebrew/lib/python3.15/site-packages/selenium/webdriver/remote/webdriver.py\", line 569, in execute\n    self.error_handler.check_response(response)\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"/opt/homebrew/lib/python3.15/site-packages/selenium/webdriver/remote/errorhandler.py\", line 234, in check_response\n    raise exception_class(message, screen, stacktrace)\nselenium.common.exceptions.WebDriverException: Message: \n\n",
+ "ok": false
+}

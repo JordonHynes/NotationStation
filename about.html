@@ -2,21 +2,21 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-ecvW2nsKAcvFS6UkKH9W7OYs4WAFXRDpdQaOw+eAPzw='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob:; worker-src 'self' blob:; connect-src 'self' https://notationstation-api.jordonh.workers.dev; frame-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-+uEK0UO2wGUySg/4R1UzCSBC12ldX6Iv86lQow9ZMJY='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob:; worker-src 'self' blob:; connect-src 'self' https://notationstation-api.jordonh.workers.dev; frame-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Notation Station · From first riff to final chorus</title>
-<meta name="description" content="Sketch the idea, write every part in notation and tab, hear the band play it back, and take it to the stage. A free songwriting and charting studio in your browser. No account, works offline.">
+<title>Notation Station · Write it. Hear it. Play it.</title>
+<meta name="description" content="Notation and tab for every part in your band, played back with real instruments. Catch ideas, learn the song, and take it to the stage. Free in your browser, no account, works offline.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Notation Station">
-<meta property="og:title" content="Notation Station: from first riff to final chorus">
-<meta property="og:description" content="Sketch it, write it, hear it, play it. A free songwriting and charting studio for drummers, guitarists and bands, in your browser.">
+<meta property="og:title" content="Notation Station: write it, hear it, play it">
+<meta property="og:description" content="Notation and tab for every part in your band, played back with real instruments. Free, in your browser.">
 <meta property="og:image" content="https://notationstation.ca/about-card.jpg">
 <meta property="og:url" content="https://notationstation.ca/about">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0c0c0e">
 <link rel="icon" href="ns-logo.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preload" href="shot-ideas.webp" as="image">
-<link rel="stylesheet" href="site.css?v=my9am8y1">
+<link rel="preload" href="shot-sheet.webp" as="image">
+<link rel="stylesheet" href="site.css?v=__SITEV__">
 <style>
 /* ---------- hero ---------- */
 .hero{position:relative;overflow:hidden;padding:84px 0 0;text-align:center;isolation:isolate}
@@ -28,40 +28,46 @@
 .pill{display:inline-flex;align-items:center;gap:10px;font:600 14px var(--cond,"Arial Narrow",system-ui,sans-serif);letter-spacing:.02em;color:var(--soft);border:1px solid var(--line2);background:rgba(21,21,24,.7);border-radius:var(--rb,6px);padding:7px 14px;margin:0 0 26px}
 .pill b{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--acc2);box-shadow:0 0 10px var(--acc2)}
 .pill span+span::before{content:"·";margin-right:10px;color:var(--mute)}
-.hero h1{font-size:clamp(38px,8.4vw,88px);line-height:.98;letter-spacing:-.035em;margin:0 auto 22px;max-width:980px}
+.hero h1{font-size:clamp(44px,8vw,92px);line-height:1;letter-spacing:-.035em;margin:0 auto 24px;max-width:1080px}
+.hero h1 span{white-space:nowrap}
+@media (max-width:640px){.hero h1 span,.hero h1 em{display:block}}
 .hero h1 em{font-style:normal;background:linear-gradient(92deg,#ff4757 10%,#ff7a45 50%,#f5a623 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero p.lead{font-size:clamp(18px,2.1vw,22px);line-height:1.55;color:var(--soft);max-width:720px;margin:0 auto 32px;text-wrap:balance}
 .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;align-items:center}
 .cta .btn{min-width:200px}
 .fine{color:var(--mute);font:500 15px var(--cond,"Arial Narrow",system-ui,sans-serif);margin:18px 0 0;letter-spacing:.01em}
 
-/* ---------- the tour: one song, four views ---------- */
-.tour{max-width:1180px;margin:64px auto 0;padding:0 24px 110px}
-.tabs4{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 auto 18px;max-width:900px}
-.tabs4 button{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:14px 8px 16px;background:var(--panel);border:1px solid var(--line);border-radius:var(--rb,6px);color:var(--mute);cursor:pointer;font:600 16px var(--cond,"Arial Narrow",system-ui,sans-serif);letter-spacing:.02em;overflow:hidden;transition:color .2s,background-color .2s,border-color .2s}
-.tabs4 button svg{width:24px;height:24px}
-.tabs4 button small{font:600 11px var(--mono,ui-monospace,monospace);letter-spacing:.14em;text-transform:uppercase;opacity:.7}
-.tabs4 button:hover{color:var(--ink);border-color:var(--line2)}
-.tabs4 button[aria-selected=true]{color:var(--ink);background:var(--panel2);border-color:var(--line2)}
-/* the app's own "on" light: a red strip under the lit button, filling as the tour moves on */
-.tabs4 button::after{content:"";position:absolute;left:12px;right:12px;bottom:5px;height:2px;background:var(--line);border-radius:2px}
-.tabs4 button i{position:absolute;left:12px;bottom:5px;height:2px;width:0;background:var(--acc2);border-radius:2px;z-index:1;box-shadow:0 0 8px rgba(255,71,87,.6)}
-.tabs4 button[aria-selected=true] i{width:calc(100% - 24px)}
-.tabs4.run button[aria-selected=true] i{width:0;animation:fill var(--dwell,7s) linear forwards}
-@keyframes fill{to{width:calc(100% - 24px)}}
-.caption{text-align:center;max-width:720px;margin:0 auto 26px;min-height:62px}
-.caption h3{font-size:clamp(22px,2.6vw,30px);letter-spacing:-.015em;margin:0 0 6px}
-.caption p{margin:0;color:var(--soft);font-size:17px}
+/* ---------- one big shot under the hero (a phone's own on a phone) ---------- */
+.bigshot{max-width:1180px;margin:60px auto 0;padding:0 24px 120px}
 .screen{position:relative;isolation:isolate}
 .screen::before{content:"";position:absolute;inset:6% 4% -2%;background:radial-gradient(closest-side,rgba(208,2,27,.32),transparent);filter:blur(50px);z-index:-1}
-.browser{border:1px solid var(--line2);border-radius:var(--r);background:var(--panel);overflow:hidden;box-shadow:0 50px 140px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.03) inset}
+.browser{border:1px solid var(--line2);border-radius:var(--r);background:var(--panel);overflow:hidden;box-shadow:0 50px 140px rgba(0,0,0,.7)}
 .browser .bar{height:34px;display:flex;align-items:center;gap:7px;padding:0 14px;border-bottom:1px solid var(--line);background:#111114}
 .browser .bar i{width:11px;height:11px;border-radius:50%;background:#34343a;display:block}
 .browser .bar span{margin:0 auto;font:500 13px var(--cond,"Arial Narrow",system-ui,sans-serif);color:var(--mute);background:var(--panel2);border-radius:4px;padding:3px 16px}
-.views{display:grid}
-.views img{grid-area:1/1;opacity:0;transition:opacity .45s ease}
-.views img.on{opacity:1}
-@media (max-width:640px){.tabs4{grid-template-columns:repeat(2,1fr)}.tabs4 button{padding:12px 6px 14px}.cta .btn{min-width:0;flex:1 1 220px}}
+.bigshot .phone{display:none}
+@media (max-width:640px){.bigshot{margin-top:44px;padding-bottom:90px}.bigshot .browser{display:none}.bigshot .phone{display:block;width:min(300px,82%)}}
+
+/* ---------- four ways into one song: big cards, two by two; a swipe strip on a phone ---------- */
+.ways{margin:0 0 130px}
+.strip{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.way{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:transform .2s,border-color .2s}
+.way:hover{transform:translateY(-3px);border-color:var(--line2)}
+.way img{border-bottom:1px solid var(--line)}
+.way figcaption{padding:20px 22px 24px;display:grid;grid-template-columns:auto 1fr;column-gap:14px;align-items:baseline}
+.way b{grid-row:1/3;font:600 13px var(--mono,ui-monospace,monospace);color:var(--acc2);border:1px solid rgba(255,71,87,.35);border-radius:4px;padding:3px 7px;align-self:start;margin-top:3px}
+.way strong{font:700 22px var(--geo);letter-spacing:-.015em}
+.way span{color:var(--mute);font-size:16px;margin-top:4px}
+@media (max-width:760px){
+  .strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -24px;padding:0 24px 12px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .strip::-webkit-scrollbar{display:none}
+  .way{flex:0 0 84%;scroll-snap-align:center}
+  .way:hover{transform:none}
+  .swipe{display:flex!important}
+}
+.swipe{display:none;justify-content:center;gap:8px;margin-top:14px}
+.swipe i{width:7px;height:7px;border-radius:50%;background:var(--line2);transition:background-color .2s,width .2s}
+.swipe i.on{background:var(--acc2);width:20px;border-radius:4px}
 
 /* ---------- the strip of promises ---------- */
 .promises{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin:0 0 130px}
@@ -174,30 +180,31 @@
 <section class="hero">
   <div class="wrap">
     <p class="pill"><b aria-hidden="true"></b><span>Free</span><span>In your browser</span><span>Works offline</span></p>
-    <h1>From first riff<br><em>to final chorus.</em></h1>
-    <p class="lead">Sketch the idea, write every part in notation and tab, hear your band play it back, and take it to the stage. One studio for the whole life of a song.</p>
-    <div class="cta"><a class="btn pri" href="./">Start writing, free</a><a class="btn" href="#tour">Take the tour</a></div>
+    <h1><span>Write it.</span> <span>Hear it.</span> <em>Play it.</em></h1>
+    <p class="lead">Notation and tab for every part in your band, played back with real instruments. Catch ideas, learn the song, and take it to the stage.</p>
+    <div class="cta"><a class="btn pri" href="./">Start writing, free</a><a class="btn" href="#tour">See it in action</a></div>
     <p class="fine">No account. Nothing to install. Computers, tablets and phones.</p>
   </div>
-
-  <div class="tour" id="tour" aria-label="One song, four views">
-    <div class="tabs4" role="tablist" aria-label="Views">
-      <button role="tab" id="t-ideas" aria-controls="views" aria-selected="true" data-v="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/></svg><small>01</small>Catch it<i></i></button>
-      <button role="tab" id="t-sheet" aria-controls="views" aria-selected="false" data-v="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 10h18M3 14h18M3 18h18"/><circle cx="8" cy="15" r="1.8" fill="currentColor"/><path d="M9.8 15V7"/><circle cx="15" cy="11" r="1.8" fill="currentColor"/><path d="M16.8 11V4"/></svg><small>02</small>Write it<i></i></button>
-      <button role="tab" id="t-map" aria-controls="views" aria-selected="false" data-v="2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="4" rx="1"/><rect x="3" y="10" width="11" height="4" rx="1"/><rect x="3" y="16" width="15" height="4" rx="1"/></svg><small>03</small>Learn it<i></i></button>
-      <button role="tab" id="t-stage" aria-controls="views" aria-selected="false" data-v="3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/><path d="M10 9.5v5l4-2.5z" fill="currentColor"/></svg><small>04</small>Play it<i></i></button>
-    </div>
-    <div class="caption" aria-live="polite"><h3 id="capH">Catch the idea.</h3><p id="capP">Loop a riff or a groove while you shape it, line your ideas up into an arrangement, and send the keepers into the song.</p></div>
+  <div class="bigshot">
     <div class="screen"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>notationstation.ca</span></div>
-      <div class="views" id="views" role="tabpanel" aria-labelledby="t-ideas">
-        <img class="on" src="shot-ideas.webp" width="2000" height="1250" alt="Ideas: two drum ideas from the song, Intro and Chorus groove, lined up in an arrangement, with the step grid for the one being edited.">
-        <img src="shot-sheet.webp" width="2000" height="1250" loading="lazy" alt="The sheet: drums, vocals with lyrics, and two guitars in notation and tab, with chord names, on one score.">
-        <img src="shot-map.webp" width="2000" height="1250" loading="lazy" alt="The song map: every section in playing order, coloured, with its grooves and fills drawn small and the song's structure across the top.">
-        <img src="shot-stage.webp" width="2000" height="1250" loading="lazy" alt="Stage view: the guitar part full screen, with the section playing and the next one named in the bar at the top.">
-      </div>
-    </div></div>
+      <img src="shot-sheet.webp" width="2000" height="1250" alt="A full-band chart: drums, vocals with lyrics, and two guitars in notation and tab, with chord names, on one score."></div>
+      <div class="phone"><img src="phone-sheet.webp" width="780" height="1688" alt="The guitar part on a phone, in notation and tab, with the play bar along the bottom."></div>
+    </div>
   </div>
 </section>
+
+<div class="wrap">
+  <section class="ways" id="tour" aria-labelledby="waysH">
+    <div class="sechead"><p class="kicker">One song</p><h2 id="waysH">Four ways in.</h2><p>Catch the idea, write every part, see the whole shape, and play it on stage.</p></div>
+    <div class="strip" id="strip">
+      <figure class="way"><img src="shot-ideas.webp" width="2000" height="1250" loading="lazy" alt="Ideas: two drum ideas, Intro and Chorus groove, lined up in an arrangement, with the step grid for the one being edited."><figcaption><b>01</b><strong>Catch it</strong><span>Loop a riff or a groove while you shape it, and line ideas up into an arrangement.</span></figcaption></figure>
+      <figure class="way"><img src="theme-dim.webp" width="2000" height="1250" loading="lazy" alt="The guitar part in notation and tab, with chord names and section labels, on a white sheet."><figcaption><b>02</b><strong>Write it</strong><span>Every part on one score, notation and tab in step, with lyrics and chords.</span></figcaption></figure>
+      <figure class="way"><img src="shot-map.webp" width="2000" height="1250" loading="lazy" alt="The song map: every section in playing order, coloured, with its grooves and fills drawn small."><figcaption><b>03</b><strong>Learn it</strong><span>The whole song on one screen, its grooves and riffs drawn small, section by section.</span></figcaption></figure>
+      <figure class="way"><img src="shot-stage.webp" width="2000" height="1250" loading="lazy" alt="Stage view: the guitar part full screen, with the section playing and the next one named."><figcaption><b>04</b><strong>Play it</strong><span>Full screen, easy to read from the stand, page turns with a tap or a pedal.</span></figcaption></figure>
+    </div>
+    <div class="swipe" id="swipe" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+  </section>
+</div>
 
 <div class="wrap">
   <section class="promises" aria-label="In short">
@@ -338,42 +345,12 @@
 <footer><div class="wrap"><span class="brand"><i></i>Notation Station</span><a href="./">The app</a><a href="roadmap.html">Roadmap</a><a href="notes.html">Patch notes</a><a href="/beta/">Beta</a><a href="help.html">Help</a><a href="help.html#privacy">Privacy</a><a href="mailto:notationstationhelp@gmail.com">Feedback</a></div></footer>
 
 <script>
-/* The tour: four views of one song. It steps on by itself (the red strip under the lit button fills as it waits),
-   stops for good once you pick one, pauses while you hover or it's off screen, and never moves with reduced motion. */
+/* the strip on a phone: its dots follow the card in view */
 (function () {
-  var tabs = [].slice.call(document.querySelectorAll('.tabs4 [role=tab]')), imgs = [].slice.call(document.querySelectorAll('#views img'));
-  var bar = document.querySelector('.tabs4'), panel = document.getElementById('views'), capH = document.getElementById('capH'), capP = document.getElementById('capP');
-  var CAPS = [
-    ['Catch the idea.', 'Loop a riff or a groove while you shape it, line your ideas up into an arrangement, and send the keepers into the song.'],
-    ['Write every part.', 'Drums, guitar, bass, keys and vocals on one score: notation and tab in step, with lyrics and chord names.'],
-    ['See the whole song.', 'Every section on one screen with its grooves and riffs drawn small, so you learn the shape before the details.'],
-    ['Play the gig.', 'Full screen and easy to read from the stand. Page turns with a tap or a pedal, setlists ready, even with no signal.']
-  ];
-  var DWELL = 7000, cur = 0, timer = 0, stopped = matchMedia('(prefers-reduced-motion: reduce)').matches, paused = false, seen = true;
-  function show(i, focus) {
-    cur = i;
-    tabs.forEach(function (t, k) { t.setAttribute('aria-selected', String(k === i)); t.tabIndex = k === i ? 0 : -1; });
-    imgs.forEach(function (m, k) { m.classList.toggle('on', k === i); if (k === i) m.loading = 'eager'; });
-    panel.setAttribute('aria-labelledby', tabs[i].id); capH.textContent = CAPS[i][0]; capP.textContent = CAPS[i][1];
-    if (focus) tabs[i].focus();
-    restart();
-  }
-  function restart() {
-    clearTimeout(timer); bar.classList.remove('run');
-    if (stopped || paused || !seen) return;
-    void bar.offsetWidth; bar.style.setProperty('--dwell', DWELL + 'ms'); bar.classList.add('run');
-    timer = setTimeout(function () { show((cur + 1) % tabs.length); }, DWELL);
-  }
-  tabs.forEach(function (t, k) { t.addEventListener('click', function () { stopped = true; show(k); }); });
-  bar.addEventListener('keydown', function (e) {
-    var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!d) return;
-    e.preventDefault(); stopped = true; show((cur + d + tabs.length) % tabs.length, true);
-  });
-  var tour = document.getElementById('tour');
-  tour.addEventListener('mouseenter', function () { paused = true; restart(); });
-  tour.addEventListener('mouseleave', function () { paused = false; restart(); });
-  if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { seen = es[0].isIntersecting; restart(); }, { threshold: 0.35 }).observe(tour);
-  show(0);
+  var strip = document.getElementById('strip'), dots = [].slice.call(document.querySelectorAll('#swipe i'));
+  if (!strip || !dots.length) return;
+  var mark = function () { var w = strip.firstElementChild.getBoundingClientRect().width + 14, i = Math.round(strip.scrollLeft / Math.max(1, w)); dots.forEach(function (d, k) { d.classList.toggle('on', k === Math.min(i, dots.length - 1)); }); };
+  strip.addEventListener('scroll', function () { requestAnimationFrame(mark); }, { passive: true });
 })();
 
 /* Counted privately, the same way the app counts: a visit to this page, and the link's ?ref= tag if it had one (the

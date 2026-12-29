@@ -65,4 +65,4 @@ self.addEventListener('fetch', (e) => {
       .catch(() => caches.open(CACHE).then((c) => c.match(req, { ignoreSearch: true }).then((r) => r || c.match(new URL('index.html', SCOPE).href))))
   );
 });
-// build my85bv09
+// build my85u8y7

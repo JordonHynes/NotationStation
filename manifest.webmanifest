@@ -3,7 +3,7 @@
   "name": "Notation Station Beta",
   "short_name": "NS Beta",
   "description": "Beta: Charts for your band: drums, guitar, bass, vocals and keys, played back and read on stage.",
-  "start_url": "./",
+  "start_url": "app/",
   "scope": "./",
   "display": "standalone",
   "background_color": "#111112",
@@ -36,7 +36,7 @@
   ],
   "file_handlers": [
     {
-      "action": "./",
+      "action": "app/",
       "accept": {
         "application/vnd.notationstation.song+json": [
           ".nsong"

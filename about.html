@@ -16,15 +16,17 @@
 <meta name="theme-color" content="#0c0c0e">
 <link rel="icon" href="ns-logo.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="shot-sheet.webp" as="image">
-<link rel="stylesheet" href="site.css?v=my9ec0en">
+<link rel="stylesheet" href="site.css?v=__SITEV__">
 <style>
 /* ---------- hero ---------- */
 .hero{position:relative;overflow:hidden;padding:84px 0 0;text-align:center;isolation:isolate}
 .hero::before{content:"";position:absolute;inset:-10% -20% auto;height:1000px;z-index:-1;pointer-events:none;
   background:radial-gradient(640px 400px at 50% 26%,rgba(208,2,27,.34),transparent 70%),radial-gradient(520px 360px at 14% 62%,rgba(61,139,253,.16),transparent 70%),radial-gradient(560px 360px at 88% 58%,rgba(245,166,35,.13),transparent 70%)}
 /* five faint staff lines behind the headline: it's a music app, before anything else */
-.hero::after{content:"";position:absolute;left:0;right:0;top:118px;height:150px;z-index:-1;pointer-events:none;opacity:.5;
-  background:repeating-linear-gradient(180deg,transparent 0 29px,rgba(255,255,255,.07) 29px 30px);-webkit-mask:linear-gradient(90deg,transparent,#000 20%,#000 80%,transparent);mask:linear-gradient(90deg,transparent,#000 20%,#000 80%,transparent)}
+/* five faint staff lines behind the headline, centred on it: it's a music app, before anything else */
+.hero h1,.end h2{position:relative;isolation:isolate}
+.hero h1::before,.end h2::before{content:"";position:absolute;left:50%;top:calc(50% - .32em);width:100vw;height:121px;transform:translate(-50%,-50%);z-index:-1;pointer-events:none;opacity:.55;
+  background:repeating-linear-gradient(180deg,rgba(255,255,255,.08) 0 1px,transparent 1px 30px);-webkit-mask:linear-gradient(90deg,transparent,#000 20%,#000 80%,transparent);mask:linear-gradient(90deg,transparent,#000 20%,#000 80%,transparent)}
 .pill{display:inline-flex;align-items:center;gap:10px;font:600 14px var(--cond,"Arial Narrow",system-ui,sans-serif);letter-spacing:.02em;color:var(--soft);border:1px solid var(--line2);background:rgba(21,21,24,.7);border-radius:var(--rb,6px);padding:7px 14px;margin:0 0 26px}
 .pill b{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--acc2);box-shadow:0 0 10px var(--acc2)}
 .pill span+span::before{content:"·";margin-right:10px;color:var(--mute)}
@@ -38,7 +40,7 @@
 .fine{color:var(--mute);font:500 15px var(--cond,"Arial Narrow",system-ui,sans-serif);margin:18px 0 0;letter-spacing:.01em}
 
 /* ---------- one big shot under the hero (a phone's own on a phone) ---------- */
-.bigshot{max-width:1180px;margin:60px auto 0;padding:0 24px 120px}
+.bigshot{max-width:1180px;margin:60px auto 0;padding:0 24px 96px}
 .screen{position:relative;isolation:isolate}
 .screen::before{content:"";position:absolute;inset:6% 4% -2%;background:radial-gradient(closest-side,rgba(208,2,27,.32),transparent);filter:blur(50px);z-index:-1}
 .browser{border:1px solid var(--line2);border-radius:var(--r);background:var(--panel);overflow:hidden;box-shadow:0 50px 140px rgba(0,0,0,.7)}
@@ -49,7 +51,7 @@
 @media (max-width:640px){.bigshot{margin-top:44px;padding-bottom:90px}.bigshot .browser{display:none}.bigshot .phone{display:block;width:min(300px,82%)}}
 
 /* ---------- four ways into one song: big cards, two by two; a swipe strip on a phone ---------- */
-.ways{margin:0 0 130px}
+.ways{margin:0 0 88px}
 .strip{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .way{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:transform .2s,border-color .2s}
 .way:hover{transform:translateY(-3px);border-color:var(--line2)}
@@ -70,7 +72,7 @@
 .swipe i.on{background:var(--acc2);width:20px;border-radius:4px}
 
 /* ---------- the strip of promises ---------- */
-.promises{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin:0 0 130px}
+.promises{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin:0 0 76px}
 .promises div{background:var(--panel);padding:28px 20px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px}
 .promises svg{width:26px;height:26px;color:var(--acc2)}
 .promises strong{display:block;font:700 22px var(--geo);letter-spacing:-.015em;line-height:1.15}
@@ -79,7 +81,7 @@
 @media (max-width:520px){.promises div{padding:20px 12px}.promises strong{font-size:19px}.promises span{font-size:14px}}
 
 /* ---------- a feature beside its picture ---------- */
-.feat{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.3fr);gap:64px;align-items:center;margin:0 0 140px}
+.feat{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.3fr);gap:64px;align-items:center;margin:0 0 112px}
 .feat.flip{grid-template-columns:minmax(0,1.3fr) minmax(0,.85fr)}
 .feat.flip .txt{order:2}
 .feat .num{display:flex;align-items:center;gap:14px;margin:0 0 16px;font:600 13px var(--mono,ui-monospace,monospace);letter-spacing:.14em;text-transform:uppercase;color:var(--acc2)}
@@ -100,7 +102,7 @@
 @media (max-width:880px){.feat,.feat.flip{grid-template-columns:1fr;gap:30px;margin-bottom:96px}.feat.flip .txt{order:0}}
 
 /* ---------- themes: three pictures, one showing ---------- */
-.themes{margin:0 0 130px}
+.themes{margin:0 0 100px}
 .themes input{position:absolute;opacity:0;pointer-events:none}
 .seg{display:flex;justify-content:center;gap:4px;margin:0 auto 28px;padding:4px;border:1px solid var(--line2);border-radius:var(--rb,6px);width:max-content;max-width:100%;background:var(--panel)}
 .seg label{cursor:pointer;padding:10px 20px;border-radius:4px;color:var(--mute);font:600 16px var(--cond,"Arial Narrow",system-ui,sans-serif);display:flex;align-items:center;justify-content:center;gap:9px;white-space:nowrap;position:relative}
@@ -127,7 +129,7 @@
 @media (max-width:760px){.files{grid-template-columns:1fr}}
 
 /* ---------- and the rest ---------- */
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:0 0 130px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:0 0 100px}
 .card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--r);padding:32px 26px;text-align:center;transition:transform .2s,border-color .2s}
 .card:hover{transform:translateY(-3px);border-color:var(--line2)}
 .card .ico{width:52px;height:52px;margin:0 auto 18px;display:grid;place-items:center;border-radius:12px;background:rgba(255,71,87,.1);border:1px solid rgba(255,71,87,.25)}
@@ -155,7 +157,7 @@
 @media (max-width:860px){.next{grid-template-columns:1fr}.next div.big{grid-column:auto}}
 
 /* ---------- questions ---------- */
-.faq{max-width:820px;margin:0 auto 130px}
+.faq{max-width:820px;margin:0 auto 100px}
 .faq details{border-bottom:1px solid var(--line);padding:6px 0}
 .faq summary{cursor:pointer;list-style:none;font:600 20px var(--cond,"Arial Narrow",system-ui,sans-serif);letter-spacing:.01em;padding:15px 36px 15px 0;position:relative}
 .faq summary::-webkit-details-marker{display:none}
@@ -164,10 +166,12 @@
 .faq details p{color:var(--soft);margin:0 0 16px}
 
 .end{position:relative;overflow:hidden;text-align:center;padding:100px 24px;border:1px solid var(--line2);border-radius:20px;background:radial-gradient(640px 320px at 50% 0%,rgba(208,2,27,.32),transparent 70%),var(--panel);margin:0 0 40px;isolation:isolate}
-.end::after{content:"";position:absolute;left:0;right:0;top:46px;height:150px;z-index:-1;opacity:.45;background:repeating-linear-gradient(180deg,transparent 0 29px,rgba(255,255,255,.07) 29px 30px);-webkit-mask:linear-gradient(90deg,transparent,#000 25%,#000 75%,transparent);mask:linear-gradient(90deg,transparent,#000 25%,#000 75%,transparent)}
 .end h2{font-size:clamp(36px,5.4vw,64px);letter-spacing:-.03em;line-height:1.02;margin:0 0 16px}
 .end p{color:var(--soft);margin:0 0 30px;font-size:19px}
 @media (max-width:720px){.hero{padding-top:52px}}
+/* a link reads as one thing: never broken across two lines */
+main a:not(.btn){white-space:nowrap}
+.free{margin-bottom:100px}
 </style>
 </head>
 <body>
@@ -182,7 +186,7 @@
     <p class="pill"><b aria-hidden="true"></b><span>Free</span><span>In your browser</span><span>Works offline</span></p>
     <h1><span>Write it.</span> <span>Hear it.</span> <em>Play it.</em></h1>
     <p class="lead">Notation and tab for every part in your band, played back with real instruments. Catch ideas, learn the song, and take it to the stage.</p>
-    <div class="cta"><a class="btn pri" href="./">Start writing, free</a><a class="btn" href="#tour">See it in action</a></div>
+    <div class="cta"><a class="btn pri" href="./">Start writing, free</a></div>
     <p class="fine">No account. Nothing to install. Computers, tablets and phones.</p>
   </div>
   <div class="bigshot">
@@ -195,12 +199,12 @@
 
 <div class="wrap">
   <section class="ways" id="tour" aria-labelledby="waysH">
-    <div class="sechead"><p class="kicker">One song</p><h2 id="waysH">Four ways in.</h2><p>Catch the idea, write every part, see the whole shape, and play it on stage.</p></div>
+    <div class="sechead"><p class="kicker">From the first idea to the stage</p><h2 id="waysH">One app for the whole life of a song.</h2><p>Catch it, write it, learn it and play it, all in the same song.</p></div>
     <div class="strip" id="strip">
-      <figure class="way"><img src="shot-ideas.webp" width="2000" height="1250" loading="lazy" alt="Ideas: two drum ideas, Intro and Chorus groove, lined up in an arrangement, with the step grid for the one being edited."><figcaption><b>01</b><strong>Catch it</strong><span>Loop a riff or a groove while you shape it, and line ideas up into an arrangement.</span></figcaption></figure>
-      <figure class="way"><img src="theme-dim.webp" width="2000" height="1250" loading="lazy" alt="The guitar part in notation and tab, with chord names and section labels, on a white sheet."><figcaption><b>02</b><strong>Write it</strong><span>Every part on one score, notation and tab in step, with lyrics and chords.</span></figcaption></figure>
-      <figure class="way"><img src="shot-map.webp" width="2000" height="1250" loading="lazy" alt="The song map: every section in playing order, coloured, with its grooves and fills drawn small."><figcaption><b>03</b><strong>Learn it</strong><span>The whole song on one screen, its grooves and riffs drawn small, section by section.</span></figcaption></figure>
-      <figure class="way"><img src="shot-stage.webp" width="2000" height="1250" loading="lazy" alt="Stage view: the guitar part full screen, with the section playing and the next one named."><figcaption><b>04</b><strong>Play it</strong><span>Full screen, easy to read from the stand, page turns with a tap or a pedal.</span></figcaption></figure>
+      <figure class="way"><img src="shot-ideas.webp" width="2000" height="1250" loading="lazy" alt="Ideas: a verse groove and a chorus groove as cards, lined up in an arrangement (the verse twice, then the chorus), with the step grid for the one being shaped."><figcaption><b>01</b><strong>Catch the idea</strong><span>Shape it into an arrangement: loop a riff or a groove while you work on it, then line your ideas up into a song.</span></figcaption></figure>
+      <figure class="way"><img src="theme-dim.webp" width="2000" height="1250" loading="lazy" alt="The guitar part in notation and tab, with chord names and section labels, on a white sheet."><figcaption><b>02</b><strong>Write it</strong><span>See the music the way you read it: every part on one score or one on its own, notation, tab or both, the sheet or the song map.</span></figcaption></figure>
+      <figure class="way"><img src="shot-map.webp" width="2000" height="1250" loading="lazy" alt="The song map in two columns: every section of the drum part in playing order, coloured, its grooves and fills drawn small, with how many times each groove comes round written big."><figcaption><b>03</b><strong>Learn it</strong><span>The whole song on one screen: every section in order, its grooves and riffs drawn small, how many times round written big.</span></figcaption></figure>
+      <figure class="way"><img src="shot-stage.webp" width="2000" height="1250" loading="lazy" alt="Stage view, playing: the guitar part full screen, the bar being played lit, the line on the note sounding, the section playing and the next one named."><figcaption><b>04</b><strong>Play it</strong><span>Your part, full screen and easy to read from the stand. The line follows the music, and pages turn with a tap or a pedal.</span></figcaption></figure>
     </div>
     <div class="swipe" id="swipe" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
   </section>
@@ -208,10 +212,10 @@
 
 <div class="wrap">
   <section class="promises" aria-label="In short">
-    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12v8H4v-8"/><path d="M2 7h20v5H2z"/><path d="M12 22V7"/><path d="M12 7H8a2.5 2.5 0 1 1 0-5c3 0 4 5 4 5zM12 7h4a2.5 2.5 0 1 0 0-5c-3 0-4 5-4 5z"/></svg><strong>Free</strong><span>No account, no ads</span></div>
-    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><strong>Every part</strong><span>Drums, guitar, bass, keys and vocals</span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12v8H4v-8"/><path d="M2 7h20v5H2z"/><path d="M12 22V7"/><path d="M12 7H8a2.5 2.5 0 1 1 0-5c3 0 4 5 4 5zM12 7h4a2.5 2.5 0 1 0 0-5c-3 0-4 5-4 5z"/></svg><strong>Free access</strong><span>No account, no ads</span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><strong>Every part</strong><span>Drums, guitar, bass, keys and vocals, with more to come</span></div>
     <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5a10 10 0 0 1 14 0"/><path d="M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1" fill="currentColor"/><path d="M3 3l18 18"/></svg><strong>Offline</strong><span>Plays with no signal</span></div>
-    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 14h6M9 17h4"/></svg><strong>Guitar Pro</strong><span>In and out, with MusicXML and MIDI</span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 14h6M9 17h4"/></svg><strong>Plays well with others</strong><span>Guitar Pro, MusicXML, MIDI and PDF, in and out</span></div>
   </section>
 
   <section id="features">
@@ -222,9 +226,9 @@
         <p class="num"><b>01</b>Drums</p>
         <h3>Grooves at the speed you hear them.</h3>
         <p>Tap a beat into the step grid or type it, and it lands on the page the way a drummer would write it: 16ths, triplets and 32nd-note fills included.</p>
-        <ul class="ticks"><li>Accents, ghost notes, flams and open hats</li><li>Hi-hat and ride patterns in one pick</li><li>Your own kits and grooves, saved</li></ul>
+        <ul class="ticks"><li>Accents, ghost notes, flams and open hats</li><li>Hi-hat and ride patterns in one click</li><li>Your own kits and grooves, saved</li></ul>
       </div>
-      <div class="glow"><img class="frame" src="shot-drums.webp" width="2000" height="1250" loading="lazy" alt="Writing drums: a chorus groove and fills on the sheet, with the step grid for the bar below."></div>
+      <div class="glow"><img class="frame" src="shot-drums.webp" width="2000" height="1250" loading="lazy" alt="Writing drums: the drum part on the sheet with the words over it, and the step grid for the bar the marker is on, every row in use in frame."></div>
     </div>
 
     <div class="feat flip">
@@ -234,7 +238,7 @@
         <p>Write on a fretboard, in tab or in a piano roll, and both staves follow. Any tuning, any capo, chord shapes one tap away.</p>
         <ul class="ticks"><li>Bends, slides, hammer-ons, palm mutes and harmonics</li><li>Chord names with their shapes</li><li>Transpose a part or the whole song</li></ul>
       </div>
-      <div class="glow blue"><img class="frame" src="shot-guitar.webp" width="2000" height="1250" loading="lazy" alt="Writing guitar: the solo in notation and tab, with chord shapes and the tab grid in the editor."></div>
+      <div class="glow blue"><img class="frame" src="shot-guitar.webp" width="2000" height="1250" loading="lazy" alt="Writing guitar: the part in notation and tab on the sheet, and in the editor the recent chord shapes, the tab grid and the fretboard."></div>
     </div>
 
     <div class="feat">
@@ -242,7 +246,7 @@
         <p class="num"><b>03</b>Playback</p>
         <h3>Hear the band before the band hears it.</h3>
         <p>Every part plays back with real instrument samples through a full mixer, so a chart sounds like a song from the first bar you write.</p>
-        <ul class="ticks"><li>Level, pan, EQ and effects on every part</li><li>Balance the band in one tap</li><li>Send any part to a synth or your DAW over MIDI</li></ul>
+        <ul class="ticks"><li>Dynamics, crescendos and the D.S. and coda, played as written</li><li>Level, pan, EQ and effects on every part</li><li>Balance the band in one tap</li><li>Send any part to a synth or your DAW over MIDI</li></ul>
       </div>
       <div class="glow gold"><img class="frame" src="shot-mixer.webp" width="2000" height="1250" loading="lazy" alt="The mixer: a strip for each of seven parts with pan, EQ, level, effects and MIDI out, and a band strip."></div>
     </div>
@@ -252,7 +256,7 @@
         <p class="num"><b>04</b>Practice</p>
         <h3>Nail the hard part.</h3>
         <p>Select the bars that trip you up and loop them. Slow them down, add a click with a count-in, and bring the tempo back up when your hands are ready.</p>
-        <ul class="ticks"><li>Loop any bars, or a whole section</li><li>Practice speeds from half time up</li><li>Mute your part and play it yourself</li></ul>
+        <ul class="ticks"><li>Loop any bars, or a whole section</li><li>Practice at any speed</li><li>Mute your part and play it yourself</li></ul>
       </div>
       <div class="glow gold"><img class="frame" src="shot-learn.webp" width="2000" height="1250" loading="lazy" alt="Practising: three bars of the guitar part looped in yellow, played at 80% with the click on."></div>
     </div>
@@ -262,14 +266,27 @@
         <p class="num"><b>05</b>Anywhere</p>
         <h3>In your pocket at rehearsal.</h3>
         <p>The same songs on your phone, tablet or laptop. Add it to your home screen and it opens like an app, and it keeps working with no signal.</p>
-        <ul class="ticks"><li>Setlists and a stage view that keeps the screen on</li><li>Turn pages with a tap or a Bluetooth pedal</li><li>Live mode follows the tempo, silently</li></ul>
+        <ul class="ticks"><li>A map for every player: grooves for the drummer, the words for the singer</li><li>Setlists and a stage view that keeps the screen on</li><li>Turn pages with a tap or a Bluetooth pedal</li><li>Live mode: a count-in, then the sheet moves at the song's tempo while you play</li></ul>
       </div>
-      <div class="phone"><img src="phone-map.webp" width="780" height="1688" loading="lazy" alt="The song map on a phone: each section's grooves and fills, coloured by section, with the song's structure along the top."></div>
+      <div class="phone"><img src="phone-map.webp" width="780" height="1688" loading="lazy" alt="The words map on a phone: the lyrics section by section, the line being sung lit, with the song's structure along the top."></div>
     </div>
   </section>
 
+  <section class="free" id="free">
+    <div>
+      <p class="kicker">Price</p>
+      <h2>Free. Every song, every part.</h2>
+      <p>Writing, hearing, printing and sharing cost nothing, and there's no account to make. We intend to keep it that way.</p>
+      <p class="small">Some extras on the roadmap, like the practice trainer or keeping songs in sync across devices, may come as an optional paid plan.</p>
+      <a class="btn pri" href="./">Open the app</a>
+    </div>
+    <ul>
+      <li>Unlimited songs</li><li>Every instrument and view</li><li>PDF, Guitar Pro, MusicXML and MIDI</li><li>Ideas and arrangements</li><li>Setlists and stage view</li><li>The full mixer</li><li>Works offline</li><li>No ads, ever</li>
+    </ul>
+  </section>
+
   <section class="themes" aria-labelledby="looks">
-    <div class="sechead"><p class="kicker">Your look</p><h2 id="looks">Three looks, all made for reading.</h2><p>Dark for a dim stage, a white page on a dark screen when you want it to feel like paper, or light all over.</p></div>
+    <div class="sechead"><p class="kicker">Your look</p><h2 id="looks">Three looks, all made for reading.</h2></div>
     <input type="radio" name="th" id="th-dark" checked aria-label="Dark"><input type="radio" name="th" id="th-dim" aria-label="White sheet"><input type="radio" name="th" id="th-light" aria-label="Light">
     <div class="seg"><label for="th-dark"><i></i>Dark</label><label for="th-dim"><i></i>White sheet</label><label for="th-light"><i></i>Light</label></div>
     <div class="glow"><div class="tpics frame">
@@ -291,7 +308,7 @@
       <div class="chips"><span>PDF</span><span>Guitar Pro</span><span>MusicXML</span><span>MIDI</span><span>Song file <small>.nsong</small></span></div>
     </section>
   </div>
-  <div style="height:110px"></div>
+  <div style="height:88px"></div>
 
   <section class="cards" aria-label="And also">
     <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 3v12"/><path d="M7 8l5-5 5 5"/></svg></div><h3>Send it to the band</h3><p>A PDF anyone can read and the song file that opens straight in the app, through Messages, WhatsApp, Discord or email.</p></div>
@@ -299,29 +316,7 @@
     <div class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#ff4757" d="M12 1.6l1.5 3 1.9-.9-.5 4.7 2.4-2 .6 1.6 2.8-.6-.9 3 1.3.7-4.4 3.9.6 1.9-4.6-.6.1 5.2h-1.6l.1-5.2-4.6.6.6-1.9-4.4-3.9 1.3-.7-.9-3 2.8.6.6-1.6 2.4 2-.5-4.7 1.9.9z"/></svg></div><h3>Made in Canada</h3><p>Built by a musician, shaped by the players who use it. Tell us what you need: <a href="mailto:notationstationhelp@gmail.com">write to us</a>.</p></div>
   </section>
 
-  <section class="free" id="free">
-    <div>
-      <p class="kicker">Price</p>
-      <h2>Free. Every song, every part.</h2>
-      <p>Writing, hearing, printing and sharing cost nothing, and there's no account to make. We intend to keep it that way.</p>
-      <p class="small">Some extras on the roadmap, like the practice trainer or keeping songs in sync across devices, may come as an optional paid plan.</p>
-      <a class="btn pri" href="./">Open the app</a>
-    </div>
-    <ul>
-      <li>Unlimited songs</li><li>Every instrument and view</li><li>PDF, Guitar Pro, MusicXML and MIDI</li><li>Ideas and arrangements</li><li>Setlists and stage view</li><li>The full mixer</li><li>Works offline</li><li>No ads, ever</li>
-    </ul>
-  </section>
 
-  <section id="next">
-    <div class="sechead"><p class="kicker">Coming up</p><h2>Where it's headed.</h2><p>Roughly in this order. The <a href="roadmap.html">roadmap</a> has the whole plan.</p></div>
-    <div class="next">
-      <div><b>Chart marks</b><span>Dynamics, crescendos, D.S. and coda, fermatas and slurs</span></div>
-      <div><b>Audio export</b><span>The band as an MP3 or WAV, and a speed trainer</span></div>
-      <div><b>Every feature on every screen</b><span>Phones get the same tools as computers, held either way</span></div>
-      <div class="big"><b>Version 1.0: the app</b><span>Notation Station as an app you install, with everything the browser version has. The browser version stays too.</span></div>
-      <div><b>Practice trainer</b><span>Play along on a MIDI keyboard, an e-kit or your own instrument, and see how you did</span></div>
-    </div>
-  </section>
 
   <section class="faq" id="faq">
     <div class="sechead"><p class="kicker">Questions</p><h2>Good to know.</h2></div>
@@ -330,7 +325,8 @@
     <details><summary>Where are my songs kept?</summary><p>On your device, in the browser's storage. Use "Download all songs" now and then for a backup, and the song file to move a song to another device or send it to your band.</p></details>
     <details><summary>Does it work on my phone or tablet? Offline?</summary><p>Yes. It runs in the browser on computers, tablets and phones, and keeps working offline once it has loaded. Add it to your home screen and it opens like an app. An app you install is coming with version 1.0.</p></details>
     <details><summary>Can I open my Guitar Pro or Songsterr tabs?</summary><p>Guitar Pro files (versions 3 to 8), MusicXML and MIDI all open, with their techniques and tunings. For tabs from sites like Songsterr, download them as Guitar Pro or MIDI files first.</p></details>
-    <details><summary>What are Ideas?</summary><p>A scratch pad beside your songs. Pull a few bars out of a song, or start from nothing, and loop them while you change them. Line ideas up into an arrangement to hear how they flow, and put the finished version back into the song, or into every song that uses it.</p></details>
+    <details><summary>What are Ideas?</summary><p>Short passages that live inside your song. Pull a few bars out, or start from nothing, and loop them while you change them, each with its own tempo, key and feel. Line ideas up into an arrangement to hear how they flow, put the finished version back into the song, or borrow an idea from another of your songs.</p></details>
+    <details><summary>What's coming next?</summary><p>An app you install for version 1.0, audio export, and a practice trainer that listens to you play. The <a href="roadmap.html">roadmap</a> has the whole plan, roughly in order.</p></details>
     <details><summary>What's the beta?</summary><p>The newest features, a little earlier, at <a href="/beta/">notationstation.ca/beta</a>. It keeps its own songs and settings, so trying it never touches your songs in the main app.</p></details>
   </section>
 

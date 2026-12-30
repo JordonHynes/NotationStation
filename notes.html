@@ -8,7 +8,7 @@
 <meta name="description" content="What changed in each version of Notation Station.">
 <meta name="theme-color" content="#0f0f11">
 <link rel="icon" href="ns-logo.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="site.css?v=mya57gqg">
+<link rel="stylesheet" href="site.css?v=mya5p3nn">
 <style>
 .list{max-width:860px;margin:0 auto}
 .other{text-align:center;color:var(--mute);font-size:15px;margin:-8px 0 40px}
@@ -40,8 +40,13 @@ code{font:14px ui-monospace,"IBM Plex Mono",monospace;background:var(--panel2);p
 </section>
 <div class="wrap list">
   <p class="other">These are the beta's notes. The main app's are at <a href="/notes.html">notationstation.ca/notes</a>.</p>
-  <article class="rel latest" id="v0.20.0-beta.2">
-    <h2><a href="#v0.20.0-beta.2">0.20.0-beta.2</a><span class="badge">Latest</span></h2>
+  <article class="rel latest" id="v0.20.0-beta.3">
+    <h2><a href="#v0.20.0-beta.3">0.20.0-beta.3</a><span class="badge">Latest</span></h2>
+    <p>Chart marks, step 3: fermatas and slurs.</p>
+    <ul><li class="new"><span class="tag">New</span><span><b>Fermata</b> (Bar settings, under the dynamics): over one of the bar's beats, for the whole band. It's drawn over every staff, clear of the notes there. Playback holds that beat twice as long, and the playhead and the song's length follow.</span></li><li class="new"><span class="tag">New</span><span><b>Slur:</b> over the selected bars, for the part in the editor. It's drawn as one curve from its first note to its last, over several bars, running to the line's edge where it carries on. Those notes play legato.</span></li><li class="new"><span class="tag">New</span><span>Share links, song files and MusicXML keep both, going out and coming in. Guitar Pro keeps the fermata. A .gp file has no slur of its own (its legato is the hammer-on), so slurs don't go out to Guitar Pro, but a file's slurs come in.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.20.0-beta.2">
+    <h2><a href="#v0.20.0-beta.2">0.20.0-beta.2</a></h2>
     <p>Chart marks, step 2: dynamics and hairpins.</p>
     <ul><li class="new"><span class="tag">New</span><span>Bar settings, under Cue text, has three new menus:</span></li><li class="new"><span class="tag">New</span><span><b>Dynamic:</b> pp to ff, from the bar's start, held until the next one.</span></li><li class="new"><span class="tag">New</span><span><b>Hairpin:</b> crescendo (getting louder) or diminuendo (getting softer) over the selected bars (select several for a longer one). It goes to the next level marked, or one step louder or softer.</span></li><li class="new"><span class="tag">New</span><span><b>Dynamics for:</b> the whole band, or only the part in the editor.</span></li><li class="new"><span class="tag">New</span><span>They're drawn under each part's staff in the music font (keys: between the hands; vocals: under the lyrics), with room made for them.</span></li><li class="new"><span class="tag">New</span><span>Playback plays them, and hairpins glide. The MIDI export's velocities follow them. A song with no dynamics plays exactly as before.</span></li><li class="new"><span class="tag">New</span><span>Share links, song files, Guitar Pro and MusicXML keep them, going out and coming in. A Guitar Pro file's own dynamics and crescendos now come in too.</span></li></ul>
   </article>

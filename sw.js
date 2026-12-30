@@ -75,4 +75,4 @@ self.addEventListener('fetch', (e) => {
       }))
   );
 });
-// build myala1ju
+// build myallrzs

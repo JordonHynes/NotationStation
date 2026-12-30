@@ -8,7 +8,7 @@
 <meta name="description" content="What changed in each version of Notation Station.">
 <meta name="theme-color" content="#0f0f11">
 <link rel="icon" href="ns-logo.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="site.css?v=mya5p3nn">
+<link rel="stylesheet" href="site.css?v=mya6m18l">
 <style>
 .list{max-width:860px;margin:0 auto}
 .other{text-align:center;color:var(--mute);font-size:15px;margin:-8px 0 40px}
@@ -40,8 +40,13 @@ code{font:14px ui-monospace,"IBM Plex Mono",monospace;background:var(--panel2);p
 </section>
 <div class="wrap list">
   <p class="other">These are the beta's notes. The main app's are at <a href="/notes.html">notationstation.ca/notes</a>.</p>
-  <article class="rel latest" id="v0.20.0-beta.3">
-    <h2><a href="#v0.20.0-beta.3">0.20.0-beta.3</a><span class="badge">Latest</span></h2>
+  <article class="rel latest" id="v0.20.0-beta.4">
+    <h2><a href="#v0.20.0-beta.4">0.20.0-beta.4</a><span class="badge">Latest</span></h2>
+    <p>Chart marks, step 4: multi-bar rests. This finishes 0.20.</p>
+    <ul><li class="new"><span class="tag">New</span><span>In Read, full screen and the PDF, two or more bars in a row where the parts on the sheet play nothing are drawn as one bar. It has a thick rest across it and the count over it, on every staff shown. A part's own sheet gets the most of them.</span></li><li class="new"><span class="tag">New</span><span>A rest can start at a section name, a tempo or a repeat start. It breaks at a repeat end, an ending, a jump, a line break, a fermata, that part's dynamics or slurs, or a meter change.</span></li><li class="new"><span class="tag">New</span><span>In a fixed &quot;N bars a line&quot; layout, a rest counts as one bar and is never split across lines. The playhead glides along it.</span></li><li class="new"><span class="tag">New</span><span>On the vocals alone (a lead sheet), the chords keep every bar. Over other parts, a rest drops its chord names.</span></li><li class="new"><span class="tag">New</span><span>Write always shows every bar, so you can edit them. <b>Multi-bar rests</b> in the sheet settings turns them off.</span></li></ul>
+  </article>
+  <article class="rel" id="v0.20.0-beta.3">
+    <h2><a href="#v0.20.0-beta.3">0.20.0-beta.3</a></h2>
     <p>Chart marks, step 3: fermatas and slurs.</p>
     <ul><li class="new"><span class="tag">New</span><span><b>Fermata</b> (Bar settings, under the dynamics): over one of the bar's beats, for the whole band. It's drawn over every staff, clear of the notes there. Playback holds that beat twice as long, and the playhead and the song's length follow.</span></li><li class="new"><span class="tag">New</span><span><b>Slur:</b> over the selected bars, for the part in the editor. It's drawn as one curve from its first note to its last, over several bars, running to the line's edge where it carries on. Those notes play legato.</span></li><li class="new"><span class="tag">New</span><span>Share links, song files and MusicXML keep both, going out and coming in. Guitar Pro keeps the fermata. A .gp file has no slur of its own (its legato is the hammer-on), so slurs don't go out to Guitar Pro, but a file's slurs come in.</span></li></ul>
   </article>

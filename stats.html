@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-fkisqZ0GYj/aEV+Yzn3G6FInZKObZjDTY+C1sIMAzgY='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob:; worker-src 'self' blob:; connect-src 'self' https://notationstation-api.jordonh.workers.dev; frame-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-lNWbvdvkJ7VQCqis4eYUZl2vqpRPz1aATsUfgszcmwk='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob:; worker-src 'self' blob:; connect-src 'self' https://notationstation-api.jordonh.workers.dev; frame-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>Notation Station · numbers</title>
@@ -33,12 +33,12 @@ code{font:12px ui-monospace,monospace;white-space:pre-wrap;word-break:break-word
 <body>
 <main>
 <h1>Notation Station · numbers</h1>
-<p class="note">The last 28 days from the report service: anonymous totals and error reports. Nothing here identifies anyone.</p>
+<p class="note">From the report service, the last 28 days unless it says otherwise: anonymous totals and error reports. Nothing here identifies anyone.</p>
 <form id="f"><input id="key" type="password" placeholder="Password (STATS_KEY)" autocomplete="current-password" aria-label="Password"><button>Show</button></form>
 <p id="msg" class="note"></p>
 <div id="out" hidden>
   <div class="tiles" id="tiles"></div>
-  <h2>Devices per week</h2><table id="weeks"></table>
+  <h2>Devices per week</h2><table id="weeks"></table><p class="note" id="newNote"></p>
   <h2>Per day</h2><table id="days"></table>
   <h2>Ref tags (28 days): who came through which link</h2><table id="refs"></table>
   <h2>Errors</h2><table id="errors"></table>
@@ -46,7 +46,7 @@ code{font:12px ui-monospace,monospace;white-space:pre-wrap;word-break:break-word
 </main>
 <script>
 const API = 'https://notationstation-api.jordonh.workers.dev';
-const EV = [['week', 'Devices (first use that week)'], ['send', 'Songs sent'], ['received', 'Opened from a file'], ['pdf', 'PDFs'], ['import', 'Imports'], ['new', 'New songs'], ['make', 'Make your own (from a received song)'], ['front', 'Front page visits']];
+const EV = [['week', 'Devices (first use that week)'], ['send', 'Songs sent'], ['received', 'Opened from a file'], ['pdf', 'PDFs'], ['import', 'Imports'], ['new', 'New songs'], ['make', 'Make your own (from a received song)'], ['front', 'Front page visits'], ['first', 'New devices'], ['train', 'Training sessions']];
 const $ = (s) => document.querySelector(s);
 const key = $('#key');
 try { key.value = localStorage.getItem('ns.statsKey') || ''; } catch {}
@@ -62,7 +62,7 @@ const num = (n) => ({ t: String(n || 0), cls: 'n' });
 function isoWeek(day) {
   const t = new Date(day + 'T00:00:00Z'), d = t.getUTCDay() || 7; t.setUTCDate(t.getUTCDate() + 4 - d);
   const y = t.getUTCFullYear(), w = Math.ceil(((t - Date.UTC(y, 0, 1)) / 864e5 + 1) / 7);
-  return `${y} week ${w}`;
+  return `${y} week ${String(w).padStart(2, '0')}`;
 }
 async function load() {
   const k = key.value.trim(); if (!k) { $('#msg').textContent = 'Enter the password.'; return; }
@@ -83,14 +83,24 @@ async function load() {
   table($('#refs'), ['Tag', 'Arrivals'], [...refs.entries()].sort((a, b) => b[1] - a[1]).map(([t, n]) => [t, num(n)]));
   table($('#days'), ['Day', ...EV.map((e) => e[1])], [...days.keys()].sort().reverse().map((d) => [d, ...EV.map(([e]) => num(days.get(d)[e]))]));
   // devices per week: a device sends "week" once in each week it's used
-  const weeks = new Map();
-  for (const c of data.counts) if (c.event === 'week') { const w = isoWeek(c.day), v = weeks.get(w) || { stable: 0, beta: 0 }; v[c.channel] = (v[c.channel] || 0) + c.n; weeks.set(w, v); }
-  const wk = [...weeks.keys()].sort().reverse();
-  table($('#weeks'), ['Week', 'Stable', 'Beta', 'All'], wk.map((w) => [w, num(weeks.get(w).stable), num(weeks.get(w).beta), num(weeks.get(w).stable + weeks.get(w).beta)]));
+  const devices = data.devices || data.counts, weeks = new Map(), began = {};   // began: the week each channel's count of new devices started
+  for (const c of devices) {
+    const w = isoWeek(c.day), v = weeks.get(w) || { stable: 0, beta: 0, first: { stable: 0, beta: 0 } };
+    if (c.event === 'week') v[c.channel] += c.n; else if (c.event === 'first') { v.first[c.channel] += c.n; if (!began[c.channel] || c.day < began[c.channel]) began[c.channel] = c.day; } else continue;
+    weeks.set(w, v);
+  }
+  const wk = [...weeks.keys()].sort().reverse(), CH = ['stable', 'beta'], all = (w) => weeks.get(w).stable + weeks.get(w).beta;
+  const fresh = (w) => CH.reduce((n, ch) => n + weeks.get(w).first[ch], 0);
+  // came back: a week's devices less its new ones, only for a channel that was counting new ones for that whole week
+  const back = (w) => { const on = CH.filter((ch) => began[ch] && w > isoWeek(began[ch])); return on.length ? num(on.reduce((n, ch) => n + Math.max(0, weeks.get(w)[ch] - weeks.get(w).first[ch]), 0)) : num('–'); };
+  const counting = (w) => CH.some((ch) => began[ch] && w >= isoWeek(began[ch]));
+  table($('#weeks'), ['Week', 'Stable', 'Beta', 'All', 'New', 'Came back'], wk.map((w) => [w, num(weeks.get(w).stable), num(weeks.get(w).beta), num(all(w)), counting(w) ? num(fresh(w)) : num('–'), back(w)]));
+  $('#newNote').textContent = 'New devices: ' + CH.map((ch) => (began[ch] ? 'counted on ' + ch + ' since ' + began[ch] : 'none counted on ' + ch + ' yet')).join(', ') + '. Devices, not people: a phone and a laptop are two, and a cleared browser counts again.';
   // tiles
   const tot = (e) => data.counts.filter((c) => c.event === e).reduce((a, c) => a + c.n, 0);
   const tiles = $('#tiles'); tiles.textContent = '';
-  [[wk.length ? weeks.get(wk[0]).stable + weeks.get(wk[0]).beta : 0, 'devices this week'], [tot('send'), 'songs sent (28 days)'], [tot('received'), 'opened from a file'], [tot('pdf'), 'PDFs'], [data.errors.reduce((a, e) => a + e.n, 0), 'errors reported']].forEach(([n, l]) => {
+  const now = isoWeek(new Date().toISOString().slice(0, 10)), has = weeks.has(now);
+  [[has ? all(now) : 0, 'devices this week'], [has ? fresh(now) : 0, 'new devices this week'], [wk.reduce((n, w) => n + fresh(w), 0), 'new devices in total'], [tot('train'), 'training sessions (28 days)'], [tot('send'), 'songs sent (28 days)'], [tot('received'), 'opened from a file'], [tot('pdf'), 'PDFs'], [data.errors.reduce((a, e) => a + e.n, 0), 'errors reported']].forEach(([n, l]) => {
     const t = document.createElement('div'); t.className = 'tile'; const b = document.createElement('b'); b.textContent = String(n); const s = document.createElement('span'); s.textContent = l; t.append(b, s); tiles.appendChild(t);
   });
   table($('#errors'), ['Times', 'Error', 'Version', 'Browser', 'Seen'], data.errors.map((e) => [num(e.n), { t: e.message, cls: 'err' }, e.version + (e.channel === 'beta' ? ' (beta)' : ''), e.browser, e.first === e.last ? e.first : e.first + ' to ' + e.last]));

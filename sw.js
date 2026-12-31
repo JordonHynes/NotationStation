@@ -75,4 +75,4 @@ self.addEventListener('fetch', (e) => {
       }))
   );
 });
-// build mybq63cz
+// build mybqfrez
